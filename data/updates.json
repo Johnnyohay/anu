@@ -1,5 +1,135 @@
 [
   {
+    "id": "u-20261128-argentina-to-get-israeli-atmos-truck-mounted-artil",
+    "d": "2026-11-28",
+    "title": "Argentina to get Israeli ATMOS truck-mounted artillery",
+    "body": "Argentina's army is getting Israeli truck-mounted artillery. The Ministry of Defense said the Argentine Army will add the ATMOS 155mm L52 howitzer made by Elbit Systems, after test-firing the competing systems with live ammunition.",
+    "why": "",
+    "sectors": [
+      "strike"
+    ],
+    "type": "",
+    "companies": [
+      "Elbit Systems"
+    ],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/argentina-to-get-israeli-atmos-truck-mounted-artillery/",
+      "q": "news"
+    },
+    "addedAt": "2026-11-28T21:28:24.351Z",
+    "orgs": [
+      "Ministry of Defense",
+      "Elbit Systems"
+    ]
+  },
+  {
+    "id": "u-20261128-canada-s-coast-guard-gets-its-first-arctic-patrol-",
+    "d": "2026-11-28",
+    "title": "Canada’s coast guard gets its first Arctic patrol ship",
+    "body": "The Canadian Coast Guard took delivery of CCGS Donjek on Friday in Halifax, the first of two Arctic and Offshore Patrol Ships built for the service by Irving Shipbuilding, the federal government said in a release.",
+    "why": "",
+    "sectors": [
+      "sea"
+    ],
+    "type": "",
+    "companies": [
+      "Irving Shipbuilding"
+    ],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/canadas-coast-guard-gets-its-first-arctic-patrol-ship/",
+      "q": "news"
+    },
+    "addedAt": "2026-11-28T21:28:24.351Z",
+    "orgs": [
+      "Canadian Coast Guard",
+      "Patrol",
+      "Irving Shipbuilding"
+    ]
+  },
+  {
+    "id": "u-20261128-putin-raises-flag-on-russia-s-first-zircon-armed-s",
+    "d": "2026-11-28",
+    "title": "Putin raises flag on Russia’s first Zircon-armed submarine",
+    "body": "Russia has commissioned the Perm, a nuclear-powered attack submarine that Moscow says is the first to carry the Zircon hypersonic cruise missile as standard armament.",
+    "why": "",
+    "sectors": [
+      "sea",
+      "strike",
+      "adversary"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/putin-raises-flag-on-russias-first-zircon-armed-submarine/",
+      "q": "news"
+    },
+    "addedAt": "2026-11-28T21:28:24.351Z",
+    "orgs": []
+  },
+  {
+    "id": "u-20261128-missile-wreck-in-yemen-looks-like-saudi-df-15a-ana",
+    "d": "2026-11-28",
+    "title": "Missile wreck in Yemen looks like Saudi DF-15A, analyst says",
+    "body": "The burned-out remains of a large ballistic missile found in northern Yemen may have been fired by Saudi Arabia, not the Houthis, a weapons analyst said. Local residents reported the wreckage on Friday in the Barat al-Anan district of Al-Jawf Governorate.",
+    "why": "",
+    "sectors": [
+      "strike"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/missile-wreck-in-yemen-looks-like-saudi-df-15a-analyst-says/",
+      "q": "news"
+    },
+    "addedAt": "2026-11-28T21:28:24.351Z",
+    "orgs": []
+  },
+  {
+    "id": "u-20261128-canada-s-cu179-peregrine-drone-spotted-testing-off",
+    "d": "2026-11-28",
+    "title": "Canada’s CU179 Peregrine drone spotted testing off Nanaimo",
+    "body": "A helicopter drone broadcasting the callsign NOMAD01 looped back and forth over the water off Nanoose Bay, British Columbia, on Friday at a ground speed of 11 knots (about 20 km/h), according to flight-tracking data shared by tech journalist Peter Vogel.",
+    "why": "",
+    "sectors": [
+      "air"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/canadas-cu179-peregrine-drone-spotted-testing-off-nanaimo/",
+      "q": "news"
+    },
+    "addedAt": "2026-11-28T21:28:24.351Z",
+    "orgs": []
+  },
+  {
+    "id": "u-20261128-u-s-navy-evaluates-robot-pallet-for-moving-cargo-o",
+    "d": "2026-11-28",
+    "title": "U.S. Navy evaluates robot pallet for moving cargo on ships",
+    "body": "Vael Defense drove its DeckRunner robotic pallet around stacked cargo on the aircraft elevator of the USS Midway Museum in San Diego on June 24, as part of a U.S. Navy technology exercise looking at autonomous cargo handling for ships and shore sites.",
+    "why": "An autonomous cargo aircraft is moving from a first flight toward serial production. The open question is which service pays for unmanned logistics airlift once more than one airframe exists.",
+    "sectors": [
+      "sea"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/u-s-navy-evaluates-robot-pallet-for-moving-cargo-on-ships/",
+      "q": "news"
+    },
+    "addedAt": "2026-11-28T21:28:24.351Z",
+    "orgs": [
+      "U.S. Navy",
+      "Vael Defense"
+    ]
+  },
+  {
     "id": "u-20261127-space-force-reopens-13-billion-satellite-services-",
     "d": "2026-11-27",
     "title": "Space Force reopens $13 billion satellite services program to new vendors",
@@ -465,6 +595,27 @@
     },
     "addedAt": "2026-11-27T22:26:10.702Z",
     "orgs": []
+  },
+  {
+    "id": "u-20261127-usni-news-western-pacific-pulse-nov-27-2026",
+    "d": "2026-11-27",
+    "title": "USNI News Western Pacific Pulse: Nov. 27, 2026",
+    "body": "The following is a summary of major ship movements and exercises in the Western Pacific over the last week.",
+    "why": "",
+    "sectors": [
+      "sea"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "USNI News",
+      "u": "https://news.usni.org/2026/11/27/usni-news-western-pacific-pulse-nov-27-2026",
+      "q": "news"
+    },
+    "addedAt": "2026-11-28T21:28:24.351Z",
+    "orgs": [
+      "USNI News Western Pacific"
+    ]
   },
   {
     "id": "u-20261126-pratt-whitney-gets-2-5-billion-to-service-f-35-jet",
