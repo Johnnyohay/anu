@@ -1,5 +1,75 @@
 [
   {
+    "id": "u-20261129-saab-to-supply-ukraine-with-giraffe-1x-radars-in-4",
+    "d": "2026-11-29",
+    "title": "Saab to supply Ukraine with Giraffe 1X radars in $493M deal",
+    "body": "Ukraine has signed a €450 million ($493 million) contract with Sweden's Saab for Giraffe 1X radars, which can spot drones, cruise missiles and incoming artillery rounds and give air defense crews a few extra seconds of warning.",
+    "why": "",
+    "sectors": [
+      "global",
+      "missiledef",
+      "strike",
+      "air"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/saab-to-supply-ukraine-with-giraffe-1x-radars-in-493m-deal/",
+      "q": "news"
+    },
+    "addedAt": "2026-11-29T21:32:11.410Z",
+    "orgs": [
+      "Saab"
+    ]
+  },
+  {
+    "id": "u-20261129-falcon-9-launches-cygnus-cargo-spacecraft-to-space",
+    "d": "2026-11-29",
+    "title": "Falcon 9 launches Cygnus cargo spacecraft to space station",
+    "body": "A Falcon 9 launched a Northrop Grumman Cygnus cargo spacecraft to the International Space Station as Northrop's efforts to resume its own launches of Cygnus face more delays.",
+    "why": "",
+    "sectors": [
+      "space",
+      "primes"
+    ],
+    "type": "",
+    "companies": [
+      "Northrop Grumman"
+    ],
+    "src": {
+      "t": "SpaceNews",
+      "u": "https://spacenews.com/falcon-9-launches-cygnus-cargo-spacecraft-to-space-station-2/",
+      "q": "news"
+    },
+    "addedAt": "2026-11-29T21:32:11.410Z",
+    "orgs": [
+      "Northrop"
+    ]
+  },
+  {
+    "id": "u-20261129-poland-would-send-troops-to-baltics-before-article",
+    "d": "2026-11-29",
+    "title": "Poland would send troops to Baltics before Article 5: report",
+    "body": "Poland would send troops to a Baltic ally under Russian attack right away, without waiting for NATO to formally invoke its collective defense clause, two ministers in Prime Minister Donald Tusk's government told the Polish news site Onet.",
+    "why": "",
+    "sectors": [
+      "global"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/poland-would-send-troops-to-baltics-before-article-5-report/",
+      "q": "news"
+    },
+    "addedAt": "2026-11-29T21:32:11.410Z",
+    "orgs": [
+      "NATO",
+      "Onet"
+    ]
+  },
+  {
     "id": "u-20261128-argentina-to-get-israeli-atmos-truck-mounted-artil",
     "d": "2026-11-28",
     "title": "Argentina to get Israeli ATMOS truck-mounted artillery",
@@ -127,6 +197,30 @@
     "orgs": [
       "U.S. Navy",
       "Vael Defense"
+    ]
+  },
+  {
+    "id": "u-20261128-isar-aerospace-moves-forward-with-canadian-launch-",
+    "d": "2026-11-28",
+    "title": "Isar Aerospace moves forward with Canadian launch site",
+    "body": "Isar Aerospace is moving ahead with development of a launch site in Canada as European officials push for additional launch sites within and outside Europe.",
+    "why": "",
+    "sectors": [
+      "space",
+      "global"
+    ],
+    "type": "",
+    "companies": [
+      "Isar Aerospace"
+    ],
+    "src": {
+      "t": "SpaceNews",
+      "u": "https://spacenews.com/isar-aerospace-moves-forward-with-canadian-launch-site/",
+      "q": "news"
+    },
+    "addedAt": "2026-11-29T21:32:11.410Z",
+    "orgs": [
+      "Isar Aerospace"
     ]
   },
   {
