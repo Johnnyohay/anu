@@ -1,5 +1,344 @@
 [
   {
+    "id": "u-20261130-pratt-whitney-books-2-5b-navy-contract-for-f135-en",
+    "d": "2026-11-30",
+    "title": "Pratt Whitney Books $2.5B Navy Contract for F135 Engine Sustainment",
+    "body": "NAVAIR has tapped the RTX unit for global F-35 engine repair, software, training and spares at 12 U.S. and allied sites.",
+    "why": "The Navy has $2.5B on F-35. A rival has to unseat that incumbent to win the next lot.",
+    "sectors": [
+      "air",
+      "sea",
+      "primes"
+    ],
+    "type": "Contract",
+    "companies": [
+      "RTX",
+      "Pratt Whitney Books"
+    ],
+    "src": {
+      "t": "GovConWire",
+      "u": "https://www.govconwire.com/articles/pratt-whitney-navy-f135-sustainment-contract",
+      "q": "news"
+    },
+    "addedAt": "2026-11-30T14:14:52.828Z",
+    "orgs": [
+      "Pratt Whitney Books",
+      "Navy",
+      "NAVAIR"
+    ]
+  },
+  {
+    "id": "u-20261130-kepler-raises-430-million-to-expand-optical-data-r",
+    "d": "2026-11-30",
+    "title": "Kepler raises $430 million to expand optical data relay constellation",
+    "body": "Kepler Communications has raised $430 million to upgrade and expand its optical data relay constellation, the Canadian satellite operator announced Nov. 30.",
+    "why": "",
+    "sectors": [
+      "space",
+      "capital"
+    ],
+    "type": "Funding",
+    "companies": [
+      "Kepler Communications"
+    ],
+    "src": {
+      "t": "SpaceNews",
+      "u": "https://spacenews.com/kepler-raises-430-million-to-expand-optical-data-relay-constellation/",
+      "q": "news"
+    },
+    "addedAt": "2026-11-30T14:14:52.828Z",
+    "orgs": [
+      "Kepler Communications"
+    ]
+  },
+  {
+    "id": "u-20261130-mda-space-closes-blue-canyon-technologies-acquisit",
+    "d": "2026-11-30",
+    "title": "MDA Space Closes Blue Canyon Technologies Acquisition, Rebrands RTX Satellite Unit as MDA Space USA",
+    "body": "The $620 million deal adds a Colorado manufacturing footprint and experience supporting more than 95 spacecraft launches.",
+    "why": "",
+    "sectors": [
+      "space",
+      "primes",
+      "mfg"
+    ],
+    "type": "",
+    "companies": [
+      "RTX",
+      "Blue Canyon Technologies",
+      "MDA Space USA"
+    ],
+    "src": {
+      "t": "GovConWire",
+      "u": "https://www.govconwire.com/articles/mda-space-blue-canyon-technologies-acquisition",
+      "q": "news"
+    },
+    "addedAt": "2026-11-30T14:14:52.828Z",
+    "orgs": [
+      "Blue Canyon Technologies",
+      "RTX Satellite Unit",
+      "MDA Space USA"
+    ]
+  },
+  {
+    "id": "u-20261130-carahsoft-lands-414m-dow-salesforce-enterprise-con",
+    "d": "2026-11-30",
+    "title": "Carahsoft Lands $414M DOW Salesforce Enterprise Contract",
+    "body": "Carahsoft has received a potential $413.8 million Navy contract to provide Salesforce products and services across DOW components.",
+    "why": "",
+    "sectors": [
+      "policy"
+    ],
+    "type": "Contract",
+    "companies": [],
+    "src": {
+      "t": "GovConWire",
+      "u": "https://www.govconwire.com/articles/carahsoft-414m-navy-salesforce-dow-enterprise-idiq-award",
+      "q": "news"
+    },
+    "addedAt": "2026-11-30T14:14:52.828Z",
+    "orgs": [
+      "Carahsoft"
+    ]
+  },
+  {
+    "id": "u-20261130-israeli-made-smart-sight-heads-to-a-new-nato-count",
+    "d": "2026-11-30",
+    "title": "Israeli-made smart sight heads to a new NATO country",
+    "body": "Smart Shooter has won a contract worth about $1.1 million to supply SMASH 3000 SA rifle sights to the defense ministry of a European NATO country, the Israeli company said Monday in a release sent to The Defence Blog.",
+    "why": "",
+    "sectors": [
+      "global"
+    ],
+    "type": "",
+    "companies": [
+      "Smart Shooter"
+    ],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/israeli-made-smart-sight-heads-to-a-new-nato-country/",
+      "q": "news"
+    },
+    "addedAt": "2026-11-30T14:14:52.828Z",
+    "orgs": [
+      "NATO",
+      "Smart Shooter",
+      "The Defence Blog"
+    ]
+  },
+  {
+    "id": "u-20261130-ukraine-shows-its-swedish-supplied-radar-aircraft-",
+    "d": "2026-11-30",
+    "title": "Ukraine shows its Swedish-supplied radar aircraft for first time",
+    "body": "Ukraine's Air Force has released the first footage of its Swedish-supplied ASC 890 radar plane at work, eight months after the aircraft began flying combat missions against Russian attacks.",
+    "why": "",
+    "sectors": [
+      "sensing",
+      "air",
+      "global"
+    ],
+    "type": "Tech milestone",
+    "companies": [],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/ukraine-shows-its-swedish-supplied-radar-aircraft-for-first-time/",
+      "q": "news"
+    },
+    "addedAt": "2026-11-30T14:14:52.828Z",
+    "orgs": [
+      "Air Force"
+    ]
+  },
+  {
+    "id": "u-20261130-army-misused-emergency-contracts-for-billions-in-p",
+    "d": "2026-11-30",
+    "title": "Army misused emergency contracts for billions in purchases, IG finds",
+    "body": "A government audit of a special federal contracting authority intended to accelerate the buying process in emergency situations found that the Army had used the special provision for billions of dollars' worth of purchases over two years, and may have used it…",
+    "why": "",
+    "sectors": [
+      "policy"
+    ],
+    "type": "Contract",
+    "companies": [],
+    "src": {
+      "t": "Defense News",
+      "u": "https://www.defensenews.com/news/pentagon-congress/2026/11/30/army-misused-emergency-contracts-for-billions-in-purchases-ig-finds/",
+      "q": "news"
+    },
+    "addedAt": "2026-11-30T14:14:52.828Z",
+    "orgs": [
+      "Army"
+    ]
+  },
+  {
+    "id": "u-20261130-ossie-from-in-house-technology-to-orbital-operatio",
+    "d": "2026-11-30",
+    "title": "OSSIE: From In-House Technology to Orbital Operations. UARX Space Validates Ten In-House Technologies on Its Maiden Flight.",
+    "body": "The Spanish company's orbital transfer vehicle has reached a major operational and technological milestone: ten internally developed components and systems have been validated in orbit, while the platform has successfully [ ].",
+    "why": "",
+    "sectors": [
+      "space"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "SpaceNews",
+      "u": "https://spacenews.com/ossie-from-in-house-technology-to-orbital-operations-uarx-space-validates-ten-homegrown-technologies-on-its-maiden-flight/",
+      "q": "news"
+    },
+    "addedAt": "2026-11-30T14:14:52.828Z",
+    "orgs": [
+      "House"
+    ]
+  },
+  {
+    "id": "u-20261130-space-force-surveys-market-for-gps-ground-sustainm",
+    "d": "2026-11-30",
+    "title": "Space Force Surveys Market for GPS Ground Sustainment Successor",
+    "body": "SPIDER is the planned successor to the GPS Control Segment Sustainment II contract.",
+    "why": "",
+    "sectors": [
+      "space"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "GovConWire",
+      "u": "https://www.govconwire.com/articles/space-force-spider-gps-ground-segment-sources-sought",
+      "q": "news"
+    },
+    "addedAt": "2026-11-30T14:14:52.828Z",
+    "orgs": [
+      "Space Force Surveys Market",
+      "SPIDER"
+    ]
+  },
+  {
+    "id": "u-20261130-u-s-commandos-practice-ship-seizure-in-mediterrane",
+    "d": "2026-11-30",
+    "title": "U.S. commandos practice ship seizure in Mediterranean",
+    "body": "U.S. special operations forces fast-roped from U.S. Navy helicopters onto the cargo ship USNS Medgar Evers (T-AKE 13) in the Mediterranean Sea this month to practice seizing a vessel at sea, U.S. Naval Forces Europe-Africa said in a release.",
+    "why": "",
+    "sectors": [
+      "sea"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/u-s-commandos-practice-ship-seizure-in-mediterranean/",
+      "q": "news"
+    },
+    "addedAt": "2026-11-30T14:14:52.828Z",
+    "orgs": [
+      "Navy",
+      "U.S. Naval Forces Europe"
+    ]
+  },
+  {
+    "id": "u-20261130-japan-s-acquisition-chief-checks-on-railgun-and-em",
+    "d": "2026-11-30",
+    "title": "Japan’s acquisition chief checks on railgun and EMP research",
+    "body": "The head of Japan's defense acquisition agency visited the lab where the country tests its railguns on Monday, getting briefed on railgun work, unmanned amphibious technology and electromagnetic pulse, or EMP, research.",
+    "why": "",
+    "sectors": [
+      "global"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/japans-acquisition-chief-checks-on-railgun-and-emp-research/",
+      "q": "news"
+    },
+    "addedAt": "2026-11-30T14:14:52.828Z",
+    "orgs": []
+  },
+  {
+    "id": "u-20261130-europe-s-launch-crunch-means-every-kilo-counts",
+    "d": "2026-11-30",
+    "title": "Europe’s launch crunch means every kilo counts",
+    "body": "Arianespace, the French launch services provider, launched 36 broadband satellites into orbit for Amazon this month. Amazon has now booked 24 Ariane 6 flights, six more than it had on order at the start of September.",
+    "why": "",
+    "sectors": [
+      "space",
+      "global"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "SpaceNews",
+      "u": "https://spacenews.com/europes-launch-crunch-means-every-kilo-counts/",
+      "q": "news"
+    },
+    "addedAt": "2026-11-30T14:14:52.828Z",
+    "orgs": [
+      "Arianespace",
+      "Amazon"
+    ]
+  },
+  {
+    "id": "u-20261130-hhs-finance-leader-gustav-chiarello-to-keynote-202",
+    "d": "2026-11-30",
+    "title": "HHS’ Finance Leader Gustav Chiarello to Keynote 2026 Healthcare Summit",
+    "body": "Gustav Chiarello, HHS financial resources assistant secretary, will discuss budget and acquisition at the 2026 Healthcare Summit.",
+    "why": "",
+    "sectors": [
+      "policy"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "GovConWire",
+      "u": "https://www.govconwire.com/articles/chiarello-hhs-2026-healthcare-summit-keynote-govcon-ai-aero",
+      "q": "news"
+    },
+    "addedAt": "2026-11-30T14:14:52.828Z",
+    "orgs": [
+      "HHS"
+    ]
+  },
+  {
+    "id": "u-20261130-armenia-tells-russia-it-doesn-t-need-its-base-in-g",
+    "d": "2026-11-30",
+    "title": "Armenia tells Russia it doesn’t need its base in Gyumri",
+    "body": "Armenia does not need Russia's military base on its soil and wants Moscow to say whether it plans to keep it, Prime Minister Nikol Pashinyan said, days before he travels to Moscow for talks with Russian President Vladimir Putin.",
+    "why": "",
+    "sectors": [
+      "adversary"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/armenia-tells-russia-it-doesnt-need-its-base-in-gyumri/",
+      "q": "news"
+    },
+    "addedAt": "2026-11-30T14:14:52.828Z",
+    "orgs": []
+  },
+  {
+    "id": "u-20261130-u-s-flies-more-weapons-to-nigeria-keeps-the-cargo-",
+    "d": "2026-11-30",
+    "title": "U.S. flies more weapons to Nigeria, keeps the cargo secret",
+    "body": "A U.S. Air Force C-17 Globemaster III has flown another load of American military equipment into Nigeria, as Washington steps up support for Abuja's fight against Islamic State fighters weeks before Nigeria's national elections.",
+    "why": "",
+    "sectors": [
+      "air"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/u-s-flies-more-weapons-to-nigeria-keeps-the-cargo-secret/",
+      "q": "news"
+    },
+    "addedAt": "2026-11-30T14:14:52.828Z",
+    "orgs": [
+      "S. Air Force"
+    ]
+  },
+  {
     "id": "u-20261129-saab-to-supply-ukraine-with-giraffe-1x-radars-in-4",
     "d": "2026-11-29",
     "title": "Saab to supply Ukraine with Giraffe 1X radars in $493M deal",
@@ -222,6 +561,28 @@
     "orgs": [
       "Isar Aerospace"
     ]
+  },
+  {
+    "id": "u-20261128-ukrainian-mothership-that-launched-benghazi-sea-dr",
+    "d": "2026-11-28",
+    "title": "Ukrainian Mothership That Launched Benghazi Sea Drone Attacks Hunted By Russia: Report",
+    "body": "Russia is reportedly stepping up efforts to find the mothership Ukraine said it used to launch uncrewed surface vessels (USVs) to strike ships in and near a port in Libya.",
+    "why": "Ukraine can now hit Russian ships 1,000+ miles from the Black Sea, so Russia's Mediterranean basing in Libya is exposed. Expect demand for port force-protection and counter-USV sensing.",
+    "sectors": [
+      "air",
+      "sea",
+      "adversary",
+      "global"
+    ],
+    "type": "Conflict & allies",
+    "companies": [],
+    "src": {
+      "t": "The War Zone",
+      "u": "https://www.twz.com/news-features/ukrainian-mothership-that-launched-benghazi-sea-drone-attacks-hunted-by-russia-report",
+      "q": "news"
+    },
+    "addedAt": "2026-11-30T14:14:52.828Z",
+    "orgs": []
   },
   {
     "id": "u-20261127-space-force-reopens-13-billion-satellite-services-",

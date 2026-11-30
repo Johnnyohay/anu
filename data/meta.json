@@ -69,13 +69,17 @@
       ]
     }
   ],
-  "collectedAt": "2026-11-29T21:32:11.410Z",
+  "collectedAt": "2026-11-30T14:14:52.828Z",
   "feedHealth": {
-    "checkedAt": "2026-11-29T21:32:11.410Z",
+    "checkedAt": "2026-11-30T14:14:52.828Z",
     "flags": [
       {
         "name": "DefenseScoop",
         "flag": "stale: newest item 2026-11-25 is more than 2 days old"
+      },
+      {
+        "name": "USNI News",
+        "flag": "stale: newest item 2026-11-27 is more than 2 days old"
       },
       {
         "name": "Air & Space Forces",
@@ -83,7 +87,7 @@
       },
       {
         "name": "ExecutiveGov",
-        "flag": "0 items for 6 straight runs (HTTP 403)"
+        "flag": "0 items for 7 straight runs (HTTP 403)"
       },
       {
         "name": "Defense One",
@@ -92,13 +96,9 @@
       {
         "name": "U.S. Department of War",
         "flag": "stale: newest item 2026-11-26 is more than 2 days old"
-      },
-      {
-        "name": "GovConWire",
-        "flag": "stale: newest item 2026-11-25 is more than 2 days old"
       }
     ]
   },
-  "week": "439 stories since 2026-11-15, led by drones (91), space (54), allies (48).",
-  "weekAsOf": "2026-11-29"
+  "week": "447 stories since 2026-11-16, led by drones (92), space (59), ships (48).",
+  "weekAsOf": "2026-11-30"
 }
