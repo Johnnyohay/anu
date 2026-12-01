@@ -1,5 +1,128 @@
 [
   {
+    "id": "u-20261201-yfq-42a-vengeance-fires-its-first-missile-and-did-",
+    "d": "2026-12-01",
+    "title": "YFQ-42A Vengeance Fires Its First Missile And Did It From Its Weapons Bay",
+    "body": "General Atomics' YFQ-42A Vengeance Collaborative Combat Aircraft (CCA) drone has let loose its first weapon.",
+    "why": "",
+    "sectors": [
+      "strike",
+      "air"
+    ],
+    "type": "",
+    "companies": [
+      "General Atomics",
+      "Combat Aircraft"
+    ],
+    "src": {
+      "t": "The War Zone",
+      "u": "https://www.twz.com/air/yfq-42a-vengeance-fires-its-first-missile-and-did-it-from-its-weapons-bay",
+      "q": "news"
+    },
+    "addedAt": "2026-12-01T04:22:10.464Z",
+    "orgs": [
+      "General Atomics",
+      "Combat Aircraft"
+    ]
+  },
+  {
+    "id": "u-20261201-not-an-accident-russian-missiles-hit-poland-as-ukr",
+    "d": "2026-12-01",
+    "title": "‘Not an accident’: Russian missiles hit Poland as Ukraine’s allies wrap first major postwar force drill",
+    "body": "KYIV, Ukraine — The first major military exercise of Ukraine's allies in the Coalition of the Willing has concluded and been deemed a show of strength by participating officials, even after Russian cruise missiles again crossed into Polish airspace the day…",
+    "why": "",
+    "sectors": [
+      "strike",
+      "global",
+      "adversary"
+    ],
+    "type": "",
+    "companies": [
+      "Coalition of the Willing"
+    ],
+    "src": {
+      "t": "Defense News",
+      "u": "https://www.defensenews.com/global/europe/2026/11/30/not-an-accident-russian-missiles-hit-poland-as-ukraines-allies-wrap-first-major-postwar-force-drill/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-01T04:22:10.464Z",
+    "orgs": [
+      "Coalition of the Willing"
+    ]
+  },
+  {
+    "id": "u-20261201-space-force-wants-more-satcom-providers-in-vendor-",
+    "d": "2026-12-01",
+    "title": "Space Force Wants More SATCOM Providers in Vendor Pool",
+    "body": "The Space Force is preparing to add new vendors to a $13 billion satellite communications program, while it also develops a Space Data Network comprised of both government and commercial satellites.",
+    "why": "",
+    "sectors": [
+      "space"
+    ],
+    "type": "",
+    "companies": [
+      "Space Data Network"
+    ],
+    "src": {
+      "t": "Air & Space Forces",
+      "u": "https://www.airandspaceforces.com/space-force-wants-more-satcom-providers-in-vendor-pool/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-01T04:22:10.464Z",
+    "orgs": [
+      "Space Force",
+      "Pool",
+      "Space Data Network"
+    ]
+  },
+  {
+    "id": "u-20261201-new-mh-60r-cg-u-s-coast-guard-helicopter-unveiled",
+    "d": "2026-12-01",
+    "title": "New MH-60R/CG U.S. Coast Guard Helicopter Unveiled",
+    "body": "Sikorsky, through its parent company Lockheed Martin, has unveiled a new version of the venerable H-60 helicopter now in development for the U.S. Coast Guard .",
+    "why": "",
+    "sectors": [
+      "primes"
+    ],
+    "type": "",
+    "companies": [
+      "Lockheed Martin"
+    ],
+    "src": {
+      "t": "The War Zone",
+      "u": "https://www.twz.com/sea/new-mh-60r-cg-u-s-coast-guard-helicopter-unveiled",
+      "q": "news"
+    },
+    "addedAt": "2026-12-01T04:22:10.464Z",
+    "orgs": [
+      "Sikorsky",
+      "Lockheed Martin",
+      "U.S. Coast Guard"
+    ]
+  },
+  {
+    "id": "u-20261201-how-ai-will-change-the-way-the-air-force-does-warg",
+    "d": "2026-12-01",
+    "title": "How AI Will Change the Way the Air Force Does Wargames",
+    "body": "The growth of artificial intelligence will transform military wargaming in the years to come, a top Air Force official said Nov. 30—not just in how the service prepares participants acting as U.S. forces, but also in how it simulates adversary forces.",
+    "why": "",
+    "sectors": [
+      "ai",
+      "air"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Air & Space Forces",
+      "u": "https://www.airandspaceforces.com/how-ai-will-change-air-force-wargames/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-01T04:22:10.464Z",
+    "orgs": [
+      "Air Force"
+    ]
+  },
+  {
     "id": "u-20261130-pratt-whitney-books-2-5b-navy-contract-for-f135-en",
     "d": "2026-11-30",
     "title": "Pratt Whitney Books $2.5B Navy Contract for F135 Engine Sustainment",
@@ -337,6 +460,806 @@
     "orgs": [
       "S. Air Force"
     ]
+  },
+  {
+    "id": "u-20261130-startup-tied-to-donald-trump-jr-could-get-historic",
+    "d": "2026-11-30",
+    "title": "Startup tied to Donald Trump Jr. could get historic $15B Pentagon loan",
+    "body": "In what would rank among the largest government loans in U.S. history, the Pentagon is considering extending $15 billion to a California-based startup with financial ties to Donald Trump Jr., according to interviews and records reviewed by ProPublica.",
+    "why": "",
+    "sectors": [
+      "policy"
+    ],
+    "type": "Contract",
+    "companies": [],
+    "src": {
+      "t": "Defense One",
+      "u": "https://www.defenseone.com/business/2026/11/startup-trump-loan-pentagon/417466/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-01T04:22:10.464Z",
+    "orgs": [
+      "Pentagon",
+      "ProPublica"
+    ]
+  },
+  {
+    "id": "u-20261130-space-force-wants-commercial-weather-data-congress",
+    "d": "2026-11-30",
+    "title": "Space Force wants commercial weather data. Congress should say yes.",
+    "body": "When I served as a Green Beret, the weather forecast was some of the most important intelligence we had — and the one we trusted least.",
+    "why": "",
+    "sectors": [
+      "space",
+      "policy"
+    ],
+    "type": "Policy & budget",
+    "companies": [
+      "Green Beret"
+    ],
+    "src": {
+      "t": "DefenseScoop",
+      "u": "https://defensescoop.com/2026/11/30/space-force-commercial-weather-data-congress/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-01T04:22:10.464Z",
+    "orgs": [
+      "Space Force",
+      "Congress",
+      "Green Beret"
+    ]
+  },
+  {
+    "id": "u-20261130-george-washington-carrier-strike-group-now-in-the-",
+    "d": "2026-11-30",
+    "title": "George Washington Carrier Strike Group Now in the South China Sea",
+    "body": "Nimitz-class aircraft carrier USS George Washington (CVN-73) transits the Singapore Strait, Nov. 29, 2026. US Navy photo.",
+    "why": "",
+    "sectors": [
+      "sea",
+      "adversary"
+    ],
+    "type": "",
+    "companies": [
+      "Washington Carrier Strike Group",
+      "George Washington"
+    ],
+    "src": {
+      "t": "USNI News",
+      "u": "https://news.usni.org/2026/11/30/george-washington-carrier-strike-group-now-in-the-south-china-sea",
+      "q": "news"
+    },
+    "addedAt": "2026-12-01T04:22:10.464Z",
+    "orgs": [
+      "Washington Carrier Strike Group",
+      "George Washington",
+      "US Navy"
+    ]
+  },
+  {
+    "id": "u-20261130-palantir-s-300-million-poland-deal-expands-militar",
+    "d": "2026-11-30",
+    "title": "Palantir’s $300 million Poland deal expands military AI footprint",
+    "body": "Proliferation of satellite imagery and other intelligence sources is fueling demand for automated analysis.",
+    "why": "",
+    "sectors": [
+      "ai",
+      "global",
+      "space"
+    ],
+    "type": "",
+    "companies": [
+      "Palantir"
+    ],
+    "src": {
+      "t": "SpaceNews",
+      "u": "https://spacenews.com/palantirs-300-million-poland-deal-expands-military-ai-footprint/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-01T04:22:10.464Z",
+    "orgs": [
+      "Palantir"
+    ]
+  },
+  {
+    "id": "u-20261130-uk-pumps-extra-2-9b-into-troubled-ajax-program-cle",
+    "d": "2026-11-30",
+    "title": "UK pumps extra $2.9B into troubled Ajax program, clears leaders of hiding safety problems",
+    "body": "The Simcock Review found no evidence that leaders knowingly or consciously concealed safety concerns from Ministers or senior management, said Luke Pollard, UK Minister for Defense Readiness and Industry.",
+    "why": "",
+    "sectors": [
+      "global"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Breaking Defense",
+      "u": "https://breakingdefense.com/2026/11/uk-pumps-extra-2-9b-into-troubled-ajax-program-clears-leaders-of-hiding-safety-problems/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-01T04:22:10.464Z",
+    "orgs": [
+      "Ajax"
+    ]
+  },
+  {
+    "id": "u-20261130-uae-s-edge-group-unveils-shaheen-drone-interceptor",
+    "d": "2026-11-30",
+    "title": "UAE’s EDGE Group unveils Shaheen drone interceptor",
+    "body": "UAE's EDGE Group unveils Shaheen drone interceptor.",
+    "why": "",
+    "sectors": [
+      "air",
+      "missiledef"
+    ],
+    "type": "",
+    "companies": [
+      "EDGE Group"
+    ],
+    "src": {
+      "t": "Breaking Defense",
+      "u": "https://breakingdefense.com/2026/11/uaes-edge-group-unveils-shaheen-drone-interceptor/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-01T04:22:10.464Z",
+    "orgs": [
+      "EDGE Group"
+    ]
+  },
+  {
+    "id": "u-20261130-hegseth-s-warrior-pay-modernization-initiative-inc",
+    "d": "2026-11-30",
+    "title": "Hegseth’s ‘Warrior Pay Modernization’ initiative includes cloud-native system and mobile app",
+    "body": "Digital modernization is a key element of the planned overhaul of the U.S. military's pay system that Secretary of Defense Pete Hegseth recently ordered the Pentagon comptroller to oversee.",
+    "why": "",
+    "sectors": [
+      "policy"
+    ],
+    "type": "Policy & budget",
+    "companies": [],
+    "src": {
+      "t": "DefenseScoop",
+      "u": "https://defensescoop.com/2026/11/30/hegseth-military-pay-system-modernization-memo/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-01T04:22:10.464Z",
+    "orgs": []
+  },
+  {
+    "id": "u-20261130-congress-and-the-pentagon-must-rebuild-trust-our-c",
+    "d": "2026-11-30",
+    "title": "‘Congress and the Pentagon must rebuild trust. Our common defense depends on it.’",
+    "body": "America's founders and framers designed our government to force different parties and different branches to work together. For U.S.",
+    "why": "",
+    "sectors": [
+      "policy"
+    ],
+    "type": "Policy & budget",
+    "companies": [],
+    "src": {
+      "t": "Defense News",
+      "u": "https://www.defensenews.com/opinion/2026/11/30/congress-and-the-pentagon-must-rebuild-trust-our-common-defense-depends-on-it/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-01T04:22:10.464Z",
+    "orgs": [
+      "Congress",
+      "Pentagon"
+    ]
+  },
+  {
+    "id": "u-20261130-rheinmetall-finishes-first-f-35-mid-section-at-hig",
+    "d": "2026-11-30",
+    "title": "Rheinmetall finishes first F-35 mid-section at high-tech plant in rural Germany",
+    "body": "WEEZE, Germany — German defense giant Rheinmetall has finished work on the first F-35A center fuselage section at its plant here, priming a fresh pipeline for such parts from rural western Germany to Lockheed Martin's warplane production hub in Fort Worth,…",
+    "why": "",
+    "sectors": [
+      "air",
+      "global",
+      "primes"
+    ],
+    "type": "",
+    "companies": [
+      "Lockheed Martin"
+    ],
+    "src": {
+      "t": "Defense News",
+      "u": "https://www.defensenews.com/global/europe/2026/11/30/rheinmetall-finishes-first-f-35-mid-section-at-high-tech-plant-in-rural-germany/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-01T04:22:10.464Z",
+    "orgs": [
+      "Rheinmetall",
+      "Lockheed Martin"
+    ]
+  },
+  {
+    "id": "u-20261130-poland-picks-palantir-s-maven-to-power-military-de",
+    "d": "2026-11-30",
+    "title": "Poland picks Palantir’s Maven to power military decision-making with AI",
+    "body": "WARSAW, Poland — Poland's Ministry of National Defence has signed a contract with American technology and software company Palantir Technologies to secure its Maven Smart System software and support military decision-making with artificial intelligence (AI).",
+    "why": "",
+    "sectors": [
+      "ai",
+      "global"
+    ],
+    "type": "",
+    "companies": [
+      "Palantir"
+    ],
+    "src": {
+      "t": "Defense News",
+      "u": "https://www.defensenews.com/global/europe/2026/11/30/poland-picks-palantirs-maven-to-power-military-decision-making-with-ai/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-01T04:22:10.464Z",
+    "orgs": [
+      "Ministry of National Defence",
+      "Palantir Technologies",
+      "Maven"
+    ]
+  },
+  {
+    "id": "u-20261130-aerospacelab-rebrands-as-ectro-opens-new-satellite",
+    "d": "2026-11-30",
+    "title": "Aerospacelab rebrands as Ectro, opens new satellite ‘megafactory’ in Belgium to fulfill IRIS² contract",
+    "body": "Correction: This article has been updated to reflect that Aerospacelab has rebranded as Ectro.",
+    "why": "",
+    "sectors": [
+      "space"
+    ],
+    "type": "Contract",
+    "companies": [],
+    "src": {
+      "t": "SpaceNews",
+      "u": "https://spacenews.com/aerospacelab-opens-new-satellite-megafactory-in-belgium-to-fulfill-iris%c2%b2-contract/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-01T04:22:10.464Z",
+    "orgs": [
+      "Aerospacelab",
+      "Ectro"
+    ]
+  },
+  {
+    "id": "u-20261130-elbit-shows-how-troops-could-fight-off-drone-swarm",
+    "d": "2026-11-30",
+    "title": "Elbit shows how troops could fight off drone swarms",
+    "body": "Israel's Elbit Systems has unveiled an autonomous interceptor drone called Iron Hawk and a 30mm cannon round that explodes next to a drone instead of having to hit it, as armies hunt for cheap ways to stop small attack drones.",
+    "why": "",
+    "sectors": [
+      "air",
+      "cuas",
+      "global"
+    ],
+    "type": "",
+    "companies": [
+      "Elbit Systems"
+    ],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/elbit-shows-how-troops-could-fight-off-drone-swarms/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-01T04:22:10.464Z",
+    "orgs": [
+      "Elbit Systems"
+    ]
+  },
+  {
+    "id": "u-20261130-ukraine-shows-one-of-its-most-prized-weapons-for-t",
+    "d": "2026-11-30",
+    "title": "Ukraine Shows One Of Its Most Prized Weapons For The First Time",
+    "body": "Ukraine has publicly revealed its Saab 340 airborne early warning and control (AEW&C) aircraft for the first time, releasing imagery of the Swedish-supplied plane on the ground and making a low pass.",
+    "why": "",
+    "sectors": [
+      "global"
+    ],
+    "type": "Tech milestone",
+    "companies": [],
+    "src": {
+      "t": "The War Zone",
+      "u": "https://www.twz.com/air/ukraine-shows-one-of-its-most-prized-weapons-for-the-first-time",
+      "q": "news"
+    },
+    "addedAt": "2026-12-01T04:22:10.464Z",
+    "orgs": []
+  },
+  {
+    "id": "u-20261130-turkey-taking-key-role-in-establishing-nato-3-0",
+    "d": "2026-11-30",
+    "title": "Turkey Taking Key Role in Establishing NATO 3.0",
+    "body": "Secretary of War Pete Hegseth held a bilateral discussion with Turkish Defense Minister Yaşar Güler at the Pentagon.",
+    "why": "",
+    "sectors": [
+      "global",
+      "policy"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "U.S. Department of War",
+      "u": "https://www.war.gov/News/News-Stories/Article/Article/4661453/turkey-taking-key-role-in-establishing-nato-30/",
+      "q": "primary"
+    },
+    "addedAt": "2026-12-01T04:22:10.464Z",
+    "orgs": [
+      "NATO",
+      "Pentagon"
+    ]
+  },
+  {
+    "id": "u-20261130-centcom-forces-destroy-iranian-sea-drone-in-strait",
+    "d": "2026-11-30",
+    "title": "Centcom Forces Destroy Iranian Sea Drone in Strait of Hormuz",
+    "body": "U.S. Central Command forces struck an Iranian unmanned surface vessel that was attempting to lay sea mines in the Strait of Hormuz.",
+    "why": "",
+    "sectors": [
+      "air",
+      "sea",
+      "adversary"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "U.S. Department of War",
+      "u": "https://www.war.gov/News/News-Stories/Article/Article/4660964/centcom-forces-destroy-iranian-sea-drone-in-strait-of-hormuz/",
+      "q": "primary"
+    },
+    "addedAt": "2026-12-01T04:22:10.464Z",
+    "orgs": [
+      "Drone",
+      "U.S. Central Command"
+    ]
+  },
+  {
+    "id": "u-20261130-italy-assessing-the-m-346f-light-fighter-for-drone",
+    "d": "2026-11-30",
+    "title": "Italy assessing the M-346F light fighter for drone warfare",
+    "body": "Several defense manufacturers have positioned their lighter fighters and turboprop aircraft as suitable for counter-drone warfare to offer militaries a cheaper alternative to countering slower-moving aerial targets.",
+    "why": "",
+    "sectors": [
+      "air",
+      "cuas"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Breaking Defense",
+      "u": "https://breakingdefense.com/2026/11/italy-assessing-the-m-346f-light-fighter-for-drone-warfare/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-01T04:22:10.464Z",
+    "orgs": []
+  },
+  {
+    "id": "u-20261130-with-american-rheinmetall-out-of-common-tactical-t",
+    "d": "2026-11-30",
+    "title": "With American Rheinmetall out of Common Tactical Truck program for now, Army mum on acquisition plan",
+    "body": "The other companies who are known to be at least previously involved in the program have been mum about their involvement. The Army has also declined to reveal many details on how it plans to acquire its CTTs.",
+    "why": "",
+    "sectors": [
+      "policy"
+    ],
+    "type": "",
+    "companies": [
+      "American Rheinmetall"
+    ],
+    "src": {
+      "t": "Breaking Defense",
+      "u": "https://breakingdefense.com/2026/11/with-american-rheinmetall-out-of-common-tactical-truck-program-for-now-army-mum-on-acquisition-plan/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-01T04:22:10.464Z",
+    "orgs": [
+      "American Rheinmetall",
+      "Army"
+    ]
+  },
+  {
+    "id": "u-20261130-us-blows-up-iranian-drone-in-struggle-against-magn",
+    "d": "2026-11-30",
+    "title": "US blows up Iranian drone in struggle against magnetic mines",
+    "body": "A U.S. warplane blew up an Iranian unmanned surface vessel in the Strait of Hormuz with a direct hit yesterday amid hotly contested efforts to clear the vital shipping route of magnetic sea mines.",
+    "why": "",
+    "sectors": [
+      "air",
+      "sea",
+      "adversary"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defense News",
+      "u": "https://www.defensenews.com/news/2026/11/30/us-blows-up-iranian-drone-in-struggle-against-magnetic-mines/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-01T04:22:10.464Z",
+    "orgs": []
+  },
+  {
+    "id": "u-20261130-ukraine-doubles-hits-on-russian-missile-launchers-",
+    "d": "2026-11-30",
+    "title": "Ukraine doubles hits on Russian missile launchers, ramping up mid-range strikes",
+    "body": "KYIV, Ukraine — Ukraine has doubled the number of successful hits on Russian Iskander and S-400 missile launchers this month as a global interceptor shortage and increasingly large missile barrages have pushed Kyiv to adopt a shoot-the-archer approach through…",
+    "why": "",
+    "sectors": [
+      "strike",
+      "global",
+      "adversary",
+      "missiledef"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defense News",
+      "u": "https://www.defensenews.com/global/europe/2026/11/30/ukraine-doubles-hits-on-russian-missile-launchers-ramping-up-mid-range-strikes/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-01T04:22:10.464Z",
+    "orgs": []
+  },
+  {
+    "id": "u-20261130-new-exotic-chinese-trimaran-naval-ship-caught-on-s",
+    "d": "2026-11-30",
+    "title": "New Exotic Chinese Trimaran Naval Ship Caught On Satellite Imagery",
+    "body": "We now have satellite imagery of what appears to be a trimaran naval vessel with a highly exotic design at a shipyard in the Chinese city of Shanghai, which Naval News first reported on earlier today.",
+    "why": "",
+    "sectors": [
+      "sea",
+      "space",
+      "adversary"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "The War Zone",
+      "u": "https://www.twz.com/news-features/new-exotic-chinese-trimaran-naval-ship-caught-on-satellite-imagery",
+      "q": "news"
+    },
+    "addedAt": "2026-12-01T04:22:10.464Z",
+    "orgs": [
+      "Naval News"
+    ]
+  },
+  {
+    "id": "u-20261130-pentagon-needs-billions-for-munitions-storage-bunk",
+    "d": "2026-11-30",
+    "title": "Pentagon Needs Billions For Munitions Storage Bunkers For All The New Weapons It’s Building",
+    "body": "As the military ramps up production of missiles, bombs and other munitions in an effort to restore and expand its stockpiles, the Pentagon says it will take billions of dollars to fix or replace existing storage facilities and build new ones to accommodate…",
+    "why": "",
+    "sectors": [
+      "strike",
+      "policy"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "The War Zone",
+      "u": "https://www.twz.com/air/pentagon-needs-billions-for-munitions-storage-bunkers-for-all-the-new-weapons-its-building",
+      "q": "news"
+    },
+    "addedAt": "2026-12-01T04:22:10.464Z",
+    "orgs": [
+      "Pentagon"
+    ]
+  },
+  {
+    "id": "u-20261130-chinese-fighters-bombers-patrol-at-scarborough-sho",
+    "d": "2026-11-30",
+    "title": "Chinese Fighters, Bombers Patrol at Scarborough Shoal Near Philippine Forces",
+    "body": "Chinese H-6 bomber with YJ-12 anti-ship missiles sorties for Scarborough Shoal, released Nov. 29, 2026. PLA STC image.",
+    "why": "",
+    "sectors": [
+      "air",
+      "global",
+      "strike",
+      "adversary"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "USNI News",
+      "u": "https://news.usni.org/2026/11/30/chinese-fighters-bombers-patrol-at-scarborough-shoal-near-philippine-forces",
+      "q": "news"
+    },
+    "addedAt": "2026-12-01T04:22:10.464Z",
+    "orgs": []
+  },
+  {
+    "id": "u-20261130-china-launches-new-highly-retrograde-spy-spacecraf",
+    "d": "2026-11-30",
+    "title": "China launches new highly retrograde spy spacecraft, sends four satellites into orbit from new pad",
+    "body": "HELSINKI — China added a fourth satellite to an unusual retrograde reconnaissance constellation and flew a Long March 6C from a new launch pad at Taiyuan.",
+    "why": "",
+    "sectors": [
+      "space",
+      "adversary",
+      "sensing"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "SpaceNews",
+      "u": "https://spacenews.com/china-launches-new-highly-retrograde-spy-spacecraft-sends-four-satellites-into-orbit-from-new-pad/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-01T04:22:10.464Z",
+    "orgs": []
+  },
+  {
+    "id": "u-20261130-isar-aerospace-announces-plans-for-reusable-heavy-",
+    "d": "2026-11-30",
+    "title": "Isar Aerospace announces plans for reusable heavy-lift launch vehicle",
+    "body": "Isar Aerospace, whose Spectrum small launch vehicle reached orbit for the first time in September, has rolled out plans to develop a much larger rocket.",
+    "why": "",
+    "sectors": [
+      "space"
+    ],
+    "type": "",
+    "companies": [
+      "Isar Aerospace"
+    ],
+    "src": {
+      "t": "SpaceNews",
+      "u": "https://spacenews.com/isar-aerospace-announces-plans-for-reusable-heavy-lift-launch-vehicle/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-01T04:22:10.464Z",
+    "orgs": [
+      "Isar Aerospace",
+      "Spectrum"
+    ]
+  },
+  {
+    "id": "u-20261130-elite-spanish-police-unit-s-vehicle-now-carries-dr",
+    "d": "2026-11-30",
+    "title": "Elite Spanish police unit’s vehicle now carries drone killers",
+    "body": "Drones that hunt other drones are being fitted to a police tactical vehicle in Spain, and Europe's elite counter-terrorism units are getting a close look.",
+    "why": "",
+    "sectors": [
+      "air",
+      "global"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/elite-spanish-police-units-vehicle-now-carries-drone-killers/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-01T04:22:10.464Z",
+    "orgs": []
+  },
+  {
+    "id": "u-20261130-polish-firm-wins-10-year-deal-to-maintain-abrams-t",
+    "d": "2026-11-30",
+    "title": "Polish firm wins 10-year deal to maintain Abrams tank fleet",
+    "body": "Poland's entire fleet of 366 American-made Abrams tanks will be repaired and serviced in Poland under a 10-year deal signed on Monday.",
+    "why": "",
+    "sectors": [
+      "ground",
+      "global"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/polish-firm-wins-10-year-deal-to-maintain-abrams-tank-fleet/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-01T04:22:10.464Z",
+    "orgs": []
+  },
+  {
+    "id": "u-20261130-u-s-army-orders-moon-rover-based-robotic-vehicle-f",
+    "d": "2026-11-30",
+    "title": "U.S. Army orders Moon rover-based robotic vehicle from Canada",
+    "body": "A six-wheeled electric unmanned ground vehicle built with technology from Canada's lunar rover program is headed to the U.S. Army.",
+    "why": "",
+    "sectors": [
+      "ground",
+      "policy"
+    ],
+    "type": "Contract",
+    "companies": [],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/u-s-army-orders-moon-rover-based-robot-from-canada/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-01T04:22:10.464Z",
+    "orgs": [
+      "U.S. Army"
+    ]
+  },
+  {
+    "id": "u-20261130-russia-s-tu-95-fleet-down-to-24-active-bombers-ana",
+    "d": "2026-11-30",
+    "title": "Russia’s Tu-95 fleet down to 24 active bombers, analysts say",
+    "body": "Only 24 of the 55 Tu-95MS strategic bombers Russia had before its full-scale invasion of Ukraine still appear to be in active use, and 22 of them are parked at a single base in the Far East, according to a satellite count by open-source analysts.",
+    "why": "",
+    "sectors": [
+      "air",
+      "space",
+      "adversary",
+      "global"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/russias-tu-95-fleet-down-to-24-active-bombers-analysts-say/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-01T04:22:10.464Z",
+    "orgs": []
+  },
+  {
+    "id": "u-20261130-israeli-startup-tests-laser-that-can-down-a-drone-",
+    "d": "2026-11-30",
+    "title": "Israeli startup tests laser that can down a drone in 2 seconds",
+    "body": "Israeli startup Esh-Tech has spent two weeks firing its DroneLight laser at targets in the field alongside defense partners, the company said, in the latest test of a weapon designed to burn drones out of the sky in one to two seconds. Two intense weeks.",
+    "why": "",
+    "sectors": [
+      "cuas",
+      "air"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/israeli-startup-tests-laser-that-can-down-a-drone-in-2-seconds/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-01T04:22:10.464Z",
+    "orgs": [
+      "Esh-Tech"
+    ]
+  },
+  {
+    "id": "u-20261130-indian-drone-maker-taps-croatian-tech-to-mass-prod",
+    "d": "2026-11-30",
+    "title": "Indian drone maker taps Croatian tech to mass-produce FPVs",
+    "body": "Croatian drone maker Orqa estimates that its parts are already inside 80% of India's drones. Now it wants to help build complete ones there.",
+    "why": "",
+    "sectors": [
+      "air",
+      "global"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/indian-drone-maker-taps-croatian-tech-to-mass-produce-fpvs/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-01T04:22:10.464Z",
+    "orgs": [
+      "Orqa"
+    ]
+  },
+  {
+    "id": "u-20261130-ukrainian-veterans-build-mockingbird-to-fake-enemy",
+    "d": "2026-11-30",
+    "title": "Ukrainian veterans build Mockingbird to fake enemy radar signals",
+    "body": "A company founded by a Ukrainian veteran says it has built an electronic decoy that can copy almost any radio signal, from a tank's radio set to an air defense radar, to trick the enemy into chasing targets that are not there.",
+    "why": "",
+    "sectors": [
+      "sensing",
+      "missiledef",
+      "ground"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/ukrainian-veterans-build-mockingbird-to-fake-enemy-radar-signals/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-01T04:22:10.464Z",
+    "orgs": []
+  },
+  {
+    "id": "u-20261130-pakistan-to-send-troops-to-saudi-arabia-as-riyadh-",
+    "d": "2026-11-30",
+    "title": "Pakistan to send troops to Saudi Arabia as Riyadh fends off Houthi attacks",
+    "body": "Islamabad did not say precisely what the troops would do, but said the move reflects Pakistan's unwavering commitment to the security, sovereignty and territorial integrity of the Kingdom of Saudi Arabia.",
+    "why": "",
+    "sectors": [
+      "adversary"
+    ],
+    "type": "Conflict & allies",
+    "companies": [],
+    "src": {
+      "t": "Breaking Defense",
+      "u": "https://breakingdefense.com/2026/11/pakistan-to-send-troops-to-saudi-arabia-as-riyadh-fends-of-houthi-attacks/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-01T04:22:10.464Z",
+    "orgs": []
+  },
+  {
+    "id": "u-20261130-high-speed-compound-version-of-china-s-z-20-black-",
+    "d": "2026-11-30",
+    "title": "High-Speed Compound Version Of China’s Z-20 Black Hawk Clone Breaks Cover",
+    "body": "The unusual configuration points to a possible Chinese effort to develop a compound helicopter, combining the vertical takeoff and landing capabilities of a conventional rotorcraft with additional propulsion and aerodynamic lift to improve high-speed…",
+    "why": "",
+    "sectors": [
+      "adversary"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "The War Zone",
+      "u": "https://www.twz.com/air/high-speed-compound-version-of-chinas-z-20-black-hawk-clone-breaks-cover",
+      "q": "news"
+    },
+    "addedAt": "2026-12-01T04:22:10.464Z",
+    "orgs": []
+  },
+  {
+    "id": "u-20261130-marines-sailors-prepare-to-deploy-as-the-kearsarge",
+    "d": "2026-11-30",
+    "title": "Marines, Sailors Prepare to Deploy as the Kearsarge ARG/MEU",
+    "body": "Wasp-class amphibious assault ship USS Kearsarge (LHD-3), transits the Atlantic Ocean during Surface Warfare Advanced Tactical Training (SWATT), Nov. 20, 2026. US Navy photo.",
+    "why": "",
+    "sectors": [
+      "sea"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "USNI News",
+      "u": "https://news.usni.org/2026/11/30/marines-sailors-prepare-to-deploy-as-the-kearsarge-arg-meu",
+      "q": "news"
+    },
+    "addedAt": "2026-12-01T04:22:10.464Z",
+    "orgs": [
+      "US Navy"
+    ]
+  },
+  {
+    "id": "u-20261130-usni-news-fleet-and-marine-tracker-nov-30-2026",
+    "d": "2026-11-30",
+    "title": "USNI News Fleet and Marine Tracker: Nov. 30, 2026",
+    "body": "These are the approximate positions of the U.S. Navy's deployed carrier strike groups and amphibious ready groups throughout the world as of Nov. 30, 2026, based on Navy and public data.",
+    "why": "",
+    "sectors": [
+      "sea"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "USNI News",
+      "u": "https://news.usni.org/2026/11/30/usni-news-fleet-and-marine-tracker-nov-30-2026",
+      "q": "news"
+    },
+    "addedAt": "2026-12-01T04:22:10.464Z",
+    "orgs": [
+      "USNI News Fleet",
+      "U.S. Navy"
+    ]
+  },
+  {
+    "id": "u-20261130-navies-shouldn-t-watch-the-sea-with-their-warships",
+    "d": "2026-11-30",
+    "title": "Navies shouldn’t watch the sea with their warships alone",
+    "body": "[Sponsored] Persistent ISR is an operational task crewed ships are asked to perform constantly, and one that uncrewed systems can increasingly deal with particularly in contested areas.",
+    "why": "",
+    "sectors": [
+      "sensing",
+      "sea"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Breaking Defense",
+      "u": "https://breakingdefense.com/2026/11/navies-shouldnt-watch-the-sea-with-their-warships-alone/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-01T04:22:10.464Z",
+    "orgs": []
   },
   {
     "id": "u-20261129-saab-to-supply-ukraine-with-giraffe-1x-radars-in-4",

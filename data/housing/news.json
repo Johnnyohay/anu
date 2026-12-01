@@ -75,6 +75,97 @@
   }
  },
  {
+  "id": "h-20261130-hud-seeks-key-manufactured-housing-committee-nomin",
+  "d": "2026-11-30",
+  "title": "HUD seeks key manufactured housing committee nominees",
+  "body": "The advisory panel advises on installation standards and HUD Code tied to ROAD permanent chassis removal provisions",
+  "topics": [
+   "policy"
+  ],
+  "states": [],
+  "src": {
+   "t": "HousingWire",
+   "u": "https://www.housingwire.com/articles/hud-manufactured-homes-committee/",
+   "q": "news"
+  }
+ },
+ {
+  "id": "h-20261130-new-jersey-passes-law-clarifying-treatment-of-seco",
+  "d": "2026-11-30",
+  "title": "New Jersey passes law clarifying treatment of second-lien reverse mortgages",
+  "body": "SB 1420, signed Nov. 20, clarifies reverse mortgages are not subject to equal payment schedule requirements",
+  "topics": [],
+  "states": [
+   "NJ"
+  ],
+  "src": {
+   "t": "HousingWire",
+   "u": "https://www.housingwire.com/articles/nj-reverse-mortgage-exemption/",
+   "q": "news"
+  }
+ },
+ {
+  "id": "h-20261130-luminate-bank-picks-up-sammamish-mortgage-assets-a",
+  "d": "2026-11-30",
+  "title": "Luminate Bank picks up Sammamish Mortgage assets and team",
+  "body": "Deal expands bank’s home lending footprint in the Pacific Northwest",
+  "topics": [],
+  "states": [],
+  "src": {
+   "t": "HousingWire",
+   "u": "https://www.housingwire.com/articles/luminate-bank-acquires-sammamish-mortgage/",
+   "q": "news"
+  }
+ },
+ {
+  "id": "h-20261130-did-buyers-get-forced-into-dual-agency-in-californ",
+  "d": "2026-11-30",
+  "title": "Did buyers get forced into dual agency in California new builds?",
+  "body": "Sonoma County case seeks class status for at least 730 buyers, trial is set for May 2027",
+  "topics": [
+   "sales"
+  ],
+  "states": [
+   "CA"
+  ],
+  "src": {
+   "t": "HousingWire",
+   "u": "https://www.housingwire.com/articles/w-real-estate-dual-agency-lawsuit/",
+   "q": "news"
+  }
+ },
+ {
+  "id": "h-20261130-what-thousands-of-cold-calls-taught-me-about-rate-",
+  "d": "2026-11-30",
+  "title": "What thousands of cold calls taught me about rate-shocked sellers",
+  "body": "Many homeowners prefer to stay put, even with mobility needs, rather than swap low-rate loans for 7% financing",
+  "topics": [
+   "rates",
+   "sales"
+  ],
+  "states": [],
+  "src": {
+   "t": "HousingWire",
+   "u": "https://www.housingwire.com/articles/rate-lock-sellers-insights/",
+   "q": "news"
+  }
+ },
+ {
+  "id": "h-20261130-nar-links-capital-gains-exclusions-to-638-000-miss",
+  "d": "2026-11-30",
+  "title": "NAR links capital gains exclusions to 638,000 missing listings",
+  "body": "Proposal would raise exclusions to $500,000 single and $1 million joint, then index to inflation",
+  "topics": [
+   "inventory"
+  ],
+  "states": [],
+  "src": {
+   "t": "HousingWire",
+   "u": "https://www.housingwire.com/articles/nar-capital-gains-exclusion/",
+   "q": "news"
+  }
+ },
+ {
   "id": "h-20261128-ai-vs-housing-a-battle-for-the-direction-of-mortga",
   "d": "2026-11-28",
   "title": "AI vs. housing: A battle for the direction of mortgage rates in 2027",
