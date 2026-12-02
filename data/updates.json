@@ -1,5 +1,454 @@
 [
   {
+    "id": "u-20261202-leidos-books-395m-ota-award-for-air-force-weapons-",
+    "d": "2026-12-02",
+    "title": "Leidos Books $395M OTA Award for Air Force Weapons Testing at Eglin",
+    "body": "Leidos has been tapped to provide environmental surveys, instrumented vessels and threat surrogates for the Air Force's 96th Test Wing.",
+    "why": "",
+    "sectors": [
+      "air",
+      "primes"
+    ],
+    "type": "Contract",
+    "companies": [
+      "Leidos Books"
+    ],
+    "src": {
+      "t": "GovConWire",
+      "u": "https://www.govconwire.com/articles/leidos-395m-ota-award-usaf-eglin-weapons-testing",
+      "q": "news"
+    },
+    "addedAt": "2026-12-02T12:06:23.748Z",
+    "orgs": [
+      "Leidos Books",
+      "Air Force",
+      "Test Wing"
+    ]
+  },
+  {
+    "id": "u-20261202-navy-plans-342m-undersea-warfare-decision-support-",
+    "d": "2026-12-02",
+    "title": "Navy Plans $342M Undersea Warfare Decision Support System IDIQ Contract",
+    "body": "The Navy has released a presolicitation notice for a $342M IDIQ to develop and sustain its undersea warfare decision support system.",
+    "why": "",
+    "sectors": [
+      "sea"
+    ],
+    "type": "Contract",
+    "companies": [],
+    "src": {
+      "t": "GovConWire",
+      "u": "https://www.govconwire.com/articles/navy-342m-undersea-warfare-decision-support-system-idiq",
+      "q": "news"
+    },
+    "addedAt": "2026-12-02T12:06:23.748Z",
+    "orgs": [
+      "Navy"
+    ]
+  },
+  {
+    "id": "u-20261202-company-behind-norad-s-attack-warning-computers-ge",
+    "d": "2026-12-02",
+    "title": "Company behind NORAD’s attack warning computers gets $84.5 million",
+    "body": "Amentum has won an $84.5 million sole-source task order to keep running and maintaining the computer systems that NORAD uses at Cheyenne Mountain to warn of missile, air and space attacks, through Dec. 20, 2027.",
+    "why": "Sole-source work through 2027 keeps NORAD on this program.",
+    "sectors": [
+      "strike",
+      "space"
+    ],
+    "type": "Contract",
+    "companies": [],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/company-behind-norads-attack-warning-computers-gets-84-5-million/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-02T12:06:23.748Z",
+    "orgs": [
+      "NORAD",
+      "Amentum"
+    ]
+  },
+  {
+    "id": "u-20261202-lithuania-signs-42-7m-deal-for-new-tank-range-near",
+    "d": "2026-12-02",
+    "title": "Lithuania signs $42.7M deal for new tank range near Belarus",
+    "body": "Lithuania has signed a contract worth more than $42.7 million (€39.3 million) to build a tank firing range at the Rūdninkai training area, where Germany is basing its new armored brigade, the country's defense ministry said Wednesday.",
+    "why": "",
+    "sectors": [
+      "ground",
+      "global"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/lithuania-signs-42-7m-deal-for-new-tank-range-near-belarus/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-02T12:06:23.748Z",
+    "orgs": []
+  },
+  {
+    "id": "u-20261202-thales-alenia-and-cisco-partner-on-european-orbita",
+    "d": "2026-12-02",
+    "title": "Thales Alenia and Cisco partner on European orbital data center concept",
+    "body": "Thales Alenia Space is partnering with Cisco to design a European orbital data center system that could enter service in the early 2030s.",
+    "why": "",
+    "sectors": [
+      "global",
+      "space"
+    ],
+    "type": "",
+    "companies": [
+      "Thales Alenia",
+      "Alenia Space"
+    ],
+    "src": {
+      "t": "SpaceNews",
+      "u": "https://spacenews.com/thales-alenia-and-cisco-partner-on-european-orbital-data-center-concept/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-02T12:06:23.748Z",
+    "orgs": [
+      "Thales Alenia",
+      "Cisco",
+      "Alenia Space"
+    ]
+  },
+  {
+    "id": "u-20261202-israel-flies-new-arrow-4-missile-interceptor-for-f",
+    "d": "2026-12-02",
+    "title": "Israel flies new Arrow 4 missile interceptor for first time",
+    "body": "Israel has flown its new Arrow 4 missile interceptor for the first time, the Israel Ministry of Defense and Israel Aerospace Industries announced this week, calling the test a major technological leap for the country's top-tier missile defense. Dr.",
+    "why": "",
+    "sectors": [
+      "missiledef",
+      "strike",
+      "global"
+    ],
+    "type": "Tech milestone",
+    "companies": [
+      "Israel Aerospace Industries"
+    ],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/israel-flies-new-arrow-4-missile-interceptor-for-first-time/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-02T12:06:23.748Z",
+    "orgs": [
+      "Israel Ministry of Defense",
+      "Israel Aerospace Industries"
+    ]
+  },
+  {
+    "id": "u-20261202-senate-democrats-propose-adding-iran-war-funding-r",
+    "d": "2026-12-02",
+    "title": "Senate Democrats propose adding Iran War funding restrictions to CR",
+    "body": "One of the sponsors, Sen. Tim Kaine, told reporters that Democrats were intrigued with the notion that that might be something we could get some Republican support for.",
+    "why": "",
+    "sectors": [
+      "policy",
+      "adversary"
+    ],
+    "type": "Policy & budget",
+    "companies": [],
+    "src": {
+      "t": "Breaking Defense",
+      "u": "https://breakingdefense.com/2026/12/senate-democrats-propose-adding-iran-war-funding-restrictions-to-cr/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-02T12:06:23.748Z",
+    "orgs": [
+      "Senate"
+    ]
+  },
+  {
+    "id": "u-20261202-golden-dome-faces-a-pivotal-2027-here-s-five-key-d",
+    "d": "2026-12-02",
+    "title": "Golden Dome Faces a Pivotal 2027. Here’s Five Key Developments in This Foundational Program",
+    "body": "The Golden Dome missile defense program is pressing ahead in 2027, despite an uncertain funding future. Here's five key developments.",
+    "why": "",
+    "sectors": [
+      "missiledef",
+      "strike"
+    ],
+    "type": "",
+    "companies": [
+      "Golden Dome"
+    ],
+    "src": {
+      "t": "GovConWire",
+      "u": "https://www.govconwire.com/articles/golden-dome-missile-defense-air-moving-target-indicator-amti-sdn",
+      "q": "news"
+    },
+    "addedAt": "2026-12-02T12:06:23.748Z",
+    "orgs": [
+      "Golden Dome"
+    ]
+  },
+  {
+    "id": "u-20261202-mark-gerencser-public-private-effort-needed-to-mod",
+    "d": "2026-12-02",
+    "title": "Mark Gerencser: Public-Private Effort Needed to Modernize Defense Industrial Base",
+    "body": "BENS Chairman Mark Gerencser has spotlighted honorees Dan Driscoll and Saronic's Dino Mavrookas at the Eisenhower Award Gala.",
+    "why": "",
+    "sectors": [
+      "mfg",
+      "sea"
+    ],
+    "type": "",
+    "companies": [
+      "Saronic"
+    ],
+    "src": {
+      "t": "GovConWire",
+      "u": "https://www.govconwire.com/articles/mark-gerencser-bens-defense-industrial-base-remarks",
+      "q": "news"
+    },
+    "addedAt": "2026-12-02T12:06:23.748Z",
+    "orgs": [
+      "Industrial",
+      "Saronic"
+    ]
+  },
+  {
+    "id": "u-20261202-procentrix-acquires-humanit-assets-adds-aws-appian",
+    "d": "2026-12-02",
+    "title": "Procentrix Acquires HumanIT Assets, Adds AWS, Appian Oracle Expertise",
+    "body": "Procentrix expects the acquisition to expand its Department of War customer relationships and defense market presence.",
+    "why": "",
+    "sectors": [
+      "capital"
+    ],
+    "type": "M&A & IPO",
+    "companies": [],
+    "src": {
+      "t": "GovConWire",
+      "u": "https://www.govconwire.com/articles/procentrix-acquires-humanit-assets-aws-appian-oracle",
+      "q": "news"
+    },
+    "addedAt": "2026-12-02T12:06:23.748Z",
+    "orgs": [
+      "Procentrix",
+      "Department of War"
+    ]
+  },
+  {
+    "id": "u-20261202-what-will-missile-defense-look-like-in-2046",
+    "d": "2026-12-02",
+    "title": "What will missile defense look like in 2046?",
+    "body": "The Breaking Defense roundtable ends with a simple but extremely difficult to answer question.",
+    "why": "",
+    "sectors": [
+      "missiledef",
+      "strike"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Breaking Defense",
+      "u": "https://breakingdefense.com/2026/12/what-will-missile-defense-look-like-in-2046/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-02T12:06:23.748Z",
+    "orgs": []
+  },
+  {
+    "id": "u-20261202-how-drones-and-hypersonic-missiles-are-shaping-nav",
+    "d": "2026-12-02",
+    "title": "How drones and hypersonic missiles are shaping naval radar design",
+    "body": "PARIS — Drones and hypersonic missiles are pushing naval-radar design towards greater processing power to detect smaller targets amid clutter, and towards fixed-panel architectures to keep track of fast-maneuvering threats, said Éric Marceau, vice president…",
+    "why": "",
+    "sectors": [
+      "strike",
+      "sensing",
+      "air"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defense News",
+      "u": "https://www.defensenews.com/global/europe/2026/12/02/how-drones-and-hypersonic-missiles-are-shaping-naval-radar-design/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-02T12:06:23.748Z",
+    "orgs": []
+  },
+  {
+    "id": "u-20261202-trump-turkey-will-get-rid-of-s-400s-be-allowed-to-",
+    "d": "2026-12-02",
+    "title": "Trump: Turkey Will Get Rid of S-400s, Be Allowed to Buy F-35",
+    "body": "President Donald Trump said the U.S. will allow Turkey to buy F-35 fighter jets after the Turkish government agreed to get rid of its Russian-made S-400 air defense systems.",
+    "why": "",
+    "sectors": [
+      "air",
+      "missiledef"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Air & Space Forces",
+      "u": "https://www.airandspaceforces.com/trump-turkey-buy-f-35s-get-rid-of-s-400s/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-02T12:06:23.748Z",
+    "orgs": []
+  },
+  {
+    "id": "u-20261202-missile-defense-moves-into-space-a-new-arms-race-r",
+    "d": "2026-12-02",
+    "title": "Missile defense moves into space: a new arms race risk for South Asia",
+    "body": "Missile defense is no longer a contest of interceptors alone. It increasingly relies on satellites that detect launches, track warheads during flight and pass targeting data to interceptors on the ground or in orbit.",
+    "why": "",
+    "sectors": [
+      "space",
+      "missiledef",
+      "strike"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "SpaceNews",
+      "u": "https://spacenews.com/missile-defense-moves-into-space-a-new-arms-race-risk-for-south-asia/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-02T12:06:23.748Z",
+    "orgs": []
+  },
+  {
+    "id": "u-20261202-china-develops-drone-that-launches-from-a-tank-gun",
+    "d": "2026-12-02",
+    "title": "China develops drone that launches from a tank gun",
+    "body": "China has developed a drone that can be fired from the 125mm main gun of a tank, with wings and propellers that stay folded inside the round and open only after it leaves the barrel.",
+    "why": "",
+    "sectors": [
+      "air",
+      "ground",
+      "adversary"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/china-develops-drone-that-launches-from-a-tank-gun/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-02T12:06:23.748Z",
+    "orgs": []
+  },
+  {
+    "id": "u-20261202-ukraine-clears-triton-amphibious-ugv-for-frontline",
+    "d": "2026-12-02",
+    "title": "Ukraine clears Triton amphibious UGV for frontline use",
+    "body": "A Ukrainian unmanned ground vehicle that can drive into a river, cross up to 8 km (5 miles) of water and climb out the other side with 200 kg (440 lb) of cargo has been cleared for use by Ukraine's military, the country's Defense Ministry said.",
+    "why": "",
+    "sectors": [
+      "ground",
+      "global"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/ukraine-clears-triton-amphibious-ugv-for-frontline-use/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-02T12:06:23.748Z",
+    "orgs": [
+      "Defense Ministry"
+    ]
+  },
+  {
+    "id": "u-20261202-u-s-official-confirms-china-tested-a-weapon-in-orb",
+    "d": "2026-12-02",
+    "title": "U.S. official confirms China tested a weapon in orbit",
+    "body": "China tested a weapon in low Earth orbit in late October, a few hundred kilometers above the planet, and the test alarmed U.S. officials, according to four people familiar with the matter who spoke to Reuters.",
+    "why": "",
+    "sectors": [
+      "space",
+      "adversary"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/u-s-official-confirms-china-tested-a-weapon-in-orbit/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-02T12:06:23.748Z",
+    "orgs": [
+      "Reuters"
+    ]
+  },
+  {
+    "id": "u-20261202-russia-stops-reporting-military-satellites-to-un",
+    "d": "2026-12-02",
+    "title": "Russia stops reporting military satellites to UN",
+    "body": "Russia has stopped telling the United Nations about its military satellites, breaking with a reporting practice that dates back to the Soviet era, according to satellite tracker Jonathan McDowell.",
+    "why": "",
+    "sectors": [
+      "space",
+      "adversary"
+    ],
+    "type": "",
+    "companies": [
+      "United Nations"
+    ],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/russia-stops-reporting-military-satellites-to-un/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-02T12:06:23.748Z",
+    "orgs": [
+      "United Nations"
+    ]
+  },
+  {
+    "id": "u-20261202-pentagon-aware-of-chinese-space-based-weapon-test",
+    "d": "2026-12-02",
+    "title": "Pentagon “Aware” Of Chinese Space-Based Weapon Test",
+    "body": "The Pentagon has offered a confirmation of a recent Chinese test of a space-based weapon system. This notably follows the U.S. military's disclosure that it has its own weapons deployed in orbit back in September.",
+    "why": "",
+    "sectors": [
+      "policy",
+      "space",
+      "adversary"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "The War Zone",
+      "u": "https://www.twz.com/space/pentagon-aware-of-chinese-space-based-weapon-test",
+      "q": "news"
+    },
+    "addedAt": "2026-12-02T12:06:23.748Z",
+    "orgs": [
+      "Pentagon"
+    ]
+  },
+  {
+    "id": "u-20261202-hangars-on-highly-strategic-red-sea-island-airfiel",
+    "d": "2026-12-02",
+    "title": "Hangars On Highly Strategic Red Sea Island Airfield Obliterated",
+    "body": "Satellite images obtained by TWZ show that hangars constructed on Perim, an island right in the middle of the highly strategic Bab al-Mandeb (BAM) Strait, have been obliterated.",
+    "why": "",
+    "sectors": [
+      "space"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "The War Zone",
+      "u": "https://www.twz.com/news-features/hangars-on-key-bab-al-mandeb-strait-island-airfield-obliterated",
+      "q": "news"
+    },
+    "addedAt": "2026-12-02T12:06:23.748Z",
+    "orgs": []
+  },
+  {
     "id": "u-20261201-yfq-42a-vengeance-fires-its-first-missile-and-did-",
     "d": "2026-12-01",
     "title": "YFQ-42A Vengeance Fires Its First Missile And Did It From Its Weapons Bay",
@@ -121,6 +570,1022 @@
     "orgs": [
       "Air Force"
     ]
+  },
+  {
+    "id": "u-20261201-at-the-pier-off-the-grid-carrier-john-f-kennedy-s-",
+    "d": "2026-12-01",
+    "title": "At the Pier, Off the Grid: Carrier John F. Kennedy’s Nuclear Reactors Power Naval Station Norfolk",
+    "body": "ABOARD AIRCRAFT CARRIER JOHN F. KENNEDY — Two months into living at Naval Station Norfolk, the Navy's newest carrier is already pitching in with the utilities.",
+    "why": "",
+    "sectors": [
+      "sea"
+    ],
+    "type": "",
+    "companies": [
+      "Nuclear Reactors Power"
+    ],
+    "src": {
+      "t": "USNI News",
+      "u": "https://news.usni.org/2026/12/01/at-the-pier-off-the-grid-carrier-john-f-kennedys-nuclear-reactors-power-naval-station-norfolk",
+      "q": "news"
+    },
+    "addedAt": "2026-12-02T12:06:23.748Z",
+    "orgs": [
+      "Nuclear Reactors Power",
+      "Navy"
+    ]
+  },
+  {
+    "id": "u-20261201-northrop-taps-new-head-of-aeronautics-sector-as-b-",
+    "d": "2026-12-01",
+    "title": "Northrop Taps New Head of Aeronautics Sector as B-21 Program Set to Ramp Up",
+    "body": "Northrop Grumman announced longtime executive Ben Davies will take over its Aeronautics Systems sector on Jan. 1, 2027, where he will oversee expanding production of the B-21 Raider.",
+    "why": "",
+    "sectors": [
+      "air",
+      "primes"
+    ],
+    "type": "",
+    "companies": [
+      "Northrop Grumman",
+      "Northrop Taps",
+      "Aeronautics Sector",
+      "Aeronautics Systems"
+    ],
+    "src": {
+      "t": "Air & Space Forces",
+      "u": "https://www.airandspaceforces.com/northrop-taps-new-head-of-aeronautics-sector-as-b-21-program-set-to-ramp-up/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-02T12:06:23.748Z",
+    "orgs": [
+      "Northrop Taps",
+      "Aeronautics Sector",
+      "Northrop Grumman",
+      "Aeronautics Systems"
+    ]
+  },
+  {
+    "id": "u-20261201-sikorsky-nabs-1-8-billion-contract-for-new-coast-g",
+    "d": "2026-12-01",
+    "title": "Sikorsky nabs $1.8 billion contract for new Coast Guard MH-60R helicopters",
+    "body": "Sikorsky is expected to begin manufacturing the helicopters immediately at multiple facilities, and an initial test flight is scheduled for 2028.",
+    "why": "Coast Guard has $1.8B on MH-60R. A rival has to unseat that incumbent to win the next lot.",
+    "sectors": [
+      "mfg"
+    ],
+    "type": "Contract",
+    "companies": [],
+    "src": {
+      "t": "Breaking Defense",
+      "u": "https://breakingdefense.com/2026/12/sikorsky-nabs-1-8-billion-contract-for-new-coast-guard-mh-60r-helicopters/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-02T12:06:23.748Z",
+    "orgs": [
+      "Sikorsky",
+      "Coast Guard"
+    ]
+  },
+  {
+    "id": "u-20261201-general-atomics-drone-wingman-conducts-first-live-",
+    "d": "2026-12-01",
+    "title": "General Atomics drone wingman conducts first live shot",
+    "body": "The live-fire test is the second for the Collaborative Combat Aircraft program, after Anduril's YFQ-44A Fury achieved the milestone in July.",
+    "why": "",
+    "sectors": [
+      "air"
+    ],
+    "type": "",
+    "companies": [
+      "Anduril",
+      "General Atomics"
+    ],
+    "src": {
+      "t": "Breaking Defense",
+      "u": "https://breakingdefense.com/2026/12/general-atomics-drone-wingman-marks-first-live-shot/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-02T12:06:23.748Z",
+    "orgs": [
+      "General Atomics"
+    ]
+  },
+  {
+    "id": "u-20261201-leonardo-drs-raft-merger-targets-growing-demand-fo",
+    "d": "2026-12-01",
+    "title": "Leonardo DRS-Raft merger targets growing demand for integrated military systems",
+    "body": "Leonardo DRS-Raft merger targets growing demand for integrated military systems.",
+    "why": "",
+    "sectors": [
+      "capital"
+    ],
+    "type": "M&A & IPO",
+    "companies": [
+      "Leonardo DRS"
+    ],
+    "src": {
+      "t": "Breaking Defense",
+      "u": "https://breakingdefense.com/2026/12/leonardo-drs-raft-merger-targets-growing-demand-for-integrated-military-systems/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-02T12:06:23.748Z",
+    "orgs": [
+      "Leonardo DRS",
+      "Raft"
+    ]
+  },
+  {
+    "id": "u-20261201-air-force-touts-successful-cca-live-fire-test-with",
+    "d": "2026-12-01",
+    "title": "Air Force touts successful CCA live-fire test with General Atomics",
+    "body": "The Air Force has now fired missiles from drones built by both companies on contract under the Collaborative Combat Aircraft program ahead of assessments of the platforms at this month's Emerald Flag exercise, the service announced Monday.",
+    "why": "",
+    "sectors": [
+      "air",
+      "strike"
+    ],
+    "type": "",
+    "companies": [
+      "General Atomics",
+      "Collaborative Combat Aircraft"
+    ],
+    "src": {
+      "t": "DefenseScoop",
+      "u": "https://defensescoop.com/2026/12/01/air-force-cca-live-fire-test-general-atomics/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-02T12:06:23.748Z",
+    "orgs": [
+      "Air Force",
+      "CCA",
+      "General Atomics",
+      "Collaborative Combat Aircraft"
+    ]
+  },
+  {
+    "id": "u-20261201-report-to-congress-on-venezuela-s-post-maduro-poli",
+    "d": "2026-12-01",
+    "title": "Report to Congress on Venezuela’s Post-Maduro Political Transition and U.S. Policy",
+    "body": "The following is the Nov. 30, 2026, Congressional Research Service report, Venezuela's Post-Maduro Political Transition and U.S. Policy.",
+    "why": "",
+    "sectors": [
+      "policy"
+    ],
+    "type": "Policy & budget",
+    "companies": [
+      "Congressional Research Service"
+    ],
+    "src": {
+      "t": "USNI News",
+      "u": "https://news.usni.org/2026/12/01/report-to-congress-on-venezuelas-post-maduro-political-transition-and-u-s-policy",
+      "q": "news"
+    },
+    "addedAt": "2026-12-02T12:06:23.748Z",
+    "orgs": [
+      "Congressional Research Service"
+    ]
+  },
+  {
+    "id": "u-20261201-advancing-india-s-private-launch-sector",
+    "d": "2026-12-01",
+    "title": "Advancing India’s private launch sector",
+    "body": "Skyroot Aerospace won the Emerging Space Company award at SpaceNews' 2026 Icon Awards.",
+    "why": "",
+    "sectors": [
+      "global",
+      "space"
+    ],
+    "type": "",
+    "companies": [
+      "Skyroot Aerospace",
+      "Emerging Space Company"
+    ],
+    "src": {
+      "t": "SpaceNews",
+      "u": "https://spacenews.com/advancing-indias-private-launch-sector/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-02T12:06:23.748Z",
+    "orgs": [
+      "Skyroot Aerospace",
+      "Emerging Space Company",
+      "SpaceNews"
+    ]
+  },
+  {
+    "id": "u-20261201-it-ai-central-to-fda-s-more-than-2-billion-in-fy27",
+    "d": "2026-12-01",
+    "title": "IT, AI Central to FDA’s More Than $2 Billion in FY27 Technology Acquisitions",
+    "body": "IT and AI are FDA priorities in FY27 as it plans more than $2 billion in tech procurement, according to a top agency official.",
+    "why": "",
+    "sectors": [
+      "ai"
+    ],
+    "type": "",
+    "companies": [
+      "AI Central"
+    ],
+    "src": {
+      "t": "GovConWire",
+      "u": "https://www.govconwire.com/articles/fda-it-ai-data-infrastructure-elsa-danea-gaines-advanced-analytics",
+      "q": "news"
+    },
+    "addedAt": "2026-12-02T12:06:23.748Z",
+    "orgs": [
+      "AI Central",
+      "FDA"
+    ]
+  },
+  {
+    "id": "u-20261201-amentum-wins-5-2b-air-force-icbm-systems-engineeri",
+    "d": "2026-12-01",
+    "title": "Amentum Wins $5.2B Air Force ICBM Systems Engineering Task Order",
+    "body": "Amentum has won a potential $5.24 billion Air Force task order for ICBM systems engineering and integration work through June 2035.",
+    "why": "",
+    "sectors": [
+      "strike",
+      "air"
+    ],
+    "type": "Contract",
+    "companies": [],
+    "src": {
+      "t": "GovConWire",
+      "u": "https://www.govconwire.com/articles/amentum-5-2b-usaf-icbm-idos-systems-engineering-task-order",
+      "q": "news"
+    },
+    "addedAt": "2026-12-02T12:06:23.748Z",
+    "orgs": [
+      "Amentum",
+      "Air Force",
+      "ICBM"
+    ]
+  },
+  {
+    "id": "u-20261201-the-navy-s-shipbuilding-plan-may-cost-a-lot-more-c",
+    "d": "2026-12-01",
+    "title": "The Navy’s shipbuilding plan may cost a lot more. Can Congress deliver?",
+    "body": "A new report from the CBO raises questions about how much money the Navy needs from the Hill.",
+    "why": "",
+    "sectors": [
+      "sea",
+      "policy"
+    ],
+    "type": "Policy & budget",
+    "companies": [],
+    "src": {
+      "t": "Breaking Defense",
+      "u": "https://breakingdefense.com/2026/12/the-navys-shipbuilding-plan-may-cost-a-lot-more-can-congress-deliver/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-02T12:06:23.748Z",
+    "orgs": [
+      "Navy",
+      "Congress",
+      "CBO"
+    ]
+  },
+  {
+    "id": "u-20261201-marine-corps-software-factory-transitions-into-new",
+    "d": "2026-12-01",
+    "title": "Marine Corps Software Factory transitions into new Digital Operations Group after yearslong pilot",
+    "body": "The Marine Corps recently moved to formalize and rebrand its in-house software development unit, nearly four years after setting up the temporary test hub to prove its worth.",
+    "why": "",
+    "sectors": [
+      "mfg",
+      "ai"
+    ],
+    "type": "",
+    "companies": [
+      "Digital Operations Group"
+    ],
+    "src": {
+      "t": "DefenseScoop",
+      "u": "https://defensescoop.com/2026/12/01/marine-corps-software-factory-transition-digital-operations-group/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-02T12:06:23.748Z",
+    "orgs": [
+      "Marine Corps Software Factory",
+      "Digital Operations Group"
+    ]
+  },
+  {
+    "id": "u-20261201-vengeance-becomes-first-cca-to-fire-munitions-from",
+    "d": "2026-12-01",
+    "title": "Vengeance becomes first CCA to fire munitions from internal weapons bay",
+    "body": "The Air Force released footage this week of General Atomics Aeronautical Systems' YFQ-42A launching an AMRAAM from its internal weapons bay.",
+    "why": "",
+    "sectors": [
+      "strike",
+      "air"
+    ],
+    "type": "",
+    "companies": [
+      "General Atomics"
+    ],
+    "src": {
+      "t": "Defense News",
+      "u": "https://www.defensenews.com/video/2026/12/01/vengeance-becomes-first-cca-to-fire-munitions-from-internal-weapons-bay/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-02T12:06:23.748Z",
+    "orgs": [
+      "Air Force",
+      "General Atomics Aeronautical Systems"
+    ]
+  },
+  {
+    "id": "u-20261201-general-atomics-cca-fires-missile-from-internal-we",
+    "d": "2026-12-01",
+    "title": "General Atomics CCA Fires Missile from Internal Weapons Bay",
+    "body": "The Air Force's developmental YFQ-42A Collaborative Combat Aircraft fired an air-to-air missile for the first time in November, notching another milestone for the semi-autonomous drone program.",
+    "why": "",
+    "sectors": [
+      "air",
+      "strike"
+    ],
+    "type": "",
+    "companies": [
+      "General Atomics"
+    ],
+    "src": {
+      "t": "Air & Space Forces",
+      "u": "https://www.airandspaceforces.com/general-atomics-cca-fires-missile-from-internal-weapons-bay/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-02T12:06:23.748Z",
+    "orgs": [
+      "General Atomics CCA Fires",
+      "Air Force"
+    ]
+  },
+  {
+    "id": "u-20261201-bringing-artificial-intelligence-into-orbit",
+    "d": "2026-12-01",
+    "title": "Bringing artificial intelligence into orbit",
+    "body": "Alex Greenberg from Loft Orbital won the Space AI Breakthrough award at SpaceNews' 2026 Icon Awards.",
+    "why": "",
+    "sectors": [
+      "space",
+      "ai"
+    ],
+    "type": "",
+    "companies": [
+      "Loft Orbital"
+    ],
+    "src": {
+      "t": "SpaceNews",
+      "u": "https://spacenews.com/bringing-artificial-intelligence-into-orbit/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-02T12:06:23.748Z",
+    "orgs": [
+      "Loft Orbital",
+      "SpaceNews"
+    ]
+  },
+  {
+    "id": "u-20261201-nvidia-unveils-supercomputer-designed-with-spacex-",
+    "d": "2026-12-01",
+    "title": "Nvidia unveils supercomputer designed with SpaceX for orbital data centers",
+    "body": "The chipmaker is adapting its data center hardware for satellites, with the first launches planned for 2027.",
+    "why": "",
+    "sectors": [
+      "space"
+    ],
+    "type": "",
+    "companies": [
+      "SpaceX"
+    ],
+    "src": {
+      "t": "SpaceNews",
+      "u": "https://spacenews.com/nvidia-unveils-supercomputer-designed-with-spacex-for-orbital-data-centers/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-02T12:06:23.748Z",
+    "orgs": [
+      "Nvidia",
+      "SpaceX"
+    ]
+  },
+  {
+    "id": "u-20261201-leonardo-drs-closes-450m-raft-acquisition",
+    "d": "2026-12-01",
+    "title": "Leonardo DRS Closes $450M Raft Acquisition",
+    "body": "The deal is expected to expand Leonardo DRS' work with the Air Force and Space Force.",
+    "why": "",
+    "sectors": [
+      "space",
+      "air"
+    ],
+    "type": "",
+    "companies": [
+      "Leonardo DRS"
+    ],
+    "src": {
+      "t": "GovConWire",
+      "u": "https://www.govconwire.com/articles/leonardo-drs-raft-acquisition-completed",
+      "q": "news"
+    },
+    "addedAt": "2026-12-02T12:06:23.748Z",
+    "orgs": [
+      "Leonardo DRS",
+      "Air Force"
+    ]
+  },
+  {
+    "id": "u-20261201-ukraine-is-finding-workarounds-for-starlink-its-na",
+    "d": "2026-12-01",
+    "title": "Ukraine is finding workarounds for Starlink. Its NATO allies want their own",
+    "body": "HALIFAX, Nova Scotia — Disruptions to SpaceX's satellite communications services are pushing Ukrainians to find ways around a system they once described as essential to their survival. The incidents are also steeling U.S.",
+    "why": "",
+    "sectors": [
+      "global",
+      "space"
+    ],
+    "type": "",
+    "companies": [
+      "SpaceX"
+    ],
+    "src": {
+      "t": "Defense One",
+      "u": "https://www.defenseone.com/defense-systems/2026/12/ukraine-starlink-allies-workaround/417490/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-02T12:06:23.748Z",
+    "orgs": [
+      "Starlink",
+      "NATO",
+      "SpaceX"
+    ]
+  },
+  {
+    "id": "u-20261201-post-post-quantum-encryption-research-suggests-ai-",
+    "d": "2026-12-01",
+    "title": "Post-post-quantum encryption? Research suggests AI might break some 'unbreakable' algorithms",
+    "body": "New research released by Anthropic Monday evening suggests that advanced artificial intelligence models could break a powerful form of encryption designed to withstand attacks from quantum computers, raising questions about the long-term security of some…",
+    "why": "",
+    "sectors": [
+      "ai"
+    ],
+    "type": "",
+    "companies": [
+      "Anthropic"
+    ],
+    "src": {
+      "t": "Defense One",
+      "u": "https://www.defenseone.com/threats/2026/12/anthropic-research-raises-questions-about-security-post-quantum-encryption/417494/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-02T12:06:23.748Z",
+    "orgs": []
+  },
+  {
+    "id": "u-20261201-u-s-air-force-s-yfq-42a-becomes-second-fighter-dro",
+    "d": "2026-12-01",
+    "title": "U.S. Air Force’s YFQ-42A becomes second fighter drone to fire AIM-120",
+    "body": "General Atomics' YFQ-42A Vengeance has fired an AIM-120 air-to-air missile for the first time, the U.S. Air Force said Nov. 30, making it the second Collaborative Combat Aircraft to complete a live-fire test.",
+    "why": "",
+    "sectors": [
+      "air",
+      "strike"
+    ],
+    "type": "",
+    "companies": [
+      "General Atomics"
+    ],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/u-s-air-forces-yfq-42a-becomes-second-fighter-drone-to-fire-aim-120/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-02T12:06:23.748Z",
+    "orgs": [
+      "U.S. Air Force",
+      "General Atomics"
+    ]
+  },
+  {
+    "id": "u-20261201-nato-s-new-arctic-force-drills-with-finnish-troops",
+    "d": "2026-12-01",
+    "title": "NATO’s new Arctic force drills with Finnish troops for first time",
+    "body": "ROVAJARVI, Finland — A new NATO force designed to move quickly from Sweden to defend Finland is training with Finnish troops in Arctic Lapland for the first time, testing how the alliance would reinforce its longest border with Russia .",
+    "why": "",
+    "sectors": [
+      "global"
+    ],
+    "type": "Tech milestone",
+    "companies": [],
+    "src": {
+      "t": "Defense News",
+      "u": "https://www.defensenews.com/global/europe/2026/12/01/natos-new-arctic-force-drills-with-finnish-troops-for-first-time/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-02T12:06:23.748Z",
+    "orgs": [
+      "NATO"
+    ]
+  },
+  {
+    "id": "u-20261201-attack-boat-uss-colorado-wraps-repair-period-in-au",
+    "d": "2026-12-01",
+    "title": "Attack Boat USS Colorado Wraps Repair Period in Australia",
+    "body": "Virginia-class fast-attack submarine USS Colorado (SSN-788) arrives at HMAS Stirling on Oct.",
+    "why": "",
+    "sectors": [
+      "global",
+      "sea"
+    ],
+    "type": "Conflict & allies",
+    "companies": [],
+    "src": {
+      "t": "USNI News",
+      "u": "https://news.usni.org/2026/12/01/attack-boat-uss-colorado-wraps-repair-period-in-australia",
+      "q": "news"
+    },
+    "addedAt": "2026-12-02T12:06:23.748Z",
+    "orgs": []
+  },
+  {
+    "id": "u-20261201-sending-humans-around-the-moon-for-the-first-time-",
+    "d": "2026-12-01",
+    "title": "Sending humans around the moon for the first time in more than half a century",
+    "body": "The Artemis 2 team won the Civil Space Achievement award at SpaceNews' 2026 Icon Awards.",
+    "why": "",
+    "sectors": [
+      "space"
+    ],
+    "type": "Tech milestone",
+    "companies": [
+      "Artemis 2"
+    ],
+    "src": {
+      "t": "SpaceNews",
+      "u": "https://spacenews.com/sending-humans-around-the-moon-for-the-first-time-in-more-than-half-a-century/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-02T12:06:23.748Z",
+    "orgs": [
+      "Artemis 2",
+      "SpaceNews"
+    ]
+  },
+  {
+    "id": "u-20261201-army-helicopter-crews-conduct-live-fire-training-i",
+    "d": "2026-12-01",
+    "title": "Army Helicopter Crews Conduct Live-Fire Training in Japan",
+    "body": "Army Helicopter Crews Conduct Live-Fire Training in Japan.",
+    "why": "",
+    "sectors": [
+      "global",
+      "policy"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "U.S. Department of War",
+      "u": "https://www.war.gov/News/News-Stories/Article/Article/4662078/army-helicopter-crews-conduct-live-fire-training-in-japan/",
+      "q": "primary"
+    },
+    "addedAt": "2026-12-02T12:06:23.748Z",
+    "orgs": [
+      "Army Helicopter"
+    ]
+  },
+  {
+    "id": "u-20261201-elbit-unveils-iron-hawk-drone-interceptor-for-mobi",
+    "d": "2026-12-01",
+    "title": "Elbit unveils Iron Hawk drone interceptor for mobile forces and site defense",
+    "body": "Elbit says its new interceptor can defend armored vehicles and military installations against drones, adding close-range protection to a counter-UAS architecture.",
+    "why": "",
+    "sectors": [
+      "air",
+      "missiledef",
+      "cuas",
+      "ground"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Breaking Defense",
+      "u": "https://breakingdefense.com/2026/12/elbit-unveils-iron-hawk-drone-interceptor-for-mobile-forces-and-site-defense/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-02T12:06:23.748Z",
+    "orgs": [
+      "Elbit",
+      "Hawk"
+    ]
+  },
+  {
+    "id": "u-20261201-us-forces-respond-to-unauthorized-drone-activity-a",
+    "d": "2026-12-01",
+    "title": "US forces respond to unauthorized drone activity at RAF Lakenheath",
+    "body": "U.S. Air Force personnel responded to unauthorized drone activity over a military base in the United Kingdom last month, a service spokesperson confirmed to Military Times.",
+    "why": "",
+    "sectors": [
+      "air"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defense News",
+      "u": "https://www.defensenews.com/global/europe/2026/12/01/us-forces-respond-to-unauthorized-drone-activity-at-raf-lakenheath/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-02T12:06:23.748Z",
+    "orgs": [
+      "U.S. Air Force",
+      "Military Times"
+    ]
+  },
+  {
+    "id": "u-20261201-production-delays-snag-the-us-army-s-new-120mm-tan",
+    "d": "2026-12-01",
+    "title": "Production delays snag the US Army’s new 120mm tank shell",
+    "body": "Production has fallen years behind schedule, and the Army won't have enough rounds for combat and training, according to a Department of Defense Inspector General report .",
+    "why": "",
+    "sectors": [
+      "ground",
+      "strike",
+      "policy"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defense News",
+      "u": "https://www.defensenews.com/industry/2026/12/01/production-delays-snag-the-us-armys-new-120mm-tank-shell/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-02T12:06:23.748Z",
+    "orgs": [
+      "US Army",
+      "Department of Defense"
+    ]
+  },
+  {
+    "id": "u-20261201-chinese-yj-21e-s-air-launched-ballistic-missile-th",
+    "d": "2026-12-01",
+    "title": "Chinese YJ-21E/S Air-Launched Ballistic Missile That Can Be Carried By A Fighter Emerges",
+    "body": "A new Chinese air-launched ballistic missile (ALBM), the YJ-21E/S, has emerged in the lead-up to the biennial Zhuhai Airshow.",
+    "why": "",
+    "sectors": [
+      "strike",
+      "air",
+      "adversary"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "The War Zone",
+      "u": "https://www.twz.com/air/chinese-yj-21e-s-air-launched-ballistic-missile-that-can-be-carried-by-a-fighter-emerges",
+      "q": "news"
+    },
+    "addedAt": "2026-12-02T12:06:23.748Z",
+    "orgs": []
+  },
+  {
+    "id": "u-20261201-tyvak-international-completes-lide-mission-followi",
+    "d": "2026-12-01",
+    "title": "Tyvak International Completes LIDE Mission Following Successful 5G Demonstrations in Orbit",
+    "body": "TURIN, Italy — Tyvak International has successfully completed LIDE (LIve DEmonstration), a nanosatellite mission that demonstrated two-way 5G communications between ground terminals through a satellite in low Earth orbit (LEO). [ ].",
+    "why": "",
+    "sectors": [
+      "space"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "SpaceNews",
+      "u": "https://spacenews.com/tyvak-international-completes-lide-mission-following-successful-5g-demonstrations-in-orbit/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-02T12:06:23.748Z",
+    "orgs": [
+      "Tyvak International"
+    ]
+  },
+  {
+    "id": "u-20261201-launching-a-rapid-response-military-space-mission-",
+    "d": "2026-12-01",
+    "title": "Launching a rapid-response military space mission in under 17 hours",
+    "body": "The Victus Haze mission won the Military Space Achievement award at SpaceNews' 2026 Icon Awards.",
+    "why": "",
+    "sectors": [
+      "space"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "SpaceNews",
+      "u": "https://spacenews.com/launching-a-rapid-response-military-space-mission-in-under-17-hours/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-02T12:06:23.748Z",
+    "orgs": [
+      "SpaceNews"
+    ]
+  },
+  {
+    "id": "u-20261201-tracking-earth-s-heat-changes-from-orbit",
+    "d": "2026-12-01",
+    "title": "Tracking Earth’s heat changes from orbit",
+    "body": "Hydrosat won the Sustainability and Environmental Impact award at SpaceNews' 2026 Icon Awards.",
+    "why": "",
+    "sectors": [
+      "space"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "SpaceNews",
+      "u": "https://spacenews.com/tracking-earths-heat-changes-from-orbit/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-02T12:06:23.748Z",
+    "orgs": [
+      "Hydrosat",
+      "SpaceNews"
+    ]
+  },
+  {
+    "id": "u-20261201-bringing-one-of-the-world-s-most-valuable-companie",
+    "d": "2026-12-01",
+    "title": "Bringing one of the world’s most valuable companies to public markets",
+    "body": "The SpaceX IPO won the Deal of the Year award at SpaceNews' 2026 Icon Awards.",
+    "why": "",
+    "sectors": [
+      "space",
+      "capital"
+    ],
+    "type": "",
+    "companies": [
+      "SpaceX"
+    ],
+    "src": {
+      "t": "SpaceNews",
+      "u": "https://spacenews.com/bringing-one-of-the-worlds-most-valuable-companies-to-public-markets/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-02T12:06:23.748Z",
+    "orgs": [
+      "SpaceX",
+      "SpaceNews"
+    ]
+  },
+  {
+    "id": "u-20261201-developing-a-commercial-alternative-to-gps",
+    "d": "2026-12-01",
+    "title": "Developing a commercial alternative to GPS",
+    "body": "Xona Space Systems won the Innovative Technology award at SpaceNews' 2026 Icon Awards.",
+    "why": "",
+    "sectors": [
+      "space"
+    ],
+    "type": "",
+    "companies": [
+      "Xona Space Systems"
+    ],
+    "src": {
+      "t": "SpaceNews",
+      "u": "https://spacenews.com/developing-a-commercial-alternative-to-gps/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-02T12:06:23.748Z",
+    "orgs": [
+      "Xona Space Systems",
+      "SpaceNews"
+    ]
+  },
+  {
+    "id": "u-20261201-launching-a-next-generation-observatory-that-broug",
+    "d": "2026-12-01",
+    "title": "Launching a next-generation observatory that brought together a global team of space agencies and institutions across the scientific community",
+    "body": "The Nancy Grace Roman Space Telescope won the International Collaboration Award at SpaceNews' 2026 Icon Awards.",
+    "why": "",
+    "sectors": [
+      "space"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "SpaceNews",
+      "u": "https://spacenews.com/launching-a-next-generation-observatory-that-brought-together-a-global-team-of-space-agencies-and-institutions-across-the-scientific-community/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-02T12:06:23.748Z",
+    "orgs": [
+      "SpaceNews"
+    ]
+  },
+  {
+    "id": "u-20261201-u-s-navy-opens-4-billion-pool-to-rebuild-two-nucle",
+    "d": "2026-12-01",
+    "title": "U.S. Navy opens $4 billion pool to rebuild two nuclear-fleet shipyards",
+    "body": "The U.S. Navy has picked nine construction companies to share up to $4 billion in work at Portsmouth Naval Shipyard in Maine and Norfolk Naval Shipyard in Virginia, as part of its multidecade effort to rebuild the public yards that maintain its nuclear…",
+    "why": "",
+    "sectors": [
+      "sea"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/u-s-navy-opens-4-billion-pool-to-rebuild-two-nuclear-fleet-shipyards/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-02T12:06:23.748Z",
+    "orgs": [
+      "U.S. Navy"
+    ]
+  },
+  {
+    "id": "u-20261201-army-s-next-gen-simulation-and-training-environmen",
+    "d": "2026-12-01",
+    "title": "Army’s next-gen simulation and training environment set for full operation by July: Official",
+    "body": "The Army began working on NGC in 2024, and after several iterations of experimentation, it will be ready to execute at full-scale during the Army's Warfighter Exercise 27-4 exercise in July.",
+    "why": "",
+    "sectors": [
+      "policy"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Breaking Defense",
+      "u": "https://breakingdefense.com/2026/12/armys-next-gen-simulation-and-training-environment-set-for-full-operation-by-july-official/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-02T12:06:23.748Z",
+    "orgs": [
+      "Army",
+      "NGC"
+    ]
+  },
+  {
+    "id": "u-20261201-militarily-neutral-switzerland-loosens-arms-export",
+    "d": "2026-12-01",
+    "title": "Militarily neutral Switzerland loosens arms-export regime",
+    "body": "The change could be a boon to Ukraine, opening up potential third-party transfers of weapons without express Swiss permission.",
+    "why": "",
+    "sectors": [
+      "global"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Breaking Defense",
+      "u": "https://breakingdefense.com/2026/12/military-neutral-switzerland-loosens-arms-export-regime/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-02T12:06:23.748Z",
+    "orgs": []
+  },
+  {
+    "id": "u-20261201-boeing-s-mq-28-ghost-bat-drops-its-first-bomb-in-s",
+    "d": "2026-12-01",
+    "title": "Boeing’s MQ-28 Ghost Bat drops its first bomb in strike test",
+    "body": "Boeing's MQ-28 Ghost Bat drone dropped a bomb at a ground target for the first time, less than a year after the aircraft fired its first air-to-air missile.",
+    "why": "",
+    "sectors": [
+      "air",
+      "strike"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defense News",
+      "u": "https://www.defensenews.com/unmanned/2026/12/01/boeings-mq-28-ghost-bat-drops-its-first-bomb-in-strike-test/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-02T12:06:23.748Z",
+    "orgs": [
+      "Boeing"
+    ]
+  },
+  {
+    "id": "u-20261201-boeing-s-mq-28-ghost-bat-drops-its-first-air-to-gr",
+    "d": "2026-12-01",
+    "title": "Boeing’s MQ-28 Ghost Bat Drops Its First Air-To-Ground Weapon",
+    "body": "Boeing's MQ-28 Ghost Bat has conducted its first air-to-ground weapons release, marking another major milestone for the collaborative combat aircraft-like drone (CCA) as it moves toward a more operationally relevant capability.",
+    "why": "",
+    "sectors": [
+      "air"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "The War Zone",
+      "u": "https://www.twz.com/air/boeings-mq-28-ghost-bat-drops-its-first-air-to-ground-weapon",
+      "q": "news"
+    },
+    "addedAt": "2026-12-02T12:06:23.748Z",
+    "orgs": [
+      "Boeing"
+    ]
+  },
+  {
+    "id": "u-20261201-new-flight-simulator-tool-offers-upgraded-radio-ca",
+    "d": "2026-12-01",
+    "title": "New Flight Simulator Tool Offers Upgraded Radio Calls for Military Training",
+    "body": "ORLANDO, Fla. —As Air Force flight simulators become more and more advanced with immersive displays, realistic cockpits, and virtual threats, a new tool could make even the artificial radio calls that aviators hear in the sim more sophisticated.",
+    "why": "",
+    "sectors": [
+      "air"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Air & Space Forces",
+      "u": "https://www.airandspaceforces.com/new-flight-simulator-tool-offers-upgraded-radio-calls-for-military-training/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-02T12:06:23.748Z",
+    "orgs": [
+      "Air Force"
+    ]
+  },
+  {
+    "id": "u-20261201-deploying-earth-observation-satellites-with-16-cen",
+    "d": "2026-12-01",
+    "title": "Deploying Earth observation satellites with 16-centimeter resolution",
+    "body": "Iceye won the Commercial Space Achievement award at SpaceNews' 2026 Icon Awards.",
+    "why": "",
+    "sectors": [
+      "space"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "SpaceNews",
+      "u": "https://spacenews.com/deploying-earth-observation-satellites-with-16-centimeter-resolution/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-02T12:06:23.748Z",
+    "orgs": [
+      "SpaceNews"
+    ]
+  },
+  {
+    "id": "u-20261201-previewing-reagan-and-other-conferences-plus-the-f",
+    "d": "2026-12-01",
+    "title": "Previewing Reagan and other conferences, plus the future of missile defense",
+    "body": "There are five defense events of note happening in the next two weeks. Here's what you need to know.",
+    "why": "",
+    "sectors": [
+      "missiledef",
+      "strike"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Breaking Defense",
+      "u": "https://breakingdefense.com/2026/12/previewing-reagan-and-other-conferences-plus-the-future-of-missile-defense/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-02T12:06:23.748Z",
+    "orgs": []
+  },
+  {
+    "id": "u-20261201-accelerating-modern-air-defense-for-the-army-s-lig",
+    "d": "2026-12-01",
+    "title": "Accelerating modern air defense for the Army’s light, maneuver forces",
+    "body": "[Sponsored] Vehicle-agnostic weapons platforms give light troops adaptable air-defense firepower without sacrificing mobility.",
+    "why": "",
+    "sectors": [
+      "missiledef",
+      "policy"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Breaking Defense",
+      "u": "https://breakingdefense.com/2026/12/accelerating-modern-air-defense-for-the-armys-light-maneuver-forces/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-02T12:06:23.748Z",
+    "orgs": [
+      "Army"
+    ]
+  },
+  {
+    "id": "u-20261201-keeping-satellites-in-the-fight-why-on-orbit-servi",
+    "d": "2026-12-01",
+    "title": "Keeping satellites in the fight: Why on-orbit servicing matters for national security",
+    "body": "[Sponsored] The next frontier in military space is orbital refueling, repositioning, and resupply of satellites.",
+    "why": "",
+    "sectors": [
+      "space"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Breaking Defense",
+      "u": "https://breakingdefense.com/2026/12/keeping-satellites-in-the-fight-why-on-orbit-servicing-matters-for-national-security/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-02T12:06:23.748Z",
+    "orgs": []
   },
   {
     "id": "u-20261130-pratt-whitney-books-2-5b-navy-contract-for-f135-en",
