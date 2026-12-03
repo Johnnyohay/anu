@@ -1,5 +1,96 @@
 [
  {
+  "id": "h-20261203-splitero-hits-1b-in-home-equity-investments-deploy",
+  "d": "2026-12-03",
+  "title": "Splitero hits $1B in home equity investments deployed",
+  "body": "The HEI provider closed a $299.2 million rated securitization, its third transaction in 12 months",
+  "topics": [],
+  "states": [],
+  "src": {
+   "t": "HousingWire",
+   "u": "https://www.housingwire.com/articles/splitero-1b-hei-deployed/",
+   "q": "news"
+  }
+ },
+ {
+  "id": "h-20261203-after-a-mortgage-layoff-give-your-network-more-tha",
+  "d": "2026-12-03",
+  "title": "After a mortgage layoff, give your network more than “keep me in mind”",
+  "body": "A simple forwardable email and a four-box checklist can make your outreach faster and clearer",
+  "topics": [],
+  "states": [],
+  "src": {
+   "t": "HousingWire",
+   "u": "https://www.housingwire.com/articles/mortgage-layoff-network-outreach/",
+   "q": "news"
+  }
+ },
+ {
+  "id": "h-20261203-affordable-housing-is-economic-infrastructure-mass",
+  "d": "2026-12-03",
+  "title": "Affordable housing is economic infrastructure. Massachusetts should build it that way.",
+  "body": "Preapproved modular housing designs and predictable zoning could transform affordable housing production, stabilize housing markets and strengthen local economies",
+  "topics": [
+   "policy"
+  ],
+  "states": [
+   "MA"
+  ],
+  "src": {
+   "t": "HousingWire",
+   "u": "https://www.housingwire.com/articles/massachusetts-by-right-affordable-housing/",
+   "q": "news"
+  }
+ },
+ {
+  "id": "h-20261203-weekly-housing-trends-u-s-market-update-week-endin",
+  "d": "2026-12-03",
+  "title": "Weekly Housing Trends: U.S. Market Update (Week Ending Nov. 28, 2026)",
+  "body": "Get the latest U.S. housing market trends, including inventory shifts, listing activity, prices, and buyer-seller dynamics, with fresh weekly data and insights.",
+  "topics": [
+   "inventory",
+   "sales"
+  ],
+  "states": [],
+  "src": {
+   "t": "Realtor.com Research",
+   "u": "https://www.realtor.com/research/weekly-housing-trends-view-data-week-november-28-2026/",
+   "q": "research"
+  }
+ },
+ {
+  "id": "h-20261203-jeff-bezos-thinks-he-can-fix-the-housing-market",
+  "d": "2026-12-03",
+  "title": "Jeff Bezos Thinks He Can Fix the Housing Market",
+  "body": "Jeff Bezos wants to build houses. The government wants to make rich homeowners even richer. And mortgage rates could come down next year. Is this the housing market trinity we’ve [ ]",
+  "topics": [
+   "rates"
+  ],
+  "states": [],
+  "src": {
+   "t": "BiggerPockets",
+   "u": "https://www.biggerpockets.com/blog/on-the-market-483",
+   "q": "news"
+  }
+ },
+ {
+  "id": "h-20261203-should-a-multifamily-property-be-your-first-deal",
+  "d": "2026-12-03",
+  "title": "Should a Multifamily Property Be Your First Deal?",
+  "body": "I owned a triplex in Houston for about four years. It was 10 minutes from the University of Houston. Three front doors, and I lived behind one of them. How [ ]",
+  "topics": [
+   "rents"
+  ],
+  "states": [
+   "TX"
+  ],
+  "src": {
+   "t": "BiggerPockets",
+   "u": "https://www.biggerpockets.com/blog/should-a-multifamily-property-be-your-first-deal",
+   "q": "news"
+  }
+ },
+ {
   "id": "h-20261202-start-the-conversation-how-to-position-reverse-mor",
   "d": "2026-12-02",
   "title": "Start the conversation: How to position reverse mortgages with today’s homeowners",
@@ -42,6 +133,68 @@
    "t": "Realtor.com Research",
    "u": "https://www.realtor.com/research/2027-national-housing-forecast/",
    "q": "research"
+  }
+ },
+ {
+  "id": "h-20261202-fha-sets-2027-loan-limits-with-hecm-cap-rising-2-7",
+  "d": "2026-12-02",
+  "title": "FHA sets 2027 loan limits, with HECM cap rising 2.7%",
+  "body": "Agency aligns reverse mortgage ceiling with limits in high-cost areas",
+  "topics": [
+   "policy"
+  ],
+  "states": [],
+  "src": {
+   "t": "HousingWire",
+   "u": "https://www.housingwire.com/articles/fha-2027-loan-limits-forward-mortgage-hecm/",
+   "q": "news"
+  }
+ },
+ {
+  "id": "h-20261202-hud-usda-and-va-sign-agreement-to-coordinate-housi",
+  "d": "2026-12-02",
+  "title": "HUD, USDA and VA sign agreement to coordinate housing programs",
+  "body": "HUD will lead coordination under the 21st Century ROAD to Housing Act, signed into law in July",
+  "topics": [
+   "policy"
+  ],
+  "states": [],
+  "src": {
+   "t": "HousingWire",
+   "u": "https://www.housingwire.com/articles/hud-usda-va-mou-housing/",
+   "q": "news"
+  }
+ },
+ {
+  "id": "h-20261202-rental-renovations-with-the-highest-returns-100-ro",
+  "d": "2026-12-02",
+  "title": "Rental Renovations with the Highest Returns (100%+ ROIs)",
+  "body": "These rental renovations can get you a 100% return on your money. Invest $5,000, and get $10,000 out in home value. But it’s not just about when you sell or [ ]",
+  "topics": [
+   "prices",
+   "rents"
+  ],
+  "states": [],
+  "src": {
+   "t": "BiggerPockets",
+   "u": "https://www.biggerpockets.com/blog/real-estate-1364",
+   "q": "news"
+  }
+ },
+ {
+  "id": "h-20261202-new-airbnb-house-rules-what-changes-for-hosts-now",
+  "d": "2026-12-02",
+  "title": "New Airbnb House Rules (What Changes for Hosts NOW)",
+  "body": "No more checkout chores. No more rental agreements. And a brand-new set of house rules that has hosts up in arms. Is Airbnb struggling, or is the short-term rental business [ ]",
+  "topics": [
+   "rents",
+   "investing"
+  ],
+  "states": [],
+  "src": {
+   "t": "BiggerPockets",
+   "u": "https://www.biggerpockets.com/blog/rookie-804",
+   "q": "news"
   }
  },
  {

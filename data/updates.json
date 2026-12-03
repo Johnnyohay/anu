@@ -1,5 +1,675 @@
 [
   {
+    "id": "u-20261203-bluehalo-lands-100m-afrl-contract-for-lobo-space-r",
+    "d": "2026-12-03",
+    "title": "BlueHalo Lands $100M AFRL Contract for LOBO Space Research Program",
+    "body": "AeroVironment's unit has secured two initial task orders, with $1.7M obligated and work at Huntsville and Kirtland AFB through 2031.",
+    "why": "",
+    "sectors": [
+      "space"
+    ],
+    "type": "Contract",
+    "companies": [
+      "AeroVironment",
+      "BlueHalo Lands"
+    ],
+    "src": {
+      "t": "GovConWire",
+      "u": "https://www.govconwire.com/articles/bluehalo-afrl-lobo-space-contract",
+      "q": "news"
+    },
+    "addedAt": "2026-12-03T16:02:00.998Z",
+    "orgs": [
+      "BlueHalo Lands",
+      "LOBO Space Research Program",
+      "AeroVironment"
+    ]
+  },
+  {
+    "id": "u-20261203-lockheed-martin-awarded-827m-navy-ecass-test-stati",
+    "d": "2026-12-03",
+    "title": "Lockheed Martin Awarded $827M Navy eCASS Test Station Contract",
+    "body": "The eCASS contract includes calibration kits, technical data, sustainment services and production engineering changes through 2032.",
+    "why": "",
+    "sectors": [
+      "primes",
+      "sea"
+    ],
+    "type": "Contract",
+    "companies": [
+      "Lockheed Martin"
+    ],
+    "src": {
+      "t": "GovConWire",
+      "u": "https://www.govconwire.com/articles/lockheed-martin-navy-ecass-test-station-contract-award",
+      "q": "news"
+    },
+    "addedAt": "2026-12-03T16:02:00.998Z",
+    "orgs": [
+      "Lockheed Martin",
+      "Navy"
+    ]
+  },
+  {
+    "id": "u-20261203-anduril-picks-ursa-major-as-second-solid-rocket-mo",
+    "d": "2026-12-03",
+    "title": "Anduril picks Ursa Major as second solid rocket motor source for mystery missile",
+    "body": "Under a multimillion dollar contract, Ursa will design and develop a mid-size solid rocket motor from scratch, the company's president told Breaking Defense.",
+    "why": "",
+    "sectors": [
+      "strike"
+    ],
+    "type": "",
+    "companies": [
+      "Anduril",
+      "Ursa Major"
+    ],
+    "src": {
+      "t": "Breaking Defense",
+      "u": "https://breakingdefense.com/2026/12/anduril-picks-ursa-major-as-second-solid-rocket-motor-source-for-mystery-missile/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-03T16:02:00.998Z",
+    "orgs": [
+      "Breaking Defense"
+    ]
+  },
+  {
+    "id": "u-20261203-astranis-adds-former-space-officials-as-it-pursues",
+    "d": "2026-12-03",
+    "title": "Astranis adds former space officials as it pursues larger government contracts",
+    "body": "Former Aerospace CEO Steve Isakowitz and former NRO deputy director Sue Mashiko join the company's advisory board.",
+    "why": "",
+    "sectors": [
+      "space"
+    ],
+    "type": "Contract",
+    "companies": [
+      "Aerospace"
+    ],
+    "src": {
+      "t": "SpaceNews",
+      "u": "https://spacenews.com/astranis-adds-former-space-officials-as-it-pursues-larger-government-contracts/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-03T16:02:00.998Z",
+    "orgs": [
+      "Astranis",
+      "Aerospace",
+      "NRO"
+    ]
+  },
+  {
+    "id": "u-20261203-summit-7-forms-advisory-board-to-support-dib-cyber",
+    "d": "2026-12-03",
+    "title": "Summit 7 Forms Advisory Board to Support DIB Cybersecurity Work",
+    "body": "Summit 7 has formed a board that will meet quarterly to advise on DOW engagement, compliance, legal matters and technology strategy.",
+    "why": "",
+    "sectors": [
+      "cyber"
+    ],
+    "type": "",
+    "companies": [
+      "Summit 7",
+      "DIB Cybersecurity Work"
+    ],
+    "src": {
+      "t": "GovConWire",
+      "u": "https://www.govconwire.com/articles/summit-7-advisory-board-dib-cybersecurity-growth",
+      "q": "news"
+    },
+    "addedAt": "2026-12-03T16:02:00.998Z",
+    "orgs": [
+      "Summit 7",
+      "DIB Cybersecurity Work"
+    ]
+  },
+  {
+    "id": "u-20261203-satellite-startup-parallax-targets-market-for-sove",
+    "d": "2026-12-03",
+    "title": "Satellite startup Parallax targets market for sovereign space systems",
+    "body": "Company founded by industry veterans reveals four satellites launched on SpaceX missions.",
+    "why": "",
+    "sectors": [
+      "space"
+    ],
+    "type": "",
+    "companies": [
+      "SpaceX"
+    ],
+    "src": {
+      "t": "SpaceNews",
+      "u": "https://spacenews.com/satellite-startup-parallax-targets-market-for-sovereign-space-systems/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-03T16:02:00.998Z",
+    "orgs": [
+      "Parallax"
+    ]
+  },
+  {
+    "id": "u-20261203-french-reaper-drone-starts-patrolling-the-red-sea-",
+    "d": "2026-12-03",
+    "title": "French Reaper drone starts patrolling the Red Sea from Djibouti",
+    "body": "France has started flying its MQ-9 Reaper drone from Djibouti, giving its forces in the Horn of Africa a surveillance aircraft that can stay in the air for 32 hours, the French Air and Space Force said Thursday.",
+    "why": "",
+    "sectors": [
+      "air",
+      "space",
+      "sensing"
+    ],
+    "type": "",
+    "companies": [
+      "French Air"
+    ],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/french-reaper-drone-starts-patrolling-the-red-sea-from-djibouti/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-03T16:02:00.998Z",
+    "orgs": [
+      "French Air",
+      "Space Force"
+    ]
+  },
+  {
+    "id": "u-20261203-south-korea-s-hanwha-signs-artillery-test-deal-wit",
+    "d": "2026-12-03",
+    "title": "South Korea’s Hanwha signs artillery test deal with Nammo",
+    "body": "South Korea's Hanwha Aerospace will help upgrade Nammo's artillery test center in Raufoss, Norway, under an industrial cooperation agreement signed Tuesday, the company said in a release.",
+    "why": "",
+    "sectors": [
+      "strike",
+      "global"
+    ],
+    "type": "",
+    "companies": [
+      "Hanwha Aerospace"
+    ],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/south-koreas-hanwha-signs-artillery-test-deal-with-nammo/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-03T16:02:00.998Z",
+    "orgs": [
+      "Nammo",
+      "Hanwha Aerospace"
+    ]
+  },
+  {
+    "id": "u-20261203-japan-scrambles-jets-after-chinese-h-6-bomber-near",
+    "d": "2026-12-03",
+    "title": "Japan scrambles jets after Chinese H-6 bomber nears Okinawa",
+    "body": "Japan scrambled fighter jets on Wednesday after a Chinese H-6 bomber and two Y-9 intelligence-gathering aircraft flew over the East China Sea toward Okinawa, Japan's Joint Staff said.",
+    "why": "",
+    "sectors": [
+      "air",
+      "global",
+      "adversary"
+    ],
+    "type": "",
+    "companies": [
+      "Joint Staff"
+    ],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/japan-scrambles-jets-after-chinese-h-6-bomber-nears-okinawa/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-03T16:02:00.998Z",
+    "orgs": [
+      "Joint Staff"
+    ]
+  },
+  {
+    "id": "u-20261203-lockheed-unveils-ground-launched-jassm-for-europe",
+    "d": "2026-12-03",
+    "title": "Lockheed unveils ground-launched JASSM for Europe",
+    "body": "Lockheed Martin has unveiled a ground-launched version of its JASSM cruise missile with a range of more than 900 km (500-plus nautical miles), pitching it to European allies at up to half the cost of the JASSM-Extended Range, the company said Thursday.",
+    "why": "",
+    "sectors": [
+      "strike",
+      "global",
+      "primes"
+    ],
+    "type": "",
+    "companies": [
+      "Lockheed Martin"
+    ],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/lockheed-unveils-ground-launched-jassm-for-europe/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-03T16:02:00.998Z",
+    "orgs": [
+      "Lockheed Martin"
+    ]
+  },
+  {
+    "id": "u-20261203-poland-to-assemble-u-s-cruise-missiles-after-andur",
+    "d": "2026-12-03",
+    "title": "Poland to assemble U.S. cruise missiles after Anduril deal",
+    "body": "Poland's state-owned arms group PGZ has signed a deal with Anduril Industries covering the sale of Barracuda-500 cruise missiles and the transfer of the technology needed to build them in Poland, Defense Minister Władysław Kosiniak-Kamysz said.",
+    "why": "",
+    "sectors": [
+      "strike",
+      "global"
+    ],
+    "type": "",
+    "companies": [
+      "Anduril"
+    ],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/poland-to-assemble-u-s-cruise-missiles-after-anduril-deal/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-03T16:02:00.998Z",
+    "orgs": [
+      "PGZ",
+      "Anduril Industries"
+    ]
+  },
+  {
+    "id": "u-20261203-canada-helps-ukraine-defend-against-russian-chemic",
+    "d": "2026-12-03",
+    "title": "Canada helps Ukraine defend against Russian chemical attacks",
+    "body": "Canada will spend C$1.82 million (about $1.3 million) helping Ukraine prepare for chemical weapons attacks, part of a C$8.32 million (about $5.8 million) package Foreign Affairs Minister Anita Anand announced Wednesday.",
+    "why": "",
+    "sectors": [
+      "global",
+      "adversary"
+    ],
+    "type": "Conflict & allies",
+    "companies": [],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/canada-helps-ukraine-defend-against-russian-chemical-attacks/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-03T16:02:00.998Z",
+    "orgs": []
+  },
+  {
+    "id": "u-20261203-nato-pushing-ahead-with-eastern-flank-kill-web-us-",
+    "d": "2026-12-03",
+    "title": "NATO pushing ahead with Eastern Flank ‘kill web,’ US Army general says",
+    "body": "NATO pushing ahead with Eastern Flank 'kill web,' US Army general says.",
+    "why": "",
+    "sectors": [
+      "global",
+      "policy"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Breaking Defense",
+      "u": "https://breakingdefense.com/2026/12/nato-pushing-ahead-with-eastern-flank-kill-web-us-army-general-says/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-03T16:02:00.998Z",
+    "orgs": [
+      "NATO",
+      "US Army"
+    ]
+  },
+  {
+    "id": "u-20261203-us-army-european-allies-weaving-nation-to-nation-k",
+    "d": "2026-12-03",
+    "title": "US Army, European allies weaving ‘nation-to-nation kill web’ on NATO’s eastern flank",
+    "body": "The U.S. Army aims to operationalize deterrence with European allies, linking sensors, uncrewed systems, munitions and data, while pursuing AI-assisted targeting mechanics along NATO's eastern flank, said Maj. Gen.",
+    "why": "",
+    "sectors": [
+      "global",
+      "strike",
+      "policy"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defense News",
+      "u": "https://www.defensenews.com/global/europe/2026/12/03/us-army-european-allies-weaving-nation-to-nation-kill-web-on-natos-eastern-flank/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-03T16:02:00.998Z",
+    "orgs": [
+      "US Army",
+      "NATO",
+      "U.S. Army"
+    ]
+  },
+  {
+    "id": "u-20261203-cno-caudle-s-navy-deterrence-concept-c-note-to-the",
+    "d": "2026-12-03",
+    "title": "CNO Caudle’s ‘Navy Deterrence Concept’ C-Note to the Fleet",
+    "body": "The following is the Dec. 2, 2026, CNO Note – or C-Note – to the fleet from Chief of Naval Operations Adm. Daryl Caudle. The Navy Deterrence Concept C-Note is the 15th in a series of messages from Caudle to provide guidance and direction to the Navy.",
+    "why": "",
+    "sectors": [
+      "sea"
+    ],
+    "type": "",
+    "companies": [
+      "CNO Caudle"
+    ],
+    "src": {
+      "t": "USNI News",
+      "u": "https://news.usni.org/2026/12/03/cno-caudles-navy-deterrence-concept-c-note-to-the-fleet",
+      "q": "news"
+    },
+    "addedAt": "2026-12-03T16:02:00.998Z",
+    "orgs": [
+      "CNO Caudle",
+      "Navy"
+    ]
+  },
+  {
+    "id": "u-20261203-defense-business-brief-recycling-critical-minerals",
+    "d": "2026-12-03",
+    "title": "Defense Business Brief: Recycling critical minerals FTW?; GAO zooms in on fraud, and more",
+    "body": "Could the U.S. recycle its way out of critical mineral dependence on China? There's at least one company betting on that.",
+    "why": "",
+    "sectors": [
+      "minerals"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defense One",
+      "u": "https://www.defenseone.com/business/2026/12/defense-business-brief-recycling-critical-minerals-ftw-gao-zooms-fraud-and-more/417531/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-03T16:02:00.998Z",
+    "orgs": [
+      "GAO"
+    ]
+  },
+  {
+    "id": "u-20261203-china-s-recent-space-test-adds-to-orbital-weapon-d",
+    "d": "2026-12-03",
+    "title": "China’s recent space test adds to orbital weapon drumbeat",
+    "body": "The test occurred in late October, several months after China launched the weapon into low-Earth orbit, according to Reuters, which first reported the development Tuesday.",
+    "why": "",
+    "sectors": [
+      "space",
+      "adversary"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defense One",
+      "u": "https://www.defenseone.com/threats/2026/12/chinas-recent-space-test-adds-orbital-weapon-drumbeat/417530/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-03T16:02:00.998Z",
+    "orgs": [
+      "Reuters"
+    ]
+  },
+  {
+    "id": "u-20261203-uk-firm-turns-recycled-carbon-fiber-into-drone-par",
+    "d": "2026-12-03",
+    "title": "UK firm turns recycled carbon fiber into drone parts",
+    "body": "A carbon fiber nose cone made from Leonardo's own scrap material, recycled and rebuilt entirely within about 50 miles (80 km) of each other in southwest England, has flown on a British military drone, its maker Uplift360 said Thursday.",
+    "why": "",
+    "sectors": [
+      "air",
+      "global"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/uk-firm-turns-recycled-carbon-fiber-into-drone-parts/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-03T16:02:00.998Z",
+    "orgs": [
+      "Leonardo"
+    ]
+  },
+  {
+    "id": "u-20261203-report-nvidia-chips-helped-iran-s-satellite-spot-u",
+    "d": "2026-12-03",
+    "title": "Report: Nvidia chips helped Iran’s satellite spot U.S. bases",
+    "body": "American AI chips that Washington later restricted for export to China helped train the artificial intelligence of a Chinese-built satellite that Iran used to target U.S. military bases, according to documents reviewed by CNBC.",
+    "why": "",
+    "sectors": [
+      "space",
+      "ai",
+      "adversary"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/report-nvidia-chips-helped-irans-satellite-spot-u-s-bases/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-03T16:02:00.998Z",
+    "orgs": [
+      "CNBC"
+    ]
+  },
+  {
+    "id": "u-20261203-russia-launches-third-batch-of-rassvet-starlink-sa",
+    "d": "2026-12-03",
+    "title": "Russia launches third batch of Rassvet ‘Starlink’ satellites",
+    "body": "Russia launched a third batch of Rassvet broadband satellites on Thursday, adding to the constellation Moscow is building as its answer to SpaceX's Starlink. A Soyuz-2.1b rocket lifted off from the Plesetsk Cosmodrome in northern Russia on the morning of Dec.",
+    "why": "",
+    "sectors": [
+      "space",
+      "adversary"
+    ],
+    "type": "",
+    "companies": [
+      "SpaceX"
+    ],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/russia-launches-third-batch-of-rassvet-starlink-satellites/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-03T16:02:00.998Z",
+    "orgs": [
+      "SpaceX"
+    ]
+  },
+  {
+    "id": "u-20261203-china-develops-low-cost-ldmf-fighter-in-crewed-and",
+    "d": "2026-12-03",
+    "title": "China develops low-cost LDMF fighter in crewed and drone versions",
+    "body": "China's state-owned aircraft maker AVIC has prepared models of a new fighter jet for the Zhuhai Airshow, in two versions: one with a cockpit and one without.",
+    "why": "",
+    "sectors": [
+      "air",
+      "adversary"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/china-develops-low-cost-ldmf-fighter-in-crewed-and-drone-versions/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-03T16:02:00.998Z",
+    "orgs": [
+      "AVIC"
+    ]
+  },
+  {
+    "id": "u-20261203-estonia-would-halt-russian-attack-with-heavy-losse",
+    "d": "2026-12-03",
+    "title": "Estonia would halt Russian attack with heavy losses, IISS wargame finds",
+    "body": "PARIS — Estonia would be able to contain a Russian attack in 2029, though both sides would take heavy losses, with Russia using its drone forces to initially establish local superiority over NATO units, a wargame conducted by the International Institute for…",
+    "why": "",
+    "sectors": [
+      "air",
+      "adversary",
+      "global"
+    ],
+    "type": "Conflict & allies",
+    "companies": [],
+    "src": {
+      "t": "Defense News",
+      "u": "https://www.defensenews.com/global/europe/2026/12/03/estonia-would-halt-russian-attack-with-heavy-losses-iiss-wargame-finds/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-03T16:02:00.998Z",
+    "orgs": [
+      "IISS",
+      "NATO",
+      "International Institute for…"
+    ]
+  },
+  {
+    "id": "u-20261203-pentagon-celebrates-second-annual-christmas-tree-l",
+    "d": "2026-12-03",
+    "title": "Pentagon Celebrates Second Annual Christmas Tree Lighting Ceremony",
+    "body": "Secretary of War Pete Hegseth and his family illuminated the Pentagon Christmas tree and, along with hundreds gathered in the Pentagon courtyard, welcomed Santa Claus and some holiday cheer.",
+    "why": "",
+    "sectors": [
+      "policy"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "U.S. Department of War",
+      "u": "https://www.war.gov/News/News-Stories/Article/Article/4663350/pentagon-celebrates-second-annual-christmas-tree-lighting-ceremony/",
+      "q": "primary"
+    },
+    "addedAt": "2026-12-03T16:02:00.998Z",
+    "orgs": []
+  },
+  {
+    "id": "u-20261203-eu-project-to-link-battlefield-sensors-advances-af",
+    "d": "2026-12-03",
+    "title": "EU project to link battlefield sensors advances after 8-nation live test",
+    "body": "PARIS — The European Union-funded project led by France's Thales aimed at sharing battlefield sensor data between ground forces from different nations moved into a second phase, after a live test with eight countries in November demonstrated interoperability…",
+    "why": "",
+    "sectors": [
+      "sensing",
+      "global"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defense News",
+      "u": "https://www.defensenews.com/global/europe/2026/12/03/eu-project-to-link-battlefield-sensors-advances-after-8-nation-live-test/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-03T16:02:00.998Z",
+    "orgs": []
+  },
+  {
+    "id": "u-20261203-us-army-revamps-recruiting-to-focus-on-precision-s",
+    "d": "2026-12-03",
+    "title": "US Army revamps recruiting to focus on ‘precision’ screening for high-need jobs",
+    "body": "As it continues to ride a recruiting boom that has seen it blow past recruiting goals four years in a row, the U.S.",
+    "why": "",
+    "sectors": [
+      "policy"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defense News",
+      "u": "https://www.defensenews.com/land/2026/12/03/us-army-revamps-recruiting-to-focus-on-precision-screening-for-high-need-jobs/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-03T16:02:00.998Z",
+    "orgs": [
+      "US Army"
+    ]
+  },
+  {
+    "id": "u-20261203-us-army-to-test-robots-for-hauling-supplies-in-the",
+    "d": "2026-12-03",
+    "title": "US Army to test robots for hauling supplies in the Arctic",
+    "body": "The U.S. Army is turning to robots to haul supplies in the Arctic's harsh conditions.",
+    "why": "",
+    "sectors": [
+      "policy"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defense News",
+      "u": "https://www.defensenews.com/industry/techwatch/2026/12/02/us-army-to-test-robots-for-hauling-supplies-in-the-arctic/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-03T16:02:00.998Z",
+    "orgs": [
+      "US Army",
+      "U.S. Army"
+    ]
+  },
+  {
+    "id": "u-20261203-china-s-largest-publicly-disclosed-stealth-flying-",
+    "d": "2026-12-03",
+    "title": "China’s Largest Publicly Disclosed Stealth Flying Wing Showcased At Zhuhai Airshow",
+    "body": "A Chinese CH-7 drone, or a mockup thereof, will be on display at the biennial Zhuhai Airshow. This comes nearly a year after the announcement of the maiden flight of this stealthy flying-wing uncrewed aircraft.",
+    "why": "",
+    "sectors": [
+      "air",
+      "adversary"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "The War Zone",
+      "u": "https://www.twz.com/news-features/chinas-largest-publicly-disclosed-stealth-flying-wing-showcased-at-zhuhai-airshow",
+      "q": "news"
+    },
+    "addedAt": "2026-12-03T16:02:00.998Z",
+    "orgs": []
+  },
+  {
+    "id": "u-20261203-china-conducts-kinetica-1-sea-launch-kz-11-lofts-o",
+    "d": "2026-12-03",
+    "title": "China conducts Kinetica-1 sea launch, KZ-11 lofts orbital testbed spacecraft",
+    "body": "HELSINKI — Chinese commercial companies carried out two launches, sending into orbit PNT enhancement satellites and a two-spacecraft orbital testbed.",
+    "why": "",
+    "sectors": [
+      "space",
+      "adversary"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "SpaceNews",
+      "u": "https://spacenews.com/china-conducts-kinetica-1-sea-launch-kz-11-lofts-orbital-testbed-spacecraft/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-03T16:02:00.998Z",
+    "orgs": []
+  },
+  {
+    "id": "u-20261203-former-agile-defense-ceo-rick-wagner-takes-peraton",
+    "d": "2026-12-03",
+    "title": "Former Agile Defense CEO Rick Wagner Takes Peraton Chief Growth Officer Post",
+    "body": "Wagner previously ran Microsoft Federal and MANTECH's mission, cyber and intelligence group.",
+    "why": "",
+    "sectors": [
+      "cyber"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "GovConWire",
+      "u": "https://www.govconwire.com/articles/peraton-rick-wagner-chief-growth-officer-appointed",
+      "q": "news"
+    },
+    "addedAt": "2026-12-03T16:02:00.998Z",
+    "orgs": [
+      "Agile Defense",
+      "Post",
+      "Microsoft Federal"
+    ]
+  },
+  {
     "id": "u-20261202-leidos-books-395m-ota-award-for-air-force-weapons-",
     "d": "2026-12-02",
     "title": "Leidos Books $395M OTA Award for Air Force Weapons Testing at Eglin",
@@ -447,6 +1117,588 @@
     },
     "addedAt": "2026-12-02T12:06:23.748Z",
     "orgs": []
+  },
+  {
+    "id": "u-20261202-lockheed-martin-s-networked-simulators-designed-to",
+    "d": "2026-12-02",
+    "title": "Lockheed Martin’s Networked Simulators Designed To Rehearse Complex Missions",
+    "body": "Lockheed Martin's Training, Logistics and Simulation division is using its new digital modeling tool known as ACES (Advanced Center for Experimentation and Simulation) to wargame and evaluate military capabilities in different scenarios.",
+    "why": "",
+    "sectors": [
+      "primes"
+    ],
+    "type": "",
+    "companies": [
+      "Lockheed Martin",
+      "Training, Logistics",
+      "Advanced Center for Experimentation"
+    ],
+    "src": {
+      "t": "The War Zone",
+      "u": "https://www.twz.com/sponsored-content/lockheed-martins-networked-simulators-designed-to-rehearse-complex-missions",
+      "q": "news"
+    },
+    "addedAt": "2026-12-03T16:02:00.998Z",
+    "orgs": [
+      "Lockheed Martin",
+      "Training, Logistics",
+      "Simulation",
+      "Advanced Center for Experimentation"
+    ]
+  },
+  {
+    "id": "u-20261202-report-to-congress-on-the-u-s-army-s-long-range-hy",
+    "d": "2026-12-02",
+    "title": "Report to Congress on the U.S. Army’s Long-range Hypersonic Weapon",
+    "body": "The following is the Dec. 1, 2026, Congressional Research Service report, The U.S. Army's Long-Range Hypersonic Weapon: Dark Eagle.",
+    "why": "",
+    "sectors": [
+      "policy",
+      "strike"
+    ],
+    "type": "Policy & budget",
+    "companies": [
+      "Congressional Research Service"
+    ],
+    "src": {
+      "t": "USNI News",
+      "u": "https://news.usni.org/2026/12/02/report-to-congress-on-the-u-s-armys-long-range-hypersonic-weapon",
+      "q": "news"
+    },
+    "addedAt": "2026-12-03T16:02:00.998Z",
+    "orgs": [
+      "U.S. Army",
+      "Congressional Research Service"
+    ]
+  },
+  {
+    "id": "u-20261202-u-s-to-build-space-operations-complex-in-qatar",
+    "d": "2026-12-02",
+    "title": "U.S. to build space operations complex in Qatar",
+    "body": "Army Corps seeks engineering services under a contract worth up to $150 million.",
+    "why": "",
+    "sectors": [
+      "space"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "SpaceNews",
+      "u": "https://spacenews.com/u-s-to-build-space-operations-complex-in-qatar/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-03T16:02:00.998Z",
+    "orgs": [
+      "Army Corps"
+    ]
+  },
+  {
+    "id": "u-20261202-allied-maintenance-team-successfully-completes-sub",
+    "d": "2026-12-02",
+    "title": "Allied Maintenance Team Successfully Completes Submarine Maintenance Period",
+    "body": "The fast-attack submarine USS Colorado successfully completed a scheduled, monthlong maintenance and repair period in Western Australia as part of an enhanced security partnership between the U.S., U.K., and Australia.",
+    "why": "",
+    "sectors": [
+      "sea",
+      "global"
+    ],
+    "type": "",
+    "companies": [
+      "Allied Maintenance Team"
+    ],
+    "src": {
+      "t": "U.S. Department of War",
+      "u": "https://www.war.gov/News/News-Stories/Article/Article/4662837/allied-maintenance-team-successfully-completes-submarine-maintenance-period/",
+      "q": "primary"
+    },
+    "addedAt": "2026-12-03T16:02:00.998Z",
+    "orgs": [
+      "Allied Maintenance Team"
+    ]
+  },
+  {
+    "id": "u-20261202-another-pete-hegseth-impeachment-attempt-seems-lik",
+    "d": "2026-12-02",
+    "title": "Another Pete Hegseth impeachment attempt seems likely under Democrats",
+    "body": "Hakeem Jeffries, the expected Speaker of the House, says Hegseth should be impeached.",
+    "why": "",
+    "sectors": [
+      "policy"
+    ],
+    "type": "Policy & budget",
+    "companies": [],
+    "src": {
+      "t": "Breaking Defense",
+      "u": "https://breakingdefense.com/2026/12/another-pete-hegseth-impeachment-attempt-seems-likely-under-democrats/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-03T16:02:00.998Z",
+    "orgs": [
+      "House"
+    ]
+  },
+  {
+    "id": "u-20261202-pilots-risk-drowning-in-data-when-controlling-futu",
+    "d": "2026-12-02",
+    "title": "Pilots ‘Risk Drowning In Data’ When Controlling Future CCA Drones: USAF General",
+    "body": "A significant amount of work still needs to be done to prevent human pilots from being overwhelmed by incoming data when partnered with future Collaborative Combat Aircraft (CCA) drones, according to a senior U.S. Air Force general.",
+    "why": "",
+    "sectors": [
+      "air"
+    ],
+    "type": "",
+    "companies": [
+      "Combat Aircraft"
+    ],
+    "src": {
+      "t": "The War Zone",
+      "u": "https://www.twz.com/air/pilots-risk-drowning-in-data-when-controlling-future-cca-drones-usaf-general",
+      "q": "news"
+    },
+    "addedAt": "2026-12-03T16:02:00.998Z",
+    "orgs": [
+      "USAF",
+      "Combat Aircraft",
+      "CCA",
+      "Air Force"
+    ]
+  },
+  {
+    "id": "u-20261202-israel-s-arrow-4-next-generation-missile-defense-i",
+    "d": "2026-12-02",
+    "title": "Israel’s Arrow 4 Next-Generation Missile Defense Interceptor Has Been Tested",
+    "body": "Israel has successfully conducted the first flight test of its next-generation Arrow 4 ballistic missile interceptor, the country's Ministry of Defense and Israel Aerospace Industries (IAI) announced today.",
+    "why": "",
+    "sectors": [
+      "missiledef",
+      "strike",
+      "global"
+    ],
+    "type": "",
+    "companies": [
+      "Aerospace Industries"
+    ],
+    "src": {
+      "t": "The War Zone",
+      "u": "https://www.twz.com/land/israels-arrow-4-next-generation-missile-defense-interceptor-has-been-tested",
+      "q": "news"
+    },
+    "addedAt": "2026-12-03T16:02:00.998Z",
+    "orgs": [
+      "Ministry of Defense",
+      "Aerospace Industries",
+      "IAI"
+    ]
+  },
+  {
+    "id": "u-20261202-air-force-puts-more-funding-toward-ai-software-to-",
+    "d": "2026-12-02",
+    "title": "Air Force Puts More Funding Toward AI Software to Analyze Drone Incursions at Bases",
+    "body": "As U.S. military bases around the globe confront a rash of drone incursions, the Air Force is putting new funding into artificial intelligence software developed under one of its major commands to more quickly and deeply understand the patterns of these…",
+    "why": "",
+    "sectors": [
+      "ai",
+      "air"
+    ],
+    "type": "",
+    "companies": [
+      "AI Software"
+    ],
+    "src": {
+      "t": "Air & Space Forces",
+      "u": "https://www.airandspaceforces.com/usaf-funds-software-to-analyze-drone-flights-over-amc-bases/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-03T16:02:00.998Z",
+    "orgs": [
+      "Air Force",
+      "AI Software"
+    ]
+  },
+  {
+    "id": "u-20261202-sasc-sends-cao-toti-breckenridge-nominations-to-fu",
+    "d": "2026-12-02",
+    "title": "SASC Sends Cao, Toti, Breckenridge Nominations to Full Senate",
+    "body": "The nominees for the Navy's top three civilian leadership positions have made it past the Senate Armed Services Committee for a vote in the full Senate, USNI News has learned.",
+    "why": "",
+    "sectors": [
+      "policy"
+    ],
+    "type": "Policy & budget",
+    "companies": [],
+    "src": {
+      "t": "USNI News",
+      "u": "https://news.usni.org/2026/12/02/sasc-sends-cao-toti-breckenridge-nominations-to-full-senate",
+      "q": "news"
+    },
+    "addedAt": "2026-12-03T16:02:00.998Z",
+    "orgs": [
+      "SASC",
+      "Full Senate",
+      "Navy",
+      "Senate Armed Services Committee",
+      "USNI News"
+    ]
+  },
+  {
+    "id": "u-20261202-basalt-space-why-we-re-here",
+    "d": "2026-12-02",
+    "title": "Basalt Space: Why we’re here.",
+    "body": "Bringing scalable space to market. It's been an exciting year for space. Basalt saw this excitement years ago. Founded in 2023, our mission at Basalt is to develop Constellations as [ ].",
+    "why": "",
+    "sectors": [
+      "space"
+    ],
+    "type": "",
+    "companies": [
+      "Basalt Space"
+    ],
+    "src": {
+      "t": "SpaceNews",
+      "u": "https://spacenews.com/basalt-space-why-were-here/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-03T16:02:00.998Z",
+    "orgs": [
+      "Basalt Space"
+    ]
+  },
+  {
+    "id": "u-20261202-nsa-urges-immediate-shift-to-post-quantum-encrypti",
+    "d": "2026-12-02",
+    "title": "NSA urges ‘immediate’ shift to post-quantum encryption for National Security Systems",
+    "body": "In the meantime, the NSA and federal partners attempted to reassure the public that AI does not present an immediate threat to encryption currently in use.",
+    "why": "",
+    "sectors": [
+      "cyber",
+      "ai"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Breaking Defense",
+      "u": "https://breakingdefense.com/2026/12/nsa-urges-immediate-shift-to-post-quantum-encryption-for-national-security-systems/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-03T16:02:00.998Z",
+    "orgs": [
+      "NSA",
+      "National Security Systems"
+    ]
+  },
+  {
+    "id": "u-20261202-israeli-defense-giants-announce-partnerships-with-",
+    "d": "2026-12-02",
+    "title": "Israeli defense giants announce partnerships with Morocco’s Al Nasr Industries",
+    "body": "The announcements come as Morocco and Israel have become increasingly close partners in the wake of Morocco joining the Abraham Accords in 2020.",
+    "why": "",
+    "sectors": [
+      "global"
+    ],
+    "type": "",
+    "companies": [
+      "Al Nasr Industries"
+    ],
+    "src": {
+      "t": "Breaking Defense",
+      "u": "https://breakingdefense.com/2026/12/israeli-defense-giants-announce-partnerships-with-moroccos-al-nasr-industries/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-03T16:02:00.998Z",
+    "orgs": [
+      "Al Nasr Industries"
+    ]
+  },
+  {
+    "id": "u-20261202-china-could-launch-something-major-after-taiwan-s-",
+    "d": "2026-12-02",
+    "title": "China could ‘launch something major’ after Taiwan’s 2028 elections, Taiwanese official warns",
+    "body": "The 2028 threat might get delayed, Taiwanese Deputy Minister for Foreign Affairs Chen Ming-chi told Breaking Defense, but still the danger is there.",
+    "why": "",
+    "sectors": [
+      "global",
+      "adversary",
+      "space"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Breaking Defense",
+      "u": "https://breakingdefense.com/2026/12/china-could-launch-something-major-after-taiwans-2028-elections-taiwanese-official-warns/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-03T16:02:00.998Z",
+    "orgs": []
+  },
+  {
+    "id": "u-20261202-turkey-s-aselsan-chilean-shipbuilder-unveil-the-fi",
+    "d": "2026-12-02",
+    "title": "Turkey’s Aselsan, Chilean shipbuilder unveil the first jointly developed unmanned surface vessel",
+    "body": "A new strategic teaming agreement, inked at EXPONAVAL 2026 in Chile, expands Aselsan's footprint in Latin America.",
+    "why": "",
+    "sectors": [
+      "sea"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Breaking Defense",
+      "u": "https://breakingdefense.com/2026/12/turkeys-aselsan-chilean-shipbuilder-unveil-the-first-jointly-developed-unmanned-surface-vessel/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-03T16:02:00.998Z",
+    "orgs": []
+  },
+  {
+    "id": "u-20261202-china-s-fh-97a-loyal-wingman-drone-reappears-as-a-",
+    "d": "2026-12-02",
+    "title": "China’s FH-97A Loyal Wingman Drone Reappears As A Real Aircraft",
+    "body": "China's Feihong FH-97A combat drone has made a significant new appearance at Airshow China 2026 in Zhuhai.",
+    "why": "",
+    "sectors": [
+      "air",
+      "adversary"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "The War Zone",
+      "u": "https://www.twz.com/air/chinas-fh-97a-loyal-wingman-drone-reappears-as-a-real-aircraft",
+      "q": "news"
+    },
+    "addedAt": "2026-12-03T16:02:00.998Z",
+    "orgs": []
+  },
+  {
+    "id": "u-20261202-usaf-expands-use-of-ai-tool-to-plan-munitions-stor",
+    "d": "2026-12-02",
+    "title": "USAF Expands Use of AI Tool to Plan Munitions Storage Across the Service",
+    "body": "As the U.S. military plans to spend billions of dollars for thousands of munitions, Pentagon and Air Force officials are working on ways to better store new and existing weapons.",
+    "why": "",
+    "sectors": [
+      "strike",
+      "air",
+      "ai"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Air & Space Forces",
+      "u": "https://www.airandspaceforces.com/usaf-expands-ai-tool-plan-munitions-storage/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-03T16:02:00.998Z",
+    "orgs": [
+      "USAF",
+      "Pentagon",
+      "Air Force"
+    ]
+  },
+  {
+    "id": "u-20261202-eu-forces-stop-russian-shadow-tanker-in-the-arabia",
+    "d": "2026-12-02",
+    "title": "EU Forces Stop Russian Shadow Tanker in the Arabian Sea",
+    "body": "Spanish Navy frigate ESPS Santa María (F81) conducts a flag verification boarding of Mozambique-flagged tanker MT Soufia 1 (IMO 9273052) on suspicions that the vessel was without nationality on Nov. 30, 2026, in the Arabian Sea. EU photo.",
+    "why": "",
+    "sectors": [
+      "sea",
+      "adversary"
+    ],
+    "type": "",
+    "companies": [
+      "Santa María"
+    ],
+    "src": {
+      "t": "USNI News",
+      "u": "https://news.usni.org/2026/12/02/eu-forces-stop-russian-shadow-tanker-in-the-arabian-sea",
+      "q": "news"
+    },
+    "addedAt": "2026-12-03T16:02:00.998Z",
+    "orgs": [
+      "Santa María"
+    ]
+  },
+  {
+    "id": "u-20261202-chinese-experimental-satellites-demonstrate-close-",
+    "d": "2026-12-02",
+    "title": "Chinese experimental satellites demonstrate close formation in Starlink-heavy orbit",
+    "body": "HELSINKI — Two experimental Chinese satellites have spent several weeks flying in close formation in low Earth orbit, in a corridor shared with around 150 Starlink satellites.",
+    "why": "",
+    "sectors": [
+      "space",
+      "adversary"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "SpaceNews",
+      "u": "https://spacenews.com/chinese-experimental-satellites-demonstrate-close-formation-in-starlink-heavy-orbit/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-03T16:02:00.998Z",
+    "orgs": [
+      "Starlink"
+    ]
+  },
+  {
+    "id": "u-20261202-nsa-urges-faster-shift-to-quantum-resistant-encryp",
+    "d": "2026-12-02",
+    "title": "NSA urges faster shift to quantum-resistant encryption",
+    "body": "Federal agencies and the companies that supply national security systems should switch more quickly to quantum-resistant cryptography, National Security Agency officials said on Wednesday, warning that adversaries are already collecting encrypted information…",
+    "why": "",
+    "sectors": [
+      "cyber"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defense One",
+      "u": "https://www.defenseone.com/threats/2026/12/nsa-urges-faster-shift-quantum-resistant-encryption/417520/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-03T16:02:00.998Z",
+    "orgs": [
+      "NSA",
+      "National Security Agency"
+    ]
+  },
+  {
+    "id": "u-20261202-nato-cyberdefense-spending-rises-10x-as-ai-threats",
+    "d": "2026-12-02",
+    "title": "NATO cyberdefense spending rises 10X as AI threats grow, official says",
+    "body": "LAS VEGAS — NATO is spending 10 times as much as it previously did to defend its digital systems, a top alliance technology official said Tuesday, as governments grapple with hackers using artificial intelligence to accelerate their attacks.",
+    "why": "",
+    "sectors": [
+      "ai",
+      "global",
+      "cyber"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defense One",
+      "u": "https://www.defenseone.com/threats/2026/12/nato-cyberdefense-spending-ai/417523/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-03T16:02:00.998Z",
+    "orgs": [
+      "NATO",
+      "VEGAS"
+    ]
+  },
+  {
+    "id": "u-20261202-recruiting-community-s-top-performers-recognized-a",
+    "d": "2026-12-02",
+    "title": "Recruiting Community's Top Performers Recognized at Pentagon",
+    "body": "For the second year in a row, top recruiters from across the War Department were recognized by department leaders at the Pentagon.",
+    "why": "",
+    "sectors": [
+      "policy"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "U.S. Department of War",
+      "u": "https://www.war.gov/News/News-Stories/Article/Article/4663196/recruiting-communitys-top-performers-recognized-at-pentagon/",
+      "q": "primary"
+    },
+    "addedAt": "2026-12-03T16:02:00.998Z",
+    "orgs": [
+      "Community",
+      "Pentagon",
+      "War Department"
+    ]
+  },
+  {
+    "id": "u-20261202-trading-dragons-for-tanks-skyral-once-aspiring-vid",
+    "d": "2026-12-02",
+    "title": "Trading dragons for tanks: Skyral, once aspiring videogame firm, aids British Army virtual training",
+    "body": "Skyral co-founder Naomi Hulme told Breaking Defense the company's realistic simulations should be ready to go by spring.",
+    "why": "",
+    "sectors": [
+      "policy"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Breaking Defense",
+      "u": "https://breakingdefense.com/2026/12/trading-dragons-for-tanks-skyral-once-aspiring-videogame-firm-aids-british-army-virtual-training/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-03T16:02:00.998Z",
+    "orgs": [
+      "Skyral",
+      "British Army",
+      "Breaking Defense"
+    ]
+  },
+  {
+    "id": "u-20261202-internal-pentagon-memo-sets-near-term-deadlines-to",
+    "d": "2026-12-02",
+    "title": "Internal Pentagon memo sets near-term deadlines to firm up Autonomous Warfare Command",
+    "body": "The Pentagon plans to send President Donald Trump its choice for U.S. Autonomous Warfare Command's first permanent commander no later than Jan. 7, according to new guidance obtained by DefenseScoop.",
+    "why": "",
+    "sectors": [
+      "policy"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "DefenseScoop",
+      "u": "https://defensescoop.com/2026/12/02/pentagon-memo-autonomous-warfare-command-deadlines/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-03T16:02:00.998Z",
+    "orgs": [
+      "Pentagon",
+      "Autonomous Warfare Command",
+      "U.S",
+      "DefenseScoop"
+    ]
+  },
+  {
+    "id": "u-20261202-first-b-52-arrives-at-boeing-facility-to-get-new-e",
+    "d": "2026-12-02",
+    "title": "First B-52 Arrives at Boeing Facility to Get New Engines",
+    "body": "A B-52H Stratofortress has arrived at Boeing's San Antonio, Texas, facility, to receive eight new engines and a new radar. Once those upgrades are complete, the bomber will become a key test asset for the B-52's sweeping modernization program.",
+    "why": "",
+    "sectors": [
+      "sensing",
+      "air"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Air & Space Forces",
+      "u": "https://www.airandspaceforces.com/first-b-52-arrives-boeing-facility-new-engines/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-03T16:02:00.998Z",
+    "orgs": [
+      "Boeing"
+    ]
+  },
+  {
+    "id": "u-20261202-planet-signs-launch-deal-with-exolaunch",
+    "d": "2026-12-02",
+    "title": "Planet signs launch deal with Exolaunch",
+    "body": "Earth observation company Planet has signed a launch agreement with Exolaunch that includes flying satellites on a Japanese rocket.",
+    "why": "",
+    "sectors": [
+      "space"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "SpaceNews",
+      "u": "https://spacenews.com/planet-signs-launch-deal-with-exolaunch/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-03T16:02:00.998Z",
+    "orgs": [
+      "Planet",
+      "Exolaunch"
+    ]
   },
   {
     "id": "u-20261201-yfq-42a-vengeance-fires-its-first-missile-and-did-",
@@ -1586,6 +2838,31 @@
     },
     "addedAt": "2026-12-02T12:06:23.748Z",
     "orgs": []
+  },
+  {
+    "id": "u-20261201-sikorsky-scores-1-8b-navy-contract-for-advanced-mh",
+    "d": "2026-12-01",
+    "title": "Sikorsky scores $1.8B Navy contract for advanced MH-60 helicopters tailored for Coast Guard",
+    "body": "The Navy has awarded Lockheed Martin-subsidiary Sikorsky a $1.8 billion deal for 25 MH-60R/CG advanced helicopters as the Coast Guard upgrades its fleet with next-generation digital avionics, radar suites and electro-optical sensors.",
+    "why": "The Navy has $1.8B on MH-60. A rival has to unseat that incumbent to win the next lot.",
+    "sectors": [
+      "sensing",
+      "sea",
+      "primes"
+    ],
+    "type": "Contract",
+    "companies": [],
+    "src": {
+      "t": "DefenseScoop",
+      "u": "https://defensescoop.com/2026/12/01/sikorsky-contract-advanced-mh-60-helicopters-coast-guard/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-03T16:02:00.998Z",
+    "orgs": [
+      "Sikorsky",
+      "Navy",
+      "Coast Guard"
+    ]
   },
   {
     "id": "u-20261130-pratt-whitney-books-2-5b-navy-contract-for-f135-en",
