@@ -54,6 +54,124 @@
   }
  },
  {
+  "id": "h-20261204-aoc-reboots-a-300b-bill-to-fund-a-federal-public-h",
+  "d": "2026-12-04",
+  "title": "AOC reboots a $300B bill to fund a federal public housing authority",
+  "body": "The Homes Act would authorizes $30 billion annually for FY 2027–2037 to build, acquire and preserve affordable housing",
+  "topics": [
+   "policy"
+  ],
+  "states": [],
+  "src": {
+   "t": "HousingWire",
+   "u": "https://www.housingwire.com/articles/homes-act-hud-authority/",
+   "q": "news"
+  }
+ },
+ {
+  "id": "h-20261204-toll-brothers-preview-flags-cautious-2027-guidance",
+  "d": "2026-12-04",
+  "title": "Toll Brothers preview flags cautious 2027 guidance and buybacks",
+  "body": "Backlog near 4,400 homes could support visibility even if deliveries trend toward 10,000 in 2027",
+  "topics": [],
+  "states": [],
+  "src": {
+   "t": "HousingWire",
+   "u": "https://www.housingwire.com/articles/toll-brothers-2027-outlook-preview/",
+   "q": "news"
+  }
+ },
+ {
+  "id": "h-20261204-new-federal-housing-agreement-cheered-but-trade-gr",
+  "d": "2026-12-04",
+  "title": "New federal housing agreement cheered, but trade groups want GSEs at the table",
+  "body": "MOU signed earlier this week targets improved housing affordability across FHA, VA and USDA lending programs",
+  "topics": [
+   "policy"
+  ],
+  "states": [],
+  "src": {
+   "t": "HousingWire",
+   "u": "https://www.housingwire.com/articles/hud-usda-va-mou-trade-groups-gse-coordination/",
+   "q": "news"
+  }
+ },
+ {
+  "id": "h-20261204-btig-mortgage-lenders-to-face-rate-pressure-but-so",
+  "d": "2026-12-04",
+  "title": "BTIG: Mortgage lenders to face rate pressure but solid credit in 2027",
+  "body": "Analysts expect $1.9T in 2027 originations, stable credit and servicing-driven earnings",
+  "topics": [
+   "rates"
+  ],
+  "states": [],
+  "src": {
+   "t": "HousingWire",
+   "u": "https://www.housingwire.com/articles/btig-2027-mortgage-outlook-rates-credit-servicing/",
+   "q": "news"
+  }
+ },
+ {
+  "id": "h-20261204-real-estate-agents-stop-scattering-your-marketing",
+  "d": "2026-12-04",
+  "title": "Real estate agents, stop scattering your marketing",
+  "body": "The article argues results improve when leaders cut clutter and coach deeper execution in the top 1–2 channels",
+  "topics": [],
+  "states": [],
+  "src": {
+   "t": "HousingWire",
+   "u": "https://www.housingwire.com/articles/real-estate-marketing-focus/",
+   "q": "news"
+  }
+ },
+ {
+  "id": "h-20261204-here-s-congressman-harder-s-vision-for-a-road-2-0-",
+  "d": "2026-12-04",
+  "title": "Here’s Congressman Harder’s vision for a ROAD 2.0 housing bill",
+  "body": "In an interview, Rep. Josh Harder (D-CA) maps out a raft of new bipartisan policy targets on building costs, financing and supply",
+  "topics": [
+   "inventory",
+   "policy"
+  ],
+  "states": [],
+  "src": {
+   "t": "HousingWire",
+   "u": "https://www.housingwire.com/articles/rep-josh-harder-discusses-housing-proposals/",
+   "q": "news"
+  }
+ },
+ {
+  "id": "h-20261204-mortgage-applications-retreat-as-refinancing-slows",
+  "d": "2026-12-04",
+  "title": "Mortgage Applications Retreat as Refinancing Slows",
+  "body": "Mortgage applications pulled back last week, with refinancing accounting for most of the decline. The Thanksgiving holiday complicates the week-over-week comparison, but even after seasonal and holiday adjustments, overall activity declined.",
+  "topics": [
+   "rates"
+  ],
+  "states": [],
+  "src": {
+   "t": "Mortgage News Daily",
+   "u": "https://www.mortgagenewsdaily.com/news/12042026-mortgage-applications-mba",
+   "q": "news"
+  }
+ },
+ {
+  "id": "h-20261204-the-insurance-market-turned-here-s-how-to-win-your",
+  "d": "2026-12-04",
+  "title": "The Insurance Market Turned—Here’s How to Win Your Next Landlord Insurance Renewal",
+  "body": "Your renewal notice just landed, and for the last few years, opening that notice felt like stepping on the scale after the holidays. You knew it was going to be [ ]",
+  "topics": [
+   "rents",
+   "policy"
+  ],
+  "states": [],
+  "src": {
+   "t": "BiggerPockets",
+   "u": "https://www.biggerpockets.com/blog/the-insurance-market-turned-heres-how-to-win-your-next-landlord-insurance-renewal",
+   "q": "news"
+  }
+ },
+ {
   "id": "h-20261203-splitero-hits-1b-in-home-equity-investments-deploy",
   "d": "2026-12-03",
   "title": "Splitero hits $1B in home equity investments deployed",
