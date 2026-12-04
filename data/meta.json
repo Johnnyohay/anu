@@ -69,16 +69,16 @@
       ]
     }
   ],
-  "collectedAt": "2026-12-03T16:12:43.835Z",
+  "collectedAt": "2026-12-04T14:04:57.027Z",
   "feedHealth": {
-    "checkedAt": "2026-12-03T16:12:43.835Z",
+    "checkedAt": "2026-12-04T14:04:57.027Z",
     "flags": [
       {
         "name": "ExecutiveGov",
-        "flag": "0 items for 10 straight runs (HTTP 403)"
+        "flag": "0 items for 11 straight runs (HTTP 403)"
       }
     ]
   },
-  "week": "472 stories since 2026-11-19, led by drones (88), space (76), budget and policy (50).",
-  "weekAsOf": "2026-12-03"
+  "week": "460 stories since 2026-11-20, led by drones (92), space (77), budget and policy (50).",
+  "weekAsOf": "2026-12-04"
 }

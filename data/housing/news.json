@@ -1,5 +1,59 @@
 [
  {
+  "id": "h-20261204-mortgage-hiring-moves-at-loandepot-rate-nexa-origi",
+  "d": "2026-12-04",
+  "title": "Mortgage hiring moves at loanDepot, Rate, NEXA, OriginPoint",
+  "body": "Mortgage industry moves also include Cornerstone naming a new capital markets EVP and multiple production teams changing firms",
+  "topics": [
+   "rates"
+  ],
+  "states": [],
+  "src": {
+   "t": "HousingWire",
+   "u": "https://www.housingwire.com/articles/mortgage-hiring-moves-loandepot-rate/",
+   "q": "news"
+  }
+ },
+ {
+  "id": "h-20261204-why-the-mortgage-trust-gap-is-widening",
+  "d": "2026-12-04",
+  "title": "Why the mortgage trust gap is widening",
+  "body": "Most borrowers still choose a lender by referral; more of them are checking that lender’s advice before they commit",
+  "topics": [],
+  "states": [],
+  "src": {
+   "t": "HousingWire",
+   "u": "https://www.housingwire.com/articles/mortgage-trust-gap-ai/",
+   "q": "news"
+  }
+ },
+ {
+  "id": "h-20261204-do-you-need-an-llc-to-invest-in-real-estate-rookie",
+  "d": "2026-12-04",
+  "title": "Do You NEED an LLC to Invest in Real Estate? (Rookie Reply)",
+  "body": "Think you need an LLC, a big bank account, or years of experience before you can buy your first property? Plenty of rookies get stuck on questions like these and [ ]",
+  "topics": [],
+  "states": [],
+  "src": {
+   "t": "BiggerPockets",
+   "u": "https://www.biggerpockets.com/blog/rookie-805",
+   "q": "news"
+  }
+ },
+ {
+  "id": "h-20261204-the-worst-housing-market-in-3-decades-2027-predict",
+  "d": "2026-12-04",
+  "title": "The Worst Housing Market in 3 Decades 2027 Predictions",
+  "body": "2027 could be the worst housing market in three decades—this isn’t exaggeration or fear-baiting. We’re seeing the ingredients for a stalled housing market in real time—persistent inflation, low affordability, extreme [ ]",
+  "topics": [],
+  "states": [],
+  "src": {
+   "t": "BiggerPockets",
+   "u": "https://www.biggerpockets.com/blog/real-estate-1365",
+   "q": "news"
+  }
+ },
+ {
   "id": "h-20261203-splitero-hits-1b-in-home-equity-investments-deploy",
   "d": "2026-12-03",
   "title": "Splitero hits $1B in home equity investments deployed",
@@ -87,6 +141,97 @@
   "src": {
    "t": "BiggerPockets",
    "u": "https://www.biggerpockets.com/blog/should-a-multifamily-property-be-your-first-deal",
+   "q": "news"
+  }
+ },
+ {
+  "id": "h-20261203-immigration-slowdown-hits-housing-labor-and-buyer-",
+  "d": "2026-12-03",
+  "title": "Immigration slowdown hits housing labor and buyer demand",
+  "body": "Brookings and AEI project 2025 net migration turning negative by 340,000 to 890,000, risking the 1st population decline since 1790",
+  "topics": [
+   "sales"
+  ],
+  "states": [],
+  "src": {
+   "t": "HousingWire",
+   "u": "https://www.housingwire.com/articles/immigration-housing-triple-threat/",
+   "q": "news"
+  }
+ },
+ {
+  "id": "h-20261203-hightechlending-targets-financial-advisers-with-la",
+  "d": "2026-12-03",
+  "title": "HighTechLending targets financial advisers with launch of new EquitySelect HELOC option",
+  "body": "Move reflects growing integration of home equity planning into retirement strategies as homeowners sit on trillions in housing wealth",
+  "topics": [],
+  "states": [],
+  "src": {
+   "t": "HousingWire",
+   "u": "https://www.housingwire.com/articles/hightechlending-equityselect-for-advisors-heloc-launch/",
+   "q": "news"
+  }
+ },
+ {
+  "id": "h-20261203-real-estate-s-independent-contractor-model-gets-a-",
+  "d": "2026-12-03",
+  "title": "Real estate’s independent contractor model gets a boost from Congress",
+  "body": "H.R. 3495 targets Fair Labor Standards Act classification as NAR cites 89% of members as independent contractors",
+  "topics": [
+   "policy"
+  ],
+  "states": [],
+  "src": {
+   "t": "HousingWire",
+   "u": "https://www.housingwire.com/articles/house-bill-agent-contractors/",
+   "q": "news"
+  }
+ },
+ {
+  "id": "h-20261203-why-real-estate-agents-struggle-to-turn-advice-int",
+  "d": "2026-12-03",
+  "title": "Why real estate agents struggle to turn advice into consistent action",
+  "body": "Agent coaching feedback highlights small daily outreach habits that drove referrals and new opportunities",
+  "topics": [],
+  "states": [],
+  "src": {
+   "t": "HousingWire",
+   "u": "https://www.housingwire.com/articles/real-estate-agents-action-problem/",
+   "q": "news"
+  }
+ },
+ {
+  "id": "h-20261203-mortgage-rates-hold-at-7-21-as-bond-yields-swing-a",
+  "d": "2026-12-03",
+  "title": "Mortgage Rates Hold at 7.21% as Bond Yields Swing and a December Fed Hike Nears",
+  "body": "The Freddie Mac 30-year fixed mortgage rate held steady at 7.21% this week, but the flat headline masks a volatile two weeks in the bond market, with the 10-year Treasury yield dipping to 4.80% before climbing back above 5%.",
+  "topics": [
+   "rates",
+   "policy"
+  ],
+  "states": [],
+  "src": {
+   "t": "Realtor.com Research",
+   "u": "https://www.realtor.com/research/freddie-mac-mortgage-rates-december-3-2026/",
+   "q": "research"
+  }
+ },
+ {
+  "id": "h-20261203-she-sold-everything-then-bought-duplexes-in-a-city",
+  "d": "2026-12-03",
+  "title": "She Sold Everything, Then Bought Duplexes in a City She’s Never Visited: How Violeta Sandoval Built 10 Doors",
+  "body": "Name Violeta Sandoval Location San Antonio, Texas (investing in Milwaukee, Wisconsin, and San Antonio, Texas) Occupation Full-time real estate investor and community builder (military veteran) Assets Five duplexes, 10 doors [ ]",
+  "topics": [
+   "construction",
+   "investing"
+  ],
+  "states": [
+   "TX",
+   "WI"
+  ],
+  "src": {
+   "t": "BiggerPockets",
+   "u": "https://www.biggerpockets.com/blog/deal-diary-violeta-sandoval",
    "q": "news"
   }
  },
