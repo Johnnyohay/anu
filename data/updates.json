@@ -225,6 +225,165 @@
     ]
   },
   {
+    "id": "u-20261205-air-force-diu-pick-seven-contenders-to-replace-rea",
+    "d": "2026-12-05",
+    "title": "Air Force, DIU pick seven contenders to replace Reaper in MMA program",
+    "body": "The awardees include Reaper-maker General Atomics as well as several startups, who will now advance their candidate designs toward prototyping.",
+    "why": "",
+    "sectors": [
+      "air",
+      "policy"
+    ],
+    "type": "",
+    "companies": [
+      "General Atomics"
+    ],
+    "src": {
+      "t": "Breaking Defense",
+      "u": "https://breakingdefense.com/2026/12/air-force-diu-pick-seven-contenders-to-replace-reaper-in-mma-program/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-05T21:40:02.056Z",
+    "orgs": [
+      "Air Force",
+      "DIU",
+      "Reaper",
+      "General Atomics"
+    ]
+  },
+  {
+    "id": "u-20261205-laser-focused-caudle-urges-pentagon-wide-directed-",
+    "d": "2026-12-05",
+    "title": "Laser focused: Caudle urges Pentagon-wide directed energy strategy",
+    "body": "Caudle has long advocated for integrating laser weapons on ships more quickly.",
+    "why": "",
+    "sectors": [
+      "cuas",
+      "sea"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Breaking Defense",
+      "u": "https://breakingdefense.com/2026/12/laser-focused-caudle-urges-pentagon-wide-directed-energy-strategy/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-05T21:40:02.056Z",
+    "orgs": []
+  },
+  {
+    "id": "u-20261205-mystery-chinese-trimaran-is-a-stealthy-drone-arsen",
+    "d": "2026-12-05",
+    "title": "Mystery Chinese Trimaran Is A Stealthy Drone Arsenal Ship Built Around Containerized Weapons",
+    "body": "We have just gotten a much clearer idea of the exact configuration of the exotic trimaran vessel caught on satellite at Jiangnan Shipyard in Shanghai last week .",
+    "why": "",
+    "sectors": [
+      "sea",
+      "air",
+      "space",
+      "adversary"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "The War Zone",
+      "u": "https://www.twz.com/sea/mystery-chinese-trimaran-is-a-stealthy-drone-arsenal-ship-built-around-containerized-weapons",
+      "q": "news"
+    },
+    "addedAt": "2026-12-05T21:40:02.056Z",
+    "orgs": []
+  },
+  {
+    "id": "u-20261205-new-details-on-china-s-orbital-missile-interceptor",
+    "d": "2026-12-05",
+    "title": "New Details On China’s Orbital Missile Interceptor Test From America’s Top General In The Pacific",
+    "body": "The commander of U.S. forces in the Pacific on Saturday said he was surprised by the brazenness of China's employment of a weapon from space, the first time ever. His comments came a day after it was reported that the space-based weapon system that China…",
+    "why": "",
+    "sectors": [
+      "strike",
+      "missiledef",
+      "adversary",
+      "space"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "The War Zone",
+      "u": "https://www.twz.com/space/new-details-on-chinas-orbital-missile-interceptor-test-from-americas-top-pacific-general",
+      "q": "news"
+    },
+    "addedAt": "2026-12-05T21:40:02.056Z",
+    "orgs": []
+  },
+  {
+    "id": "u-20261205-u-s-navy-corsair-drone-boat-falls-into-iranian-han",
+    "d": "2026-12-05",
+    "title": "U.S. Navy Corsair drone boat falls into Iranian hands",
+    "body": "Iranian media have aired footage of a U.S. Navy Corsair drone boat in the hands of Iran's Islamic Revolutionary Guard Corps, a day after the same type of uncrewed vessel pulled a downed American F-16 pilot out of the water near the Strait of Hormuz.",
+    "why": "",
+    "sectors": [
+      "air",
+      "adversary",
+      "sea"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/u-s-navy-corsair-drone-boat-falls-into-iranian-hands/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-05T21:40:02.056Z",
+    "orgs": [
+      "S. Navy",
+      "Islamic Revolutionary Guard Corps"
+    ]
+  },
+  {
+    "id": "u-20261205-american-friendly-fire-believed-responsible-for-do",
+    "d": "2026-12-05",
+    "title": "American Friendly Fire Believed Responsible for Downed F-16 Near Iran",
+    "body": "The downing of a U.S. Air Force F-16 Fighting Falcon near Iran on Dec. 4 is believed to be the result of friendly fire from another American fighter aircraft, people familiar with the initial U.S. review of the incident told Air & Space Forces Magazine.",
+    "why": "",
+    "sectors": [
+      "air",
+      "adversary",
+      "space"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Air & Space Forces",
+      "u": "https://www.airandspaceforces.com/us-air-force-f-16-downed-near-iran-pilot-rescued-drone-boat/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-05T21:40:02.056Z",
+    "orgs": [
+      "Air & Space Forces Magazine"
+    ]
+  },
+  {
+    "id": "u-20261205-now-airmen-guardians-civilians-can-access-microsof",
+    "d": "2026-12-05",
+    "title": "Now Airmen, Guardians, Civilians Can Access Microsoft 365 on Personal Phones",
+    "body": "Airmen, Guardians, and Department of the Air Force civilians can now gain secure access to their work email and Teams notifications on their personal phones.",
+    "why": "",
+    "sectors": [
+      "air"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Air & Space Forces",
+      "u": "https://www.airandspaceforces.com/now-airmen-guardians-can-access-microsoft-365-on-personal-devices/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-05T21:40:02.056Z",
+    "orgs": [
+      "Department of the Air Force"
+    ]
+  },
+  {
     "id": "u-20261204-exoskeleton-maker-edgerun-close-to-sales-to-ukrain",
     "d": "2026-12-04",
     "title": "Exoskeleton maker Edgerun close to sales to Ukraine and US, CEO says",
