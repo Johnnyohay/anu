@@ -1,5 +1,230 @@
 [
   {
+    "id": "u-20261205-x-bow-s-sub-100k-buckler-drone-killer-passes-three",
+    "d": "2026-12-05",
+    "title": "X-Bow’s sub-$100K Buckler drone killer passes three test flights",
+    "body": "X-Bow Systems' Buckler, a drone interceptor the company says costs less than $100,000, has flown three more successful test flights, the company said this week.",
+    "why": "",
+    "sectors": [
+      "air",
+      "missiledef"
+    ],
+    "type": "",
+    "companies": [
+      "X-Bow Systems"
+    ],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/x-bows-sub-100k-buckler-drone-killer-passes-three-test-flights/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-05T14:07:35.132Z",
+    "orgs": [
+      "X-Bow Systems"
+    ]
+  },
+  {
+    "id": "u-20261205-mach-to-supply-rocket-motors-for-u-s-air-force-s-c",
+    "d": "2026-12-05",
+    "title": "Mach to supply rocket motors for U.S. Air Force’s cheap missile",
+    "body": "The U.S. Air Force wants a supersonic missile that can shoot down enemy aircraft for no more than $500,000 apiece, built by the thousands every year. Mach Industries now says it will help build the rocket motors to power one of them.",
+    "why": "",
+    "sectors": [
+      "air",
+      "strike"
+    ],
+    "type": "",
+    "companies": [
+      "Mach Industries"
+    ],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/mach-to-supply-rocket-motors-for-u-s-air-forces-cheap-missile/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-05T14:07:35.132Z",
+    "orgs": [
+      "U.S. Air Force",
+      "Mach Industries"
+    ]
+  },
+  {
+    "id": "u-20261205-rheinmetall-to-build-atacms-missiles-in-germany",
+    "d": "2026-12-05",
+    "title": "Rheinmetall to build ATACMS missiles in Germany",
+    "body": "Lockheed Martin and Rheinmetall are moving ahead with plans to build ATACMS missiles in Germany, the first production line for the U.S.-designed ballistic missile outside the United States.",
+    "why": "",
+    "sectors": [
+      "strike",
+      "global",
+      "mfg",
+      "primes"
+    ],
+    "type": "",
+    "companies": [
+      "Lockheed Martin"
+    ],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/rheinmetall-to-build-atacms-missiles-in-germany/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-05T14:07:35.132Z",
+    "orgs": [
+      "Rheinmetall",
+      "Lockheed Martin"
+    ]
+  },
+  {
+    "id": "u-20261205-rare-footage-shows-ukraine-using-u-s-made-dominato",
+    "d": "2026-12-05",
+    "title": "Rare footage shows Ukraine using U.S.-made Dominator drones",
+    "body": "Archival footage of Ukrainian crews preparing American Dominator kamikaze drones for launch has been posted online, giving a rare look at one of the U.S. weapons Washington sent to Ukraine under a secret program.",
+    "why": "",
+    "sectors": [
+      "air",
+      "global"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/rare-footage-shows-ukraine-using-u-s-made-dominator-drones/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-05T14:07:35.132Z",
+    "orgs": []
+  },
+  {
+    "id": "u-20261205-russian-drone-deliberately-targets-people-by-chris",
+    "d": "2026-12-05",
+    "title": "Russian drone deliberately targets people by Christmas tree",
+    "body": "A Russian drone struck people gathered by a Christmas tree on a central square in Zaporizhzhia on Saturday, injuring five, including a two-year-old girl and her brother, who is less than a year old, Ukrainian President Volodymyr Zelensky said.",
+    "why": "",
+    "sectors": [
+      "air",
+      "adversary"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/russian-drone-deliberately-targets-people-by-christmas-tree/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-05T14:07:35.132Z",
+    "orgs": []
+  },
+  {
+    "id": "u-20261205-ukrainian-brigade-says-it-s-first-to-tow-artillery",
+    "d": "2026-12-05",
+    "title": "Ukrainian brigade says it’s first to tow artillery with a UGV",
+    "body": "Ukrainian soldiers hitched a U.S.-made M119 howitzer to an uncrewed ground vehicle and drove it by remote control to a new firing position, along a road watched by Russian FPV drones, according to a video released by Ukraine's Third Army Corps.",
+    "why": "",
+    "sectors": [
+      "strike",
+      "ground",
+      "air",
+      "global"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/ukrainian-brigade-says-its-first-to-tow-artillery-with-a-ugv/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-05T14:07:35.132Z",
+    "orgs": [
+      "Third Army Corps"
+    ]
+  },
+  {
+    "id": "u-20261205-spanish-firm-develops-laser-guided-micro-missile-f",
+    "d": "2026-12-05",
+    "title": "Spanish firm develops laser-guided micro-missile for drones",
+    "body": "A Spanish missile small enough to carry under one arm is being tested for drones that weigh less than many passenger suitcases, its maker says.",
+    "why": "",
+    "sectors": [
+      "air",
+      "strike"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/spanish-firm-develops-laser-guided-micro-missile-for-drones/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-05T14:07:35.132Z",
+    "orgs": []
+  },
+  {
+    "id": "u-20261205-chinese-space-weapon-tried-to-intercept-missile-tr",
+    "d": "2026-12-05",
+    "title": "Chinese space weapon tried to intercept missile, tracker says",
+    "body": "The missile that China's Shiyan-33 satellite reportedly tried to intercept in October was likely launched on Oct. 31, and the satellite passed over its target area about 15 minutes later, according to an analysis shared by astronomer Jonathan McDowell.",
+    "why": "",
+    "sectors": [
+      "space",
+      "strike",
+      "adversary"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/chinese-space-weapon-tried-to-intercept-missile-tracker-says/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-05T14:07:35.132Z",
+    "orgs": []
+  },
+  {
+    "id": "u-20261205-missile-likely-downed-f-16-near-hormuz-u-s-officia",
+    "d": "2026-12-05",
+    "title": "Missile likely downed F-16 near Hormuz, U.S. official says",
+    "body": "A U.S. Air Force F-16 went down near the Strait of Hormuz on Friday, and its pilot was pulled from the water off Oman by an uncrewed drone boat, according to U.S. officials. U.S. Central Command confirmed the rescue late Friday in a three-sentence statement.",
+    "why": "",
+    "sectors": [
+      "strike",
+      "air"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/missile-likely-downed-f-16-near-hormuz-u-s-official-says/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-05T14:07:35.132Z",
+    "orgs": [
+      "U.S. Air Force",
+      "U.S. Central Command"
+    ]
+  },
+  {
+    "id": "u-20261205-f-16-pilot-rescued-by-drone-boat-after-jet-crashes",
+    "d": "2026-12-05",
+    "title": "F-16 Pilot Rescued By Drone Boat After Jet Crashes In Strait Of Hormuz",
+    "body": "A U.S. Air Force F-16 Fighting Falcon pilot is safe after his aircraft crashed in the Strait of Hormuz on Friday, President Donald Trump confirmed. The pilot was rescued by a drone boat, according to published reports .",
+    "why": "",
+    "sectors": [
+      "air"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "The War Zone",
+      "u": "https://www.twz.com/air/f-16-pilot-rescued-by-drone-boat-after-jet-crashes-in-strait-of-hormuz",
+      "q": "news"
+    },
+    "addedAt": "2026-12-05T14:07:35.132Z",
+    "orgs": [
+      "Air Force"
+    ]
+  },
+  {
     "id": "u-20261204-exoskeleton-maker-edgerun-close-to-sales-to-ukrain",
     "d": "2026-12-04",
     "title": "Exoskeleton maker Edgerun close to sales to Ukraine and US, CEO says",
@@ -1049,6 +1274,255 @@
     },
     "addedAt": "2026-12-04T21:46:20.892Z",
     "orgs": []
+  },
+  {
+    "id": "u-20261204-nearly-a-third-of-ships-sailing-through-tehran-tol",
+    "d": "2026-12-04",
+    "title": "Nearly A Third Of Ships Sailing Through ‘Tehran Tollbooth’ Aren’t Linked to Iran",
+    "body": "The approximately 30 percent of ships using the Iran-specified route shows that companies and ships are willing to accept Tehran's system, now under the direction of the Persian Gulf Strait Authority, which often requires ships to provide information and…",
+    "why": "",
+    "sectors": [
+      "sea",
+      "adversary"
+    ],
+    "type": "",
+    "companies": [
+      "Persian Gulf Strait Authority"
+    ],
+    "src": {
+      "t": "USNI News",
+      "u": "https://news.usni.org/2026/12/04/nearly-a-third-of-ships-sailing-through-tehran-tollbooth-arent-linked-to-iran",
+      "q": "news"
+    },
+    "addedAt": "2026-12-05T14:07:35.132Z",
+    "orgs": [
+      "Persian Gulf Strait Authority"
+    ]
+  },
+  {
+    "id": "u-20261204-l3harris-replaces-space-business-chief-after-less-",
+    "d": "2026-12-04",
+    "title": "L3Harris replaces space business chief after less than four months",
+    "body": "Dave Zack succeeds Lauren Barnes, who took over the business in August.",
+    "why": "",
+    "sectors": [
+      "space",
+      "primes"
+    ],
+    "type": "",
+    "companies": [
+      "L3Harris"
+    ],
+    "src": {
+      "t": "SpaceNews",
+      "u": "https://spacenews.com/l3harris-replaces-space-business-chief-after-less-than-four-months/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-05T14:07:35.132Z",
+    "orgs": [
+      "L3Harris"
+    ]
+  },
+  {
+    "id": "u-20261204-chinese-satellite-offers-clues-to-beijing-s-space-",
+    "d": "2026-12-04",
+    "title": "Chinese satellite offers clues to Beijing’s space weapons ambitions",
+    "body": "China may have tested the type of weapon the U.S. is developing for Golden Dome.",
+    "why": "",
+    "sectors": [
+      "space",
+      "missiledef",
+      "adversary"
+    ],
+    "type": "",
+    "companies": [
+      "Golden Dome"
+    ],
+    "src": {
+      "t": "SpaceNews",
+      "u": "https://spacenews.com/chinese-satellite-offers-clues-to-beijings-space-weapons-ambitions/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-05T14:07:35.132Z",
+    "orgs": [
+      "Golden Dome"
+    ]
+  },
+  {
+    "id": "u-20261204-diu-space-force-tap-3-companies-for-tactical-c2-pr",
+    "d": "2026-12-04",
+    "title": "DIU, Space Force tap 3 companies for tactical C2 prototyping effort",
+    "body": "The Defense Innovation Unit and Space Systems Command have chosen three companies to prototype solutions in an effort to bolster tactical command and control for the Space Force.",
+    "why": "",
+    "sectors": [
+      "space",
+      "ai",
+      "policy"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "DefenseScoop",
+      "u": "https://defensescoop.com/2026/12/04/diu-space-force-tap-3-companies-tactical-c2-prototyping/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-05T14:07:35.132Z",
+    "orgs": [
+      "Space Force",
+      "Defense Innovation Unit",
+      "Space Systems Command"
+    ]
+  },
+  {
+    "id": "u-20261204-us-f-16-goes-down-near-iran-pilot-rescued-by-drone",
+    "d": "2026-12-04",
+    "title": "US F-16 goes down near Iran, pilot rescued by drone boat",
+    "body": "A U.S. F-16 fighter jet went down near the Strait of Hormuz on Friday, a U.S. military official confirmed to Military Times . The pilot was subsequently rescued by a U.S. drone boat.",
+    "why": "",
+    "sectors": [
+      "air",
+      "adversary"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defense News",
+      "u": "https://www.defensenews.com/global/mideast-africa/2026/12/04/us-f-16-goes-down-near-iran-pilot-rescued-by-drone-boat-report/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-05T14:07:35.132Z",
+    "orgs": [
+      "Military Times"
+    ]
+  },
+  {
+    "id": "u-20261204-this-chinese-satellite-just-fired-a-space-based-an",
+    "d": "2026-12-04",
+    "title": "This Chinese Satellite Just Fired A Space-Based Anti-Missile Interceptor: Report",
+    "body": "The space-based weapon system that China tested earlier this year was an anti-missile interceptor, according to a new report.",
+    "why": "",
+    "sectors": [
+      "space",
+      "missiledef",
+      "adversary"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "The War Zone",
+      "u": "https://www.twz.com/space/this-chinese-satellite-just-fired-a-space-based-anti-missile-interceptor-report",
+      "q": "news"
+    },
+    "addedAt": "2026-12-05T14:07:35.132Z",
+    "orgs": []
+  },
+  {
+    "id": "u-20261204-goddard-cuts-created-risks-for-mission-success-and",
+    "d": "2026-12-04",
+    "title": "Goddard cuts created risks for mission success and safety, review finds",
+    "body": "Workforce reductions and facility closures have jeopardized the ability of NASA's Goddard Space Flight Center to carry out key missions and do so safely, an independent report concluded.",
+    "why": "",
+    "sectors": [
+      "space"
+    ],
+    "type": "",
+    "companies": [
+      "Goddard Space Flight Center"
+    ],
+    "src": {
+      "t": "SpaceNews",
+      "u": "https://spacenews.com/goddard-cuts-created-risks-for-mission-success-and-safety-review-finds/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-05T14:07:35.132Z",
+    "orgs": [
+      "NASA",
+      "Goddard Space Flight Center"
+    ]
+  },
+  {
+    "id": "u-20261204-robins-depot-to-add-humanoid-robots-for-faster-air",
+    "d": "2026-12-04",
+    "title": "Robins Depot to Add Humanoid Robots for Faster Aircraft Inspections",
+    "body": "Aircraft inspectors at the Warner Robins Air Logistics Complex in Georgia will soon get humanoid robots to go with ground and aerial drones already in use to streamline and improve aircraft inspections.",
+    "why": "",
+    "sectors": [
+      "air"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Air & Space Forces",
+      "u": "https://www.airandspaceforces.com/robins-air-force-depot-humanoid-robots-faster-aircraft-inspections/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-05T14:07:35.132Z",
+    "orgs": [
+      "Depot"
+    ]
+  },
+  {
+    "id": "u-20261204-usni-news-western-pacific-pulse-dec-4-2026",
+    "d": "2026-12-04",
+    "title": "USNI News Western Pacific Pulse: Dec. 4, 2026",
+    "body": "The following is a summary of major ship movements and exercises in the Western Pacific over the last week.",
+    "why": "",
+    "sectors": [
+      "sea"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "USNI News",
+      "u": "https://news.usni.org/2026/12/04/usni-news-western-pacific-pulse-dec-4-2026",
+      "q": "news"
+    },
+    "addedAt": "2026-12-05T14:07:35.132Z",
+    "orgs": [
+      "USNI News Western Pacific"
+    ]
+  },
+  {
+    "id": "u-20261204-varda-completes-third-reentry-in-one-month",
+    "d": "2026-12-04",
+    "title": "Varda completes third reentry in one month",
+    "body": "Varda Space Industries successfully reentered its ninth capsule Dec. 4, completing three reentries in one month.",
+    "why": "",
+    "sectors": [
+      "space"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "SpaceNews",
+      "u": "https://spacenews.com/varda-completes-third-reentry-in-one-month/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-05T14:07:35.132Z",
+    "orgs": []
+  },
+  {
+    "id": "u-20261204-pentagon-maps-out-deadlines-for-autonomous-warfare",
+    "d": "2026-12-04",
+    "title": "Pentagon Maps Out Deadlines for Autonomous Warfare Command",
+    "body": "Project Agincourt finalized its road map to give the U.S. Autonomous Warfare Command initial operational capability by Oct. 1.",
+    "why": "",
+    "sectors": [
+      "policy"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "GovConWire",
+      "u": "https://www.govconwire.com/articles/project-agincourt-autonomous-warfare-command-milestones",
+      "q": "news"
+    },
+    "addedAt": "2026-12-05T14:07:35.132Z",
+    "orgs": [
+      "Pentagon",
+      "Autonomous Warfare Command",
+      "Project"
+    ]
   },
   {
     "id": "u-20261203-bluehalo-lands-100m-afrl-contract-for-lobo-space-r",
