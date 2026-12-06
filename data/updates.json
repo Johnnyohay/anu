@@ -221,6 +221,48 @@
     ]
   },
   {
+    "id": "u-20261206-space-force-chief-urges-faster-weapons-buying-amid",
+    "d": "2026-12-06",
+    "title": "Space Force chief urges faster weapons buying amid budget uncertainty",
+    "body": "Schiess says acquisition reforms will do little without timely appropriations.",
+    "why": "",
+    "sectors": [
+      "space",
+      "policy"
+    ],
+    "type": "Policy & budget",
+    "companies": [],
+    "src": {
+      "t": "SpaceNews",
+      "u": "https://spacenews.com/space-force-chief-urges-faster-weapons-buying-amid-budget-uncertainty/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-06T21:35:35.348Z",
+    "orgs": [
+      "Space Force"
+    ]
+  },
+  {
+    "id": "u-20261206-top-u-s-pacific-commander-confirms-china-fired-a-w",
+    "d": "2026-12-06",
+    "title": "Top U.S. Pacific commander confirms China fired a weapon from orbit",
+    "body": "Adm. Samuel Paparo: 'The veil on space-based weapons has been removed.",
+    "why": "",
+    "sectors": [
+      "space",
+      "adversary"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "SpaceNews",
+      "u": "https://spacenews.com/top-u-s-pacific-commander-confirms-china-fired-a-weapon-from-orbit/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-06T21:35:35.348Z",
+    "orgs": []
+  },
+  {
     "id": "u-20261205-x-bow-s-sub-100k-buckler-drone-killer-passes-three",
     "d": "2026-12-05",
     "title": "X-Bow’s sub-$100K Buckler drone killer passes three test flights",

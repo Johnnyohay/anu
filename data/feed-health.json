@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T14:02:03.665Z",
+  "updatedAt": "2026-12-06T21:35:35.348Z",
   "feeds": {
     "DefenseScoop": {
       "url": "https://defensescoop.com/feed/",
@@ -114,357 +114,6 @@
           "inWindow": 3,
           "added": 0,
           "duplicates": 2,
-          "newest": "2026-11-20"
-        }
-      ]
-    },
-    "Breaking Defense": {
-      "url": "https://breakingdefense.com/feed/",
-      "runs": [
-        {
-          "date": "2026-12-06",
-          "fetched": 15,
-          "inWindow": 15,
-          "added": 3,
-          "duplicates": 9,
-          "newest": "2026-12-06"
-        },
-        {
-          "date": "2026-12-05",
-          "fetched": 15,
-          "inWindow": 15,
-          "added": 2,
-          "duplicates": 10,
-          "newest": "2026-12-05"
-        },
-        {
-          "date": "2026-12-04",
-          "fetched": 15,
-          "inWindow": 15,
-          "added": 7,
-          "duplicates": 5,
-          "newest": "2026-12-04"
-        },
-        {
-          "date": "2026-12-03",
-          "fetched": 15,
-          "inWindow": 15,
-          "added": 0,
-          "duplicates": 12,
-          "newest": "2026-12-03"
-        },
-        {
-          "date": "2026-12-02",
-          "fetched": 15,
-          "inWindow": 15,
-          "added": 12,
-          "duplicates": 1,
-          "newest": "2026-12-02"
-        },
-        {
-          "date": "2026-12-01",
-          "fetched": 15,
-          "inWindow": 7,
-          "added": 6,
-          "duplicates": 0,
-          "newest": "2026-11-30"
-        },
-        {
-          "date": "2026-11-30",
-          "fetched": 15,
-          "inWindow": 2,
-          "added": 0,
-          "duplicates": 1,
-          "newest": "2026-11-30"
-        },
-        {
-          "date": "2026-11-29",
-          "fetched": 15,
-          "inWindow": 1,
-          "added": 0,
-          "duplicates": 1,
-          "newest": "2026-11-27"
-        },
-        {
-          "date": "2026-11-28",
-          "fetched": 15,
-          "inWindow": 8,
-          "added": 1,
-          "duplicates": 7,
-          "newest": "2026-11-27"
-        },
-        {
-          "date": "2026-11-27",
-          "fetched": 15,
-          "inWindow": 15,
-          "added": 2,
-          "duplicates": 12,
-          "newest": "2026-11-27"
-        },
-        {
-          "date": "2026-11-26",
-          "fetched": 15,
-          "inWindow": 15,
-          "added": 1,
-          "duplicates": 12,
-          "newest": "2026-11-25"
-        },
-        {
-          "date": "2026-11-25",
-          "fetched": 15,
-          "inWindow": 15,
-          "added": 6,
-          "duplicates": 7,
-          "newest": "2026-11-25"
-        },
-        {
-          "date": "2026-11-24",
-          "fetched": 15,
-          "inWindow": 15,
-          "added": 3,
-          "duplicates": 10,
-          "newest": "2026-11-24"
-        },
-        {
-          "date": "2026-11-23",
-          "fetched": 15,
-          "inWindow": 12,
-          "added": 0,
-          "duplicates": 8,
-          "newest": "2026-11-21"
-        }
-      ]
-    },
-    "The War Zone": {
-      "url": "https://www.twz.com/feed",
-      "runs": [
-        {
-          "date": "2026-12-06",
-          "fetched": 35,
-          "inWindow": 16,
-          "added": 0,
-          "duplicates": 15,
-          "newest": "2026-12-05"
-        },
-        {
-          "date": "2026-12-05",
-          "fetched": 35,
-          "inWindow": 22,
-          "added": 2,
-          "duplicates": 19,
-          "newest": "2026-12-05"
-        },
-        {
-          "date": "2026-12-04",
-          "fetched": 36,
-          "inWindow": 21,
-          "added": 3,
-          "duplicates": 18,
-          "newest": "2026-12-04"
-        },
-        {
-          "date": "2026-12-03",
-          "fetched": 33,
-          "inWindow": 15,
-          "added": 0,
-          "duplicates": 15,
-          "newest": "2026-12-03"
-        },
-        {
-          "date": "2026-12-02",
-          "fetched": 29,
-          "inWindow": 10,
-          "added": 4,
-          "duplicates": 6,
-          "newest": "2026-12-02"
-        },
-        {
-          "date": "2026-12-01",
-          "fetched": 26,
-          "inWindow": 7,
-          "added": 6,
-          "duplicates": 1,
-          "newest": "2026-12-01"
-        },
-        {
-          "date": "2026-11-30",
-          "fetched": 25,
-          "inWindow": 5,
-          "added": 1,
-          "duplicates": 3,
-          "newest": "2026-11-28"
-        },
-        {
-          "date": "2026-11-29",
-          "fetched": 27,
-          "inWindow": 5,
-          "added": 1,
-          "duplicates": 3,
-          "newest": "2026-11-28"
-        },
-        {
-          "date": "2026-11-28",
-          "fetched": 32,
-          "inWindow": 10,
-          "added": 1,
-          "duplicates": 7,
-          "newest": "2026-11-28"
-        },
-        {
-          "date": "2026-11-27",
-          "fetched": 34,
-          "inWindow": 13,
-          "added": 3,
-          "duplicates": 9,
-          "newest": "2026-11-27"
-        },
-        {
-          "date": "2026-11-26",
-          "fetched": 37,
-          "inWindow": 13,
-          "added": 1,
-          "duplicates": 11,
-          "newest": "2026-11-25"
-        },
-        {
-          "date": "2026-11-25",
-          "fetched": 40,
-          "inWindow": 14,
-          "added": 5,
-          "duplicates": 8,
-          "newest": "2026-11-25"
-        },
-        {
-          "date": "2026-11-24",
-          "fetched": 36,
-          "inWindow": 10,
-          "added": 6,
-          "duplicates": 3,
-          "newest": "2026-11-24"
-        },
-        {
-          "date": "2026-11-23",
-          "fetched": 34,
-          "inWindow": 8,
-          "added": 1,
-          "duplicates": 4,
-          "newest": "2026-11-22"
-        }
-      ]
-    },
-    "USNI News": {
-      "url": "https://news.usni.org/feed",
-      "runs": [
-        {
-          "date": "2026-12-06",
-          "fetched": 30,
-          "inWindow": 7,
-          "added": 0,
-          "duplicates": 5,
-          "newest": "2026-12-04"
-        },
-        {
-          "date": "2026-12-05",
-          "fetched": 30,
-          "inWindow": 10,
-          "added": 0,
-          "duplicates": 8,
-          "newest": "2026-12-04"
-        },
-        {
-          "date": "2026-12-04",
-          "fetched": 30,
-          "inWindow": 13,
-          "added": 1,
-          "duplicates": 9,
-          "newest": "2026-12-04"
-        },
-        {
-          "date": "2026-12-03",
-          "fetched": 30,
-          "inWindow": 12,
-          "added": 0,
-          "duplicates": 11,
-          "newest": "2026-12-03"
-        },
-        {
-          "date": "2026-12-02",
-          "fetched": 30,
-          "inWindow": 8,
-          "added": 3,
-          "duplicates": 4,
-          "newest": "2026-12-01"
-        },
-        {
-          "date": "2026-12-01",
-          "fetched": 30,
-          "inWindow": 4,
-          "added": 4,
-          "duplicates": 0,
-          "newest": "2026-11-30"
-        },
-        {
-          "date": "2026-11-30",
-          "fetched": 30,
-          "inWindow": 2,
-          "added": 0,
-          "duplicates": 2,
-          "newest": "2026-11-27"
-        },
-        {
-          "date": "2026-11-29",
-          "fetched": 30,
-          "inWindow": 4,
-          "added": 0,
-          "duplicates": 4,
-          "newest": "2026-11-27"
-        },
-        {
-          "date": "2026-11-28",
-          "fetched": 30,
-          "inWindow": 7,
-          "added": 1,
-          "duplicates": 4,
-          "newest": "2026-11-27"
-        },
-        {
-          "date": "2026-11-27",
-          "fetched": 30,
-          "inWindow": 11,
-          "added": 2,
-          "duplicates": 7,
-          "newest": "2026-11-27"
-        },
-        {
-          "date": "2026-11-26",
-          "fetched": 30,
-          "inWindow": 12,
-          "added": 2,
-          "duplicates": 8,
-          "newest": "2026-11-26"
-        },
-        {
-          "date": "2026-11-25",
-          "fetched": 30,
-          "inWindow": 10,
-          "added": 1,
-          "duplicates": 7,
-          "newest": "2026-11-25"
-        },
-        {
-          "date": "2026-11-24",
-          "fetched": 30,
-          "inWindow": 7,
-          "added": 3,
-          "duplicates": 4,
-          "newest": "2026-11-24"
-        },
-        {
-          "date": "2026-11-23",
-          "fetched": 30,
-          "inWindow": 5,
-          "added": 0,
-          "duplicates": 5,
           "newest": "2026-11-20"
         }
       ]
@@ -586,6 +235,123 @@
         }
       ]
     },
+    "Breaking Defense": {
+      "url": "https://breakingdefense.com/feed/",
+      "runs": [
+        {
+          "date": "2026-12-06",
+          "fetched": 15,
+          "inWindow": 15,
+          "added": 0,
+          "duplicates": 12,
+          "newest": "2026-12-06"
+        },
+        {
+          "date": "2026-12-05",
+          "fetched": 15,
+          "inWindow": 15,
+          "added": 2,
+          "duplicates": 10,
+          "newest": "2026-12-05"
+        },
+        {
+          "date": "2026-12-04",
+          "fetched": 15,
+          "inWindow": 15,
+          "added": 7,
+          "duplicates": 5,
+          "newest": "2026-12-04"
+        },
+        {
+          "date": "2026-12-03",
+          "fetched": 15,
+          "inWindow": 15,
+          "added": 0,
+          "duplicates": 12,
+          "newest": "2026-12-03"
+        },
+        {
+          "date": "2026-12-02",
+          "fetched": 15,
+          "inWindow": 15,
+          "added": 12,
+          "duplicates": 1,
+          "newest": "2026-12-02"
+        },
+        {
+          "date": "2026-12-01",
+          "fetched": 15,
+          "inWindow": 7,
+          "added": 6,
+          "duplicates": 0,
+          "newest": "2026-11-30"
+        },
+        {
+          "date": "2026-11-30",
+          "fetched": 15,
+          "inWindow": 2,
+          "added": 0,
+          "duplicates": 1,
+          "newest": "2026-11-30"
+        },
+        {
+          "date": "2026-11-29",
+          "fetched": 15,
+          "inWindow": 1,
+          "added": 0,
+          "duplicates": 1,
+          "newest": "2026-11-27"
+        },
+        {
+          "date": "2026-11-28",
+          "fetched": 15,
+          "inWindow": 8,
+          "added": 1,
+          "duplicates": 7,
+          "newest": "2026-11-27"
+        },
+        {
+          "date": "2026-11-27",
+          "fetched": 15,
+          "inWindow": 15,
+          "added": 2,
+          "duplicates": 12,
+          "newest": "2026-11-27"
+        },
+        {
+          "date": "2026-11-26",
+          "fetched": 15,
+          "inWindow": 15,
+          "added": 1,
+          "duplicates": 12,
+          "newest": "2026-11-25"
+        },
+        {
+          "date": "2026-11-25",
+          "fetched": 15,
+          "inWindow": 15,
+          "added": 6,
+          "duplicates": 7,
+          "newest": "2026-11-25"
+        },
+        {
+          "date": "2026-11-24",
+          "fetched": 15,
+          "inWindow": 15,
+          "added": 3,
+          "duplicates": 10,
+          "newest": "2026-11-24"
+        },
+        {
+          "date": "2026-11-23",
+          "fetched": 15,
+          "inWindow": 12,
+          "added": 0,
+          "duplicates": 8,
+          "newest": "2026-11-21"
+        }
+      ]
+    },
     "Defense News": {
       "url": "https://www.defensenews.com/arc/outboundfeeds/rss/?outputType=xml",
       "runs": [
@@ -700,6 +466,123 @@
           "added": 0,
           "duplicates": 3,
           "newest": "2026-11-20"
+        }
+      ]
+    },
+    "Defense One": {
+      "url": "https://www.defenseone.com/rss/all/",
+      "runs": [
+        {
+          "date": "2026-12-06",
+          "fetched": 23,
+          "inWindow": 5,
+          "added": 1,
+          "duplicates": 4,
+          "newest": "2026-12-04"
+        },
+        {
+          "date": "2026-12-05",
+          "fetched": 23,
+          "inWindow": 7,
+          "added": 1,
+          "duplicates": 6,
+          "newest": "2026-12-04"
+        },
+        {
+          "date": "2026-12-04",
+          "fetched": 23,
+          "inWindow": 9,
+          "added": 1,
+          "duplicates": 7,
+          "newest": "2026-12-04"
+        },
+        {
+          "date": "2026-12-03",
+          "fetched": 24,
+          "inWindow": 8,
+          "added": 0,
+          "duplicates": 7,
+          "newest": "2026-12-03"
+        },
+        {
+          "date": "2026-12-02",
+          "fetched": 24,
+          "inWindow": 4,
+          "added": 2,
+          "duplicates": 1,
+          "newest": "2026-12-01"
+        },
+        {
+          "date": "2026-12-01",
+          "fetched": 24,
+          "inWindow": 1,
+          "added": 1,
+          "duplicates": 0,
+          "newest": "2026-11-30"
+        },
+        {
+          "date": "2026-11-30",
+          "fetched": 24,
+          "inWindow": 0,
+          "added": 0,
+          "duplicates": 0,
+          "newest": "2026-11-25"
+        },
+        {
+          "date": "2026-11-29",
+          "fetched": 23,
+          "inWindow": 0,
+          "added": 0,
+          "duplicates": 0,
+          "newest": "2026-11-25"
+        },
+        {
+          "date": "2026-11-28",
+          "fetched": 23,
+          "inWindow": 1,
+          "added": 0,
+          "duplicates": 1,
+          "newest": "2026-11-25"
+        },
+        {
+          "date": "2026-11-27",
+          "fetched": 23,
+          "inWindow": 2,
+          "added": 0,
+          "duplicates": 2,
+          "newest": "2026-11-25"
+        },
+        {
+          "date": "2026-11-26",
+          "fetched": 23,
+          "inWindow": 4,
+          "added": 0,
+          "duplicates": 4,
+          "newest": "2026-11-25"
+        },
+        {
+          "date": "2026-11-25",
+          "fetched": 23,
+          "inWindow": 4,
+          "added": 1,
+          "duplicates": 3,
+          "newest": "2026-11-25"
+        },
+        {
+          "date": "2026-11-24",
+          "fetched": 23,
+          "inWindow": 6,
+          "added": 1,
+          "duplicates": 5,
+          "newest": "2026-11-24"
+        },
+        {
+          "date": "2026-11-23",
+          "fetched": 23,
+          "inWindow": 6,
+          "added": 0,
+          "duplicates": 5,
+          "newest": "2026-11-21"
         }
       ]
     },
@@ -821,120 +704,237 @@
       ],
       "flag": "0 items for 13 straight runs (HTTP 403)"
     },
-    "Defense One": {
-      "url": "https://www.defenseone.com/rss/all/",
+    "The War Zone": {
+      "url": "https://www.twz.com/feed",
       "runs": [
         {
           "date": "2026-12-06",
-          "fetched": 23,
-          "inWindow": 5,
-          "added": 1,
-          "duplicates": 4,
-          "newest": "2026-12-04"
+          "fetched": 35,
+          "inWindow": 16,
+          "added": 0,
+          "duplicates": 15,
+          "newest": "2026-12-06"
         },
         {
           "date": "2026-12-05",
-          "fetched": 23,
+          "fetched": 35,
+          "inWindow": 22,
+          "added": 2,
+          "duplicates": 19,
+          "newest": "2026-12-05"
+        },
+        {
+          "date": "2026-12-04",
+          "fetched": 36,
+          "inWindow": 21,
+          "added": 3,
+          "duplicates": 18,
+          "newest": "2026-12-04"
+        },
+        {
+          "date": "2026-12-03",
+          "fetched": 33,
+          "inWindow": 15,
+          "added": 0,
+          "duplicates": 15,
+          "newest": "2026-12-03"
+        },
+        {
+          "date": "2026-12-02",
+          "fetched": 29,
+          "inWindow": 10,
+          "added": 4,
+          "duplicates": 6,
+          "newest": "2026-12-02"
+        },
+        {
+          "date": "2026-12-01",
+          "fetched": 26,
           "inWindow": 7,
+          "added": 6,
+          "duplicates": 1,
+          "newest": "2026-12-01"
+        },
+        {
+          "date": "2026-11-30",
+          "fetched": 25,
+          "inWindow": 5,
+          "added": 1,
+          "duplicates": 3,
+          "newest": "2026-11-28"
+        },
+        {
+          "date": "2026-11-29",
+          "fetched": 27,
+          "inWindow": 5,
+          "added": 1,
+          "duplicates": 3,
+          "newest": "2026-11-28"
+        },
+        {
+          "date": "2026-11-28",
+          "fetched": 32,
+          "inWindow": 10,
+          "added": 1,
+          "duplicates": 7,
+          "newest": "2026-11-28"
+        },
+        {
+          "date": "2026-11-27",
+          "fetched": 34,
+          "inWindow": 13,
+          "added": 3,
+          "duplicates": 9,
+          "newest": "2026-11-27"
+        },
+        {
+          "date": "2026-11-26",
+          "fetched": 37,
+          "inWindow": 13,
+          "added": 1,
+          "duplicates": 11,
+          "newest": "2026-11-25"
+        },
+        {
+          "date": "2026-11-25",
+          "fetched": 40,
+          "inWindow": 14,
+          "added": 5,
+          "duplicates": 8,
+          "newest": "2026-11-25"
+        },
+        {
+          "date": "2026-11-24",
+          "fetched": 36,
+          "inWindow": 10,
+          "added": 6,
+          "duplicates": 3,
+          "newest": "2026-11-24"
+        },
+        {
+          "date": "2026-11-23",
+          "fetched": 34,
+          "inWindow": 8,
+          "added": 1,
+          "duplicates": 4,
+          "newest": "2026-11-22"
+        }
+      ]
+    },
+    "U.S. Department of War": {
+      "url": "https://www.defense.gov/DesktopModules/ArticleCS/RSS.ashx?ContentType=1&Site=945&max=10",
+      "runs": [
+        {
+          "date": "2026-12-06",
+          "fetched": 10,
+          "inWindow": 7,
+          "added": 0,
+          "duplicates": 5,
+          "newest": "2026-12-06"
+        },
+        {
+          "date": "2026-12-05",
+          "fetched": 10,
+          "inWindow": 8,
+          "added": 0,
+          "duplicates": 6,
+          "newest": "2026-12-05"
+        },
+        {
+          "date": "2026-12-04",
+          "fetched": 10,
+          "inWindow": 9,
           "added": 1,
           "duplicates": 6,
           "newest": "2026-12-04"
         },
         {
-          "date": "2026-12-04",
-          "fetched": 23,
-          "inWindow": 9,
-          "added": 1,
-          "duplicates": 7,
-          "newest": "2026-12-04"
-        },
-        {
           "date": "2026-12-03",
-          "fetched": 24,
+          "fetched": 10,
           "inWindow": 8,
           "added": 0,
-          "duplicates": 7,
+          "duplicates": 6,
           "newest": "2026-12-03"
         },
         {
           "date": "2026-12-02",
-          "fetched": 24,
-          "inWindow": 4,
-          "added": 2,
-          "duplicates": 1,
+          "fetched": 10,
+          "inWindow": 5,
+          "added": 1,
+          "duplicates": 2,
           "newest": "2026-12-01"
         },
         {
           "date": "2026-12-01",
-          "fetched": 24,
-          "inWindow": 1,
-          "added": 1,
+          "fetched": 10,
+          "inWindow": 3,
+          "added": 2,
           "duplicates": 0,
           "newest": "2026-11-30"
         },
         {
           "date": "2026-11-30",
-          "fetched": 24,
+          "fetched": 10,
           "inWindow": 0,
           "added": 0,
           "duplicates": 0,
-          "newest": "2026-11-25"
+          "newest": "2026-11-26"
         },
         {
           "date": "2026-11-29",
-          "fetched": 23,
-          "inWindow": 0,
-          "added": 0,
-          "duplicates": 0,
-          "newest": "2026-11-25"
-        },
-        {
-          "date": "2026-11-28",
-          "fetched": 23,
+          "fetched": 10,
           "inWindow": 1,
           "added": 0,
           "duplicates": 1,
-          "newest": "2026-11-25"
+          "newest": "2026-11-26"
+        },
+        {
+          "date": "2026-11-28",
+          "fetched": 10,
+          "inWindow": 4,
+          "added": 0,
+          "duplicates": 3,
+          "newest": "2026-11-26"
         },
         {
           "date": "2026-11-27",
-          "fetched": 23,
-          "inWindow": 2,
+          "fetched": 10,
+          "inWindow": 6,
           "added": 0,
-          "duplicates": 2,
-          "newest": "2026-11-25"
+          "duplicates": 5,
+          "newest": "2026-11-26"
         },
         {
           "date": "2026-11-26",
-          "fetched": 23,
-          "inWindow": 4,
-          "added": 0,
-          "duplicates": 4,
-          "newest": "2026-11-25"
+          "fetched": 10,
+          "inWindow": 9,
+          "added": 1,
+          "duplicates": 5,
+          "newest": "2026-11-26"
         },
         {
           "date": "2026-11-25",
-          "fetched": 23,
-          "inWindow": 4,
-          "added": 1,
+          "fetched": 10,
+          "inWindow": 8,
+          "added": 2,
           "duplicates": 3,
           "newest": "2026-11-25"
         },
         {
           "date": "2026-11-24",
-          "fetched": 23,
-          "inWindow": 6,
-          "added": 1,
-          "duplicates": 5,
+          "fetched": 10,
+          "inWindow": 5,
+          "added": 2,
+          "duplicates": 1,
           "newest": "2026-11-24"
         },
         {
           "date": "2026-11-23",
-          "fetched": 23,
-          "inWindow": 6,
+          "fetched": 10,
+          "inWindow": 4,
           "added": 0,
-          "duplicates": 5,
-          "newest": "2026-11-21"
+          "duplicates": 1,
+          "newest": "2026-11-20"
         }
       ]
     },
@@ -1055,119 +1055,119 @@
         }
       ]
     },
-    "U.S. Department of War": {
-      "url": "https://www.defense.gov/DesktopModules/ArticleCS/RSS.ashx?ContentType=1&Site=945&max=10",
+    "USNI News": {
+      "url": "https://news.usni.org/feed",
       "runs": [
         {
           "date": "2026-12-06",
-          "fetched": 10,
+          "fetched": 30,
           "inWindow": 7,
-          "added": 1,
-          "duplicates": 4,
-          "newest": "2026-12-06"
+          "added": 0,
+          "duplicates": 5,
+          "newest": "2026-12-04"
         },
         {
           "date": "2026-12-05",
-          "fetched": 10,
-          "inWindow": 8,
+          "fetched": 30,
+          "inWindow": 10,
           "added": 0,
-          "duplicates": 6,
-          "newest": "2026-12-05"
+          "duplicates": 8,
+          "newest": "2026-12-04"
         },
         {
           "date": "2026-12-04",
-          "fetched": 10,
-          "inWindow": 9,
+          "fetched": 30,
+          "inWindow": 13,
           "added": 1,
-          "duplicates": 6,
+          "duplicates": 9,
           "newest": "2026-12-04"
         },
         {
           "date": "2026-12-03",
-          "fetched": 10,
-          "inWindow": 8,
+          "fetched": 30,
+          "inWindow": 12,
           "added": 0,
-          "duplicates": 6,
+          "duplicates": 11,
           "newest": "2026-12-03"
         },
         {
           "date": "2026-12-02",
-          "fetched": 10,
-          "inWindow": 5,
-          "added": 1,
-          "duplicates": 2,
+          "fetched": 30,
+          "inWindow": 8,
+          "added": 3,
+          "duplicates": 4,
           "newest": "2026-12-01"
         },
         {
           "date": "2026-12-01",
-          "fetched": 10,
-          "inWindow": 3,
-          "added": 2,
+          "fetched": 30,
+          "inWindow": 4,
+          "added": 4,
           "duplicates": 0,
           "newest": "2026-11-30"
         },
         {
           "date": "2026-11-30",
-          "fetched": 10,
-          "inWindow": 0,
+          "fetched": 30,
+          "inWindow": 2,
           "added": 0,
-          "duplicates": 0,
-          "newest": "2026-11-26"
+          "duplicates": 2,
+          "newest": "2026-11-27"
         },
         {
           "date": "2026-11-29",
-          "fetched": 10,
-          "inWindow": 1,
+          "fetched": 30,
+          "inWindow": 4,
           "added": 0,
-          "duplicates": 1,
-          "newest": "2026-11-26"
+          "duplicates": 4,
+          "newest": "2026-11-27"
         },
         {
           "date": "2026-11-28",
-          "fetched": 10,
-          "inWindow": 4,
-          "added": 0,
-          "duplicates": 3,
-          "newest": "2026-11-26"
+          "fetched": 30,
+          "inWindow": 7,
+          "added": 1,
+          "duplicates": 4,
+          "newest": "2026-11-27"
         },
         {
           "date": "2026-11-27",
-          "fetched": 10,
-          "inWindow": 6,
-          "added": 0,
-          "duplicates": 5,
-          "newest": "2026-11-26"
+          "fetched": 30,
+          "inWindow": 11,
+          "added": 2,
+          "duplicates": 7,
+          "newest": "2026-11-27"
         },
         {
           "date": "2026-11-26",
-          "fetched": 10,
-          "inWindow": 9,
-          "added": 1,
-          "duplicates": 5,
+          "fetched": 30,
+          "inWindow": 12,
+          "added": 2,
+          "duplicates": 8,
           "newest": "2026-11-26"
         },
         {
           "date": "2026-11-25",
-          "fetched": 10,
-          "inWindow": 8,
-          "added": 2,
-          "duplicates": 3,
+          "fetched": 30,
+          "inWindow": 10,
+          "added": 1,
+          "duplicates": 7,
           "newest": "2026-11-25"
         },
         {
           "date": "2026-11-24",
-          "fetched": 10,
-          "inWindow": 5,
-          "added": 2,
-          "duplicates": 1,
+          "fetched": 30,
+          "inWindow": 7,
+          "added": 3,
+          "duplicates": 4,
           "newest": "2026-11-24"
         },
         {
           "date": "2026-11-23",
-          "fetched": 10,
-          "inWindow": 4,
+          "fetched": 30,
+          "inWindow": 5,
           "added": 0,
-          "duplicates": 1,
+          "duplicates": 5,
           "newest": "2026-11-20"
         }
       ]
@@ -1179,8 +1179,8 @@
           "date": "2026-12-06",
           "fetched": 10,
           "inWindow": 10,
-          "added": 6,
-          "duplicates": 3,
+          "added": 0,
+          "duplicates": 9,
           "newest": "2026-12-06"
         },
         {
@@ -1296,8 +1296,8 @@
           "date": "2026-12-06",
           "fetched": 15,
           "inWindow": 15,
-          "added": 1,
-          "duplicates": 10,
+          "added": 2,
+          "duplicates": 9,
           "newest": "2026-12-06"
         },
         {
