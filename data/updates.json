@@ -1,5 +1,226 @@
 [
   {
+    "id": "u-20261206-gop-will-have-to-take-piecemeal-approach-on-scalin",
+    "d": "2026-12-06",
+    "title": "GOP will have to take ‘piecemeal’ approach on scaling $1.5T budget mountain: Calvert",
+    "body": "To fully fund defense priorities leftover from the reconciliation request, we're going to have to make the arguments for other buckets of money down the road, said Rep. Ken Calvert, R-Calif.",
+    "why": "",
+    "sectors": [
+      "policy"
+    ],
+    "type": "Policy & budget",
+    "companies": [],
+    "src": {
+      "t": "Breaking Defense",
+      "u": "https://breakingdefense.com/2026/12/gop-will-have-to-take-piecemeal-approach-on-scaling-1-5t-budget-mountain-calvert/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-06T14:02:03.665Z",
+    "orgs": [
+      "GOP"
+    ]
+  },
+  {
+    "id": "u-20261206-hegseth-presses-congress-for-1-5-trillion",
+    "d": "2026-12-06",
+    "title": "Hegseth presses Congress for $1.5 trillion",
+    "body": "Secretary of War Pete Hegseth used the Reagan National Defense Forum in Simi Valley, California, on Dec.",
+    "why": "",
+    "sectors": [
+      "policy"
+    ],
+    "type": "Policy & budget",
+    "companies": [],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/hegseth-presses-congress-for-1-5-trillion/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-06T14:02:03.665Z",
+    "orgs": [
+      "Congress"
+    ]
+  },
+  {
+    "id": "u-20261206-at-defense-forum-hegseth-outlines-war-department-i",
+    "d": "2026-12-06",
+    "title": "At Defense Forum, Hegseth Outlines War Department Initiatives",
+    "body": "The U.S. military is the strongest it's ever been, and over the past two years, it has demonstrated how a focus on peace through strength is prioritizing American security, Secretary of War Pete Hegseth told attendees at the 2026 Reagan National Defense Forum…",
+    "why": "",
+    "sectors": [
+      "policy"
+    ],
+    "type": "Policy & budget",
+    "companies": [],
+    "src": {
+      "t": "U.S. Department of War",
+      "u": "https://www.war.gov/News/News-Stories/Article/Article/4669580/at-defense-forum-hegseth-outlines-war-department-initiatives/",
+      "q": "primary"
+    },
+    "addedAt": "2026-12-06T14:02:03.665Z",
+    "orgs": [
+      "War Department"
+    ]
+  },
+  {
+    "id": "u-20261206-what-trump-hegseth-and-vought-said-at-reagan-plus-",
+    "d": "2026-12-06",
+    "title": "What Trump, Hegseth and Vought said at Reagan, plus a check in on VC funding",
+    "body": "Breaking Defense's Aaron Mehta and Ashley Roque find the common threads between speeches from President Donald Trump, Defense Secretary Pete Hegseth and OMB director Russ Vought.",
+    "why": "",
+    "sectors": [
+      "policy"
+    ],
+    "type": "Policy & budget",
+    "companies": [],
+    "src": {
+      "t": "Breaking Defense",
+      "u": "https://breakingdefense.com/2026/12/what-trump-hegseth-and-vought-said-at-reagan-plus-a-check-in-on-vc-funding/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-06T14:02:03.665Z",
+    "orgs": [
+      "Breaking Defense",
+      "OMB"
+    ]
+  },
+  {
+    "id": "u-20261206-u-s-air-force-orders-newest-dji-drones-for-nuclear",
+    "d": "2026-12-06",
+    "title": "U.S. Air Force orders newest DJI drones for nuclear missile base",
+    "body": "The U.S. Air Force has opened a second purchase of Chinese-made DJI drones for F.E.",
+    "why": "",
+    "sectors": [
+      "strike",
+      "air"
+    ],
+    "type": "Contract",
+    "companies": [],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/u-s-air-force-orders-newest-dji-drones-for-nuclear-missile-base/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-06T14:02:03.665Z",
+    "orgs": [
+      "U.S. Air Force"
+    ]
+  },
+  {
+    "id": "u-20261206-astronomers-push-back-against-orbital-data-center-",
+    "d": "2026-12-06",
+    "title": "Astronomers push back against orbital data center constellations",
+    "body": "Astronomers have sharply criticized SpaceX's plans to deploy a constellation of up to 1 million orbital data center satellites, but there may be little they can do to block it.",
+    "why": "",
+    "sectors": [
+      "space"
+    ],
+    "type": "",
+    "companies": [
+      "SpaceX"
+    ],
+    "src": {
+      "t": "SpaceNews",
+      "u": "https://spacenews.com/astronomers-push-back-against-orbital-data-center-constellations/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-06T14:02:03.665Z",
+    "orgs": [
+      "SpaceX"
+    ]
+  },
+  {
+    "id": "u-20261206-india-develops-its-own-shahed-type-drone",
+    "d": "2026-12-06",
+    "title": "India develops its own Shahed-type drone",
+    "body": "India's KAL, a one-way attack drone that its maker says can carry a 50 kg (110-pound) payload up to 1,000 km (620 miles) and navigate without satellite signals, has gone through a new round of flight tests at the Pokhran range in Rajasthan, the developer IG…",
+    "why": "",
+    "sectors": [
+      "air",
+      "global",
+      "space"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/india-develops-its-own-shahed-type-drone/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-06T14:02:03.665Z",
+    "orgs": [
+      "KAL"
+    ]
+  },
+  {
+    "id": "u-20261206-russian-empty-tank-depots-are-filling-up-again",
+    "d": "2026-12-06",
+    "title": "Russian empty tank depots are filling up again",
+    "body": "Russian storage bases that were picked nearly clean during the war in Ukraine are filling up again, with hundreds of new and refurbished tanks, infantry fighting vehicles and rocket launchers now visible on satellite images, according to open-source analysts…",
+    "why": "",
+    "sectors": [
+      "ground",
+      "space",
+      "adversary",
+      "global"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/russian-empty-tank-depots-are-filling-up-again/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-06T14:02:03.665Z",
+    "orgs": []
+  },
+  {
+    "id": "u-20261206-u-s-marines-want-up-to-250-new-radars-for-madis-co",
+    "d": "2026-12-06",
+    "title": "U.S. Marines want up to 250 new radars for MADIS counter-drone vehicles",
+    "body": "The U.S. Marine Corps wants a new off-the-shelf radar for its MADIS and Light-MADIS counter-drone vehicles, and it wants to see the hardware fly within weeks.",
+    "why": "",
+    "sectors": [
+      "cuas",
+      "sensing"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/u-s-marines-want-up-to-250-new-radars-for-madis-counter-drone-vehicles/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-06T14:02:03.665Z",
+    "orgs": [
+      "U.S",
+      "Marine Corps"
+    ]
+  },
+  {
+    "id": "u-20261206-u-s-approves-aim-9x-sidewinder-sale-to-qatar",
+    "d": "2026-12-06",
+    "title": "U.S. approves AIM-9X Sidewinder sale to Qatar",
+    "body": "Qatar wants 400 AIM-9X Sidewinder Block II missiles, and the U.S. State Department has cleared the way. The department approved the possible $432 million Foreign Military Sale on Dec. 4, 2026, and notified Congress the same day, according to the notice.",
+    "why": "U.S has $432 million on AIM-9X. A rival has to unseat that incumbent to win the next lot.",
+    "sectors": [
+      "strike",
+      "policy"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/u-s-approves-aim-9x-sidewinder-sale-to-qatar/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-06T14:02:03.665Z",
+    "orgs": [
+      "U.S. State Department",
+      "Congress"
+    ]
+  },
+  {
     "id": "u-20261205-x-bow-s-sub-100k-buckler-drone-killer-passes-three",
     "d": "2026-12-05",
     "title": "X-Bow’s sub-$100K Buckler drone killer passes three test flights",
@@ -382,6 +603,25 @@
     "orgs": [
       "Department of the Air Force"
     ]
+  },
+  {
+    "id": "u-20261205-hegseth-calls-1-5t-ask-an-absolute-requirement",
+    "d": "2026-12-05",
+    "title": "Hegseth calls $1.5T ask an ‘absolute requirement’",
+    "body": "Hegseth calls $1.5T ask an 'absolute requirement.",
+    "why": "",
+    "sectors": [
+      "policy"
+    ],
+    "type": "Policy & budget",
+    "companies": [],
+    "src": {
+      "t": "Breaking Defense",
+      "u": "https://breakingdefense.com/2026/12/hegseth-calls-1-5t-ask-an-absolute-requirement/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-06T14:02:03.665Z",
+    "orgs": []
   },
   {
     "id": "u-20261204-exoskeleton-maker-edgerun-close-to-sales-to-ukrain",

@@ -1,5 +1,20 @@
 [
  {
+  "id": "h-20261205-could-nvidia-s-drama-help-the-housing-market",
+  "d": "2026-12-05",
+  "title": "Could Nvidia’s drama help the housing market?",
+  "body": "Bond yields have recently been moving in tandem with AI stocks",
+  "topics": [
+   "rates"
+  ],
+  "states": [],
+  "src": {
+   "t": "HousingWire",
+   "u": "https://www.housingwire.com/articles/nvidia-drama-housing-market/",
+   "q": "news"
+  }
+ },
+ {
   "id": "h-20261204-mortgage-hiring-moves-at-loandepot-rate-nexa-origi",
   "d": "2026-12-04",
   "title": "Mortgage hiring moves at loanDepot, Rate, NEXA, OriginPoint",
