@@ -1,5 +1,111 @@
 [
  {
+  "id": "h-20261207-foa-s-steve-resch-on-the-intersection-of-reverse-m",
+  "d": "2026-12-07",
+  "title": "FOA’s Steve Resch on the intersection of reverse mortgages and retirement planning",
+  "body": "Resch shared FOA's push to educate financial advisers on using home equity to manage retirement risks",
+  "topics": [],
+  "states": [],
+  "src": {
+   "t": "HousingWire",
+   "u": "https://www.housingwire.com/articles/steve-resch-reverse-retirement/",
+   "q": "news"
+  }
+ },
+ {
+  "id": "h-20261207-home-equity-won-t-make-the-next-mortgage-payment",
+  "d": "2026-12-07",
+  "title": "Home equity won’t make the next mortgage payment",
+  "body": "In a prolonged high-rate environment, lenders and servicers need to assess borrower liquidity alongside collateral",
+  "topics": [
+   "rates"
+  ],
+  "states": [],
+  "src": {
+   "t": "HousingWire",
+   "u": "https://www.housingwire.com/articles/home-equity-borrower-liquidity/",
+   "q": "news"
+  }
+ },
+ {
+  "id": "h-20261207-rising-credit-costs-falling-home-sales",
+  "d": "2026-12-07",
+  "title": "Rising credit costs, falling home sales",
+  "body": "Lenders cite $300-plus per closed loan as investors still require Classic FICO over newer models",
+  "topics": [
+   "sales",
+   "investing"
+  ],
+  "states": [],
+  "src": {
+   "t": "HousingWire",
+   "u": "https://www.housingwire.com/articles/mortgage-credit-costs-2027/",
+   "q": "news"
+  }
+ },
+ {
+  "id": "h-20261207-november-2026-monthly-housing-trends-the-2026-hous",
+  "d": "2026-12-07",
+  "title": "November 2026 Monthly Housing Trends: The 2026 Housing Market Goes Out With a Whimper",
+  "body": "2026 began with mortgage rates near 5.98% and contract activity running ahead of last year. It ended with pending sales down 13.5%, the steepest annual drop in asking prices in Realtor.com data, and inventory up 8.2% as homes sat longer.",
+  "topics": [
+   "rates",
+   "inventory",
+   "sales"
+  ],
+  "states": [],
+  "src": {
+   "t": "Realtor.com Research",
+   "u": "https://www.realtor.com/research/november-2026-data/",
+   "q": "research"
+  }
+ },
+ {
+  "id": "h-20261207-video-december-7-2026-economic-and-housing-market-",
+  "d": "2026-12-07",
+  "title": "Video: December 7, 2026, Economic and Housing Market Outlook",
+  "body": "The December 7, 2026 Weekly Housing Outlook video gives you the info you need to know to navigate the housing market as a homebuyer, home seller, renter, or industry professional.",
+  "topics": [
+   "sales"
+  ],
+  "states": [],
+  "src": {
+   "t": "Realtor.com Research",
+   "u": "https://www.realtor.com/research/video-economic-and-housing-market-update-december-7-2026/",
+   "q": "research"
+  }
+ },
+ {
+  "id": "h-20261207-i-manage-my-rentals-from-costa-rica-and-only-work-",
+  "d": "2026-12-07",
+  "title": "I Manage My Rentals from Costa Rica and Only Work 20 Hours a Week!",
+  "body": "Want rentals that give you more time and freedom? Today’s guest built her rental portfolio with smart savings habits, a DSCR loan, and a few insurance policy lessons every rookie [ ]",
+  "topics": [
+   "rents",
+   "investing",
+   "policy"
+  ],
+  "states": [],
+  "src": {
+   "t": "BiggerPockets",
+   "u": "https://www.biggerpockets.com/blog/rookie-806",
+   "q": "news"
+  }
+ },
+ {
+  "id": "h-20261207-how-i-brrrred-my-way-out-of-200k-debt-and-into-2-1",
+  "d": "2026-12-07",
+  "title": "How I BRRRRed My Way Out of $200K Debt and Into $2.1M in Real Estate",
+  "body": "Think you’ve got bad debt? Today’s guest is about to make your eyes water. Tara Rose was stuck with $200,000 in student loan debt when her real estate aficionado husband [ ]",
+  "topics": [],
+  "states": [],
+  "src": {
+   "t": "BiggerPockets",
+   "u": "https://www.biggerpockets.com/blog/real-estate-1366",
+   "q": "news"
+  }
+ },
+ {
   "id": "h-20261205-could-nvidia-s-drama-help-the-housing-market",
   "d": "2026-12-05",
   "title": "Could Nvidia’s drama help the housing market?",

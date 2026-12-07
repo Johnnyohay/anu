@@ -1,5 +1,322 @@
 [
   {
+    "id": "u-20261207-blue-origin-raises-more-than-10-billion-in-first-o",
+    "d": "2026-12-07",
+    "title": "Blue Origin raises more than $10 billion in first outside funding round",
+    "body": "Blue Origin has taken the first outside investment in the company's history, raising more than $10 billion in a round that values the company at $140 billion.",
+    "why": "",
+    "sectors": [
+      "capital"
+    ],
+    "type": "Funding",
+    "companies": [
+      "Blue Origin"
+    ],
+    "src": {
+      "t": "SpaceNews",
+      "u": "https://spacenews.com/blue-origin-raises-more-than-10-billion-in-first-outside-funding-round/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-07T14:08:32.603Z",
+    "orgs": [
+      "Blue Origin"
+    ]
+  },
+  {
+    "id": "u-20261207-bae-wins-potential-133m-navy-contract-for-uss-john",
+    "d": "2026-12-07",
+    "title": "BAE Wins Potential $133M Navy Contract for USS John P. Murtha Maintenance",
+    "body": "BAE's maritime solutions business will handle the San Antonio-class ship's docking availability in San Diego through August 2028.",
+    "why": "",
+    "sectors": [
+      "sea"
+    ],
+    "type": "Contract",
+    "companies": [],
+    "src": {
+      "t": "GovConWire",
+      "u": "https://www.govconwire.com/articles/bae-systems-navy-uss-john-p-murtha-dsra-contract-award",
+      "q": "news"
+    },
+    "addedAt": "2026-12-07T14:08:32.603Z",
+    "orgs": [
+      "BAE",
+      "Maintenance"
+    ]
+  },
+  {
+    "id": "u-20261207-dave-zack-named-l3harris-space-mission-systems-pre",
+    "d": "2026-12-07",
+    "title": "Dave Zack Named L3Harris Space Mission Systems President",
+    "body": "Dave Zack, who led mission avionics, has been named L3Harris SMS president to oversee the segment's strategy and program execution.",
+    "why": "",
+    "sectors": [
+      "space",
+      "primes"
+    ],
+    "type": "",
+    "companies": [
+      "L3Harris"
+    ],
+    "src": {
+      "t": "GovConWire",
+      "u": "https://www.govconwire.com/articles/dave-zack-named-l3harris-space-mission-systems-president",
+      "q": "news"
+    },
+    "addedAt": "2026-12-07T14:08:32.603Z",
+    "orgs": []
+  },
+  {
+    "id": "u-20261207-orbit-fab-promotes-shawn-hendricks-to-president-ad",
+    "d": "2026-12-07",
+    "title": "Orbit Fab Promotes Shawn Hendricks to President, Adds Pete Trainer to Board",
+    "body": "The leadership changes support Orbit Fab's plans for commercial in-space refueling services and recurring orbital fuel deliveries.",
+    "why": "",
+    "sectors": [
+      "space"
+    ],
+    "type": "",
+    "companies": [
+      "Orbit Fab"
+    ],
+    "src": {
+      "t": "GovConWire",
+      "u": "https://www.govconwire.com/articles/orbit-fab-shawn-hendricks-president-pete-trainer-board",
+      "q": "news"
+    },
+    "addedAt": "2026-12-07T14:08:32.603Z",
+    "orgs": [
+      "Board",
+      "Orbit Fab"
+    ]
+  },
+  {
+    "id": "u-20261207-russia-shows-s-71-drone-missiles-at-china-s-bigges",
+    "d": "2026-12-07",
+    "title": "Russia shows S-71 drone-missiles at China’s biggest airshow",
+    "body": "Russia has put numbers on its S-71 family of jet-powered strike weapons for the first time, showing two versions each of the S-71K and S-71M at Airshow China 2026 in Zhuhai, according to United Aircraft Corporation promo from the show.",
+    "why": "",
+    "sectors": [
+      "adversary"
+    ],
+    "type": "",
+    "companies": [
+      "Airshow China",
+      "United Aircraft Corporation"
+    ],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/russia-shows-s-71-drone-missiles-at-chinas-biggest-airshow/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-07T14:08:32.603Z",
+    "orgs": [
+      "Airshow China",
+      "United Aircraft Corporation"
+    ]
+  },
+  {
+    "id": "u-20261207-u-s-navy-chief-tours-blackbeard-hypersonic-missile",
+    "d": "2026-12-07",
+    "title": "U.S. Navy chief tours Blackbeard hypersonic missile maker",
+    "body": "Two of the U.S. Navy's most senior leaders toured the California headquarters of Castelion on Saturday, Dec. 5. The startup is building Blackbeard, a hypersonic missile the service plans to launch from its carrier jets. Chief of Naval Operations Adm.",
+    "why": "",
+    "sectors": [
+      "strike",
+      "sea"
+    ],
+    "type": "",
+    "companies": [
+      "Castelion"
+    ],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/u-s-navy-chief-tours-blackbeard-hypersonic-missile-maker/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-07T14:08:32.603Z",
+    "orgs": [
+      "U.S. Navy",
+      "Castelion"
+    ]
+  },
+  {
+    "id": "u-20261207-eucom-commander-hybrid-attacks-require-unified-res",
+    "d": "2026-12-07",
+    "title": "EUCOM commander: Hybrid attacks require ‘unified response’ from NATO allies",
+    "body": "EUCOM commander: Hybrid attacks require 'unified response' from NATO allies.",
+    "why": "",
+    "sectors": [
+      "global"
+    ],
+    "type": "Conflict & allies",
+    "companies": [],
+    "src": {
+      "t": "Breaking Defense",
+      "u": "https://breakingdefense.com/2026/12/eucom-commander-hybrid-attacks-require-unified-response-from-nato-allies/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-07T14:08:32.603Z",
+    "orgs": [
+      "NATO"
+    ]
+  },
+  {
+    "id": "u-20261207-us-fighter-jet-accidentally-shot-down-f-16-near-ir",
+    "d": "2026-12-07",
+    "title": "US Fighter Jet Accidentally Shot Down F-16 Near Iran, Pentagon Says",
+    "body": "The downing of a U.S. Air Force F-16 Fighting Falcon near Iran on Dec. 4 was the result of friendly fire from another American fighter aircraft, U.S. Central Command said Dec. 6.",
+    "why": "",
+    "sectors": [
+      "air",
+      "adversary",
+      "policy"
+    ],
+    "type": "Conflict & allies",
+    "companies": [],
+    "src": {
+      "t": "Air & Space Forces",
+      "u": "https://www.airandspaceforces.com/us-fighter-jet-accidentally-shot-down-f-16-iran-pentagon/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-07T14:08:32.603Z",
+    "orgs": [
+      "Pentagon",
+      "Air Force",
+      "U.S",
+      "Central Command"
+    ]
+  },
+  {
+    "id": "u-20261207-us-army-officials-want-unique-data-backbone-to-pow",
+    "d": "2026-12-07",
+    "title": "US Army officials want unique ‘data backbone’ to power NATO eastern defense",
+    "body": "Rising use of low-cost missiles and drones is forcing the United States military and allies to accelerate weapon development and shorten decision-making cycles in air and missile defense.",
+    "why": "",
+    "sectors": [
+      "global",
+      "missiledef",
+      "strike",
+      "air"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defense News",
+      "u": "https://www.defensenews.com/global/europe/2026/12/07/us-army-officials-want-unique-data-backbone-to-power-nato-eastern-defense/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-07T14:08:32.603Z",
+    "orgs": [
+      "US Army",
+      "NATO"
+    ]
+  },
+  {
+    "id": "u-20261207-orbital-data-centers-won-t-scale-until-space-has-a",
+    "d": "2026-12-07",
+    "title": "Orbital data centers won’t scale until space has a service industry",
+    "body": "Orbital data centers have been touted as the solution to constrained terrestrial energy grids and land use rights, but if it is, it will not be through the standard architecture that has dominated the space industry since its inception.",
+    "why": "",
+    "sectors": [
+      "space"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "SpaceNews",
+      "u": "https://spacenews.com/orbital-data-centers-wont-scale-until-space-has-a-service-industry/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-07T14:08:32.603Z",
+    "orgs": []
+  },
+  {
+    "id": "u-20261207-u-s-air-force-taps-7-firms-to-design-reaper-succes",
+    "d": "2026-12-07",
+    "title": "U.S. Air Force taps 7 firms to design Reaper successor drone",
+    "body": "The U.S. Air Force has selected seven companies, most of them startups and nontraditional defense firms, to develop a low-cost, mass-producible drone designed to carry a 2,800-pound (1,270 kg) payload over long distances. The service and the U.S.",
+    "why": "",
+    "sectors": [
+      "air"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/u-s-air-force-taps-7-firms-to-design-reaper-successor-drone/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-07T14:08:32.603Z",
+    "orgs": [
+      "U.S. Air Force"
+    ]
+  },
+  {
+    "id": "u-20261207-lithuanian-startup-develops-satellite-guided-strik",
+    "d": "2026-12-07",
+    "title": "Lithuanian startup develops satellite-guided strike drones",
+    "body": "A Lithuanian startup founded just two years ago says its newest long-range strike drone, the satellite-guided AMIWINGS W-1E, flew 170 km (106 miles) carrying an extra 10 kg (22 pounds) of payload in a recent test.",
+    "why": "",
+    "sectors": [
+      "air"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/lithuanian-startup-develops-satellite-guided-strike-drones/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-07T14:08:32.603Z",
+    "orgs": []
+  },
+  {
+    "id": "u-20261207-iskander-m-launchers-leave-crimea-ukraine-s-milita",
+    "d": "2026-12-07",
+    "title": "Iskander-M launchers leave Crimea, Ukraine’s military chief says",
+    "body": "Russia has pulled its Iskander-M ballistic missile launchers out of occupied Crimea after a run of Ukrainian strikes on the peninsula, Ukraine's commander-in-chief, Lt. Gen. Mykhailo Drapatyi, said on Sunday.",
+    "why": "",
+    "sectors": [
+      "global",
+      "strike"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/iskander-m-launchers-leave-crimea-ukraines-military-chief-says/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-07T14:08:32.603Z",
+    "orgs": []
+  },
+  {
+    "id": "u-20261207-the-long-reach-of-the-us-army-s-multi-domain-task-",
+    "d": "2026-12-07",
+    "title": "The long reach of the US Army’s Multi-Domain Task Forces, explained",
+    "body": "CHRISTCHURCH, New Zealand — Russia and China are miffed by the regional presence of U.S. Army strike assets such as the Typhon Mid-Range Capability (MRC), which can fire long-range Tomahawk and SM-6 missiles against land and ship targets.",
+    "why": "",
+    "sectors": [
+      "missiledef",
+      "strike",
+      "sea",
+      "policy"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defense News",
+      "u": "https://www.defensenews.com/global/asia-pacific/2026/12/07/the-long-reach-of-the-us-armys-multi-domain-task-forces-explained/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-07T14:08:32.603Z",
+    "orgs": [
+      "US Army",
+      "U.S. Army"
+    ]
+  },
+  {
     "id": "u-20261206-gop-will-have-to-take-piecemeal-approach-on-scalin",
     "d": "2026-12-06",
     "title": "GOP will have to take ‘piecemeal’ approach on scaling $1.5T budget mountain: Calvert",
@@ -261,6 +578,50 @@
     },
     "addedAt": "2026-12-06T21:35:35.348Z",
     "orgs": []
+  },
+  {
+    "id": "u-20261206-global-arms-industry-revenue-climbs-to-record-in-2",
+    "d": "2026-12-06",
+    "title": "Global arms-industry revenue climbs to record in 2025, SIPRI reports",
+    "body": "PARIS — The global arms industry had its best year ever in 2025, according to data gathered by the Stockholm International Peace Research Institute, with combined revenue for the world's 100 largest arms manufacturers rising 7.7% from a year earlier to a…",
+    "why": "",
+    "sectors": [
+      "capital"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defense News",
+      "u": "https://www.defensenews.com/industry/2026/12/06/global-arms-industry-revenue-climbs-to-record-in-2025-sipri-reports/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-07T14:08:32.603Z",
+    "orgs": [
+      "Stockholm International Peace Research Institute"
+    ]
+  },
+  {
+    "id": "u-20261206-u-s-military-blames-own-aircraft-for-f-16-loss-nea",
+    "d": "2026-12-06",
+    "title": "U.S. military blames own aircraft for F-16 loss near Hormuz",
+    "body": "The U.S. Air Force F-16 that went down near the Strait of Hormuz on Friday was brought down by another American aircraft, U.S. Central Command said Sunday, in its first account of what caused the loss. CENTCOM's preliminary assessment indicates that a U.S.",
+    "why": "",
+    "sectors": [
+      "air"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/u-s-military-blames-own-aircraft-for-f-16-loss-near-hormuz/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-07T14:08:32.603Z",
+    "orgs": [
+      "Air Force",
+      "U.S. Central Command",
+      "CENTCOM"
+    ]
   },
   {
     "id": "u-20261205-x-bow-s-sub-100k-buckler-drone-killer-passes-three",
