@@ -106,6 +106,114 @@
   }
  },
  {
+  "id": "h-20261207-housecanary-exits-chapter-11-after-court-confirms-",
+  "d": "2026-12-07",
+  "title": "HouseCanary exits Chapter 11 after court confirms plan",
+  "body": "New Jersey court confirmation made the plan effective Dec. 7, 2026, following the Sept. 22 filing",
+  "topics": [],
+  "states": [
+   "NJ"
+  ],
+  "src": {
+   "t": "HousingWire",
+   "u": "https://www.housingwire.com/articles/housecanary-exits-chapter-11/",
+   "q": "news"
+  }
+ },
+ {
+  "id": "h-20261207-trump-housing-market-is-dead-because-of-the-fed-ah",
+  "d": "2026-12-07",
+  "title": "Trump: ‘housing market is dead because of the Fed’ ahead of likely hike",
+  "body": "Markets are predicting a 25 basis point hike following the Fed's Wednesday meeting",
+  "topics": [
+   "rates"
+  ],
+  "states": [],
+  "src": {
+   "t": "HousingWire",
+   "u": "https://www.housingwire.com/articles/trump-urges-fed-rate-cut/",
+   "q": "news"
+  }
+ },
+ {
+  "id": "h-20261207-umh-properties-launches-manufactured-home-loan-sub",
+  "d": "2026-12-07",
+  "title": "UMH Properties launches manufactured home loan subsidiary",
+  "body": "UMH American Dream is licensed in Florida and Pennsylvania, seeks approvals in 10 more states",
+  "topics": [],
+  "states": [
+   "FL",
+   "PA"
+  ],
+  "src": {
+   "t": "HousingWire",
+   "u": "https://www.housingwire.com/articles/umh-manufactured-home-loans/",
+   "q": "news"
+  }
+ },
+ {
+  "id": "h-20261207-janus-henderson-launches-second-lien-mortgage-plat",
+  "d": "2026-12-07",
+  "title": "Janus Henderson launches second-lien mortgage platform, closes $245M fund",
+  "body": "New fund, backed by Guardian, leans on strategic origination partnerships for second-lien flow",
+  "topics": [],
+  "states": [],
+  "src": {
+   "t": "HousingWire",
+   "u": "https://www.housingwire.com/articles/janus-henderson-second-mortgage-245m-fund/",
+   "q": "news"
+  }
+ },
+ {
+  "id": "h-20261207-how-seller-financing-and-concessions-get-deals-clo",
+  "d": "2026-12-07",
+  "title": "How seller financing and concessions get deals closed",
+  "body": "Altos data shows 914,833 active listings and 43.16% with price cuts as rates stay above 7%.",
+  "topics": [
+   "rates",
+   "prices",
+   "inventory",
+   "sales"
+  ],
+  "states": [],
+  "src": {
+   "t": "HousingWire",
+   "u": "https://www.housingwire.com/articles/seller-financing-concessions-gap/",
+   "q": "news"
+  }
+ },
+ {
+  "id": "h-20261207-does-it-spark-joy-real-estate-leaders-are-tidying-",
+  "d": "2026-12-07",
+  "title": "Does it spark joy? Real estate leaders are tidying up heading into 2027",
+  "body": "HomeServices says it cut 130 tech vendors to 3, as leaders warn the market may not feel normal until 2029",
+  "topics": [],
+  "states": [],
+  "src": {
+   "t": "HousingWire",
+   "u": "https://www.housingwire.com/articles/brokerages-cut-tech-2027/",
+   "q": "news"
+  }
+ },
+ {
+  "id": "h-20261207-biggerpockets-brings-off-market-deals-on-investmen",
+  "d": "2026-12-07",
+  "title": "BiggerPockets brings off-market deals on investment properties to more than 3 million investors with Pocket Listings",
+  "body": "As the largest institutional buyers step back, the new marketplace gives everyday investors direct access to off-market deals, with launch partners Rent to Retirement and Easy Street Offers DENVER, Dec. [ ]",
+  "topics": [
+   "rents",
+   "inventory",
+   "sales",
+   "investing"
+  ],
+  "states": [],
+  "src": {
+   "t": "BiggerPockets",
+   "u": "https://www.biggerpockets.com/blog/pocket-listings-launch",
+   "q": "news"
+  }
+ },
+ {
   "id": "h-20261205-could-nvidia-s-drama-help-the-housing-market",
   "d": "2026-12-05",
   "title": "Could Nvidia’s drama help the housing market?",
