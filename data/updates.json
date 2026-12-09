@@ -1,5 +1,28 @@
 [
   {
+    "id": "u-20261209-new-radio-frequency-guided-anti-air-interceptor-fi",
+    "d": "2026-12-09",
+    "title": "New Radio Frequency-Guided Anti-Air Interceptor Fits Into 70mm Rocket Pods",
+    "body": "L3Harris has demonstrated a new anti-air interceptor with a radio frequency (RF) seeker that can be fired from 70mm rocket launchers. The seeker is designed to allow the missile to home in on targets itself and do so regardless of weather conditions.",
+    "why": "",
+    "sectors": [
+      "missiledef",
+      "strike",
+      "primes"
+    ],
+    "type": "",
+    "companies": [
+      "L3Harris"
+    ],
+    "src": {
+      "t": "The War Zone",
+      "u": "https://www.twz.com/air/new-radio-frequency-guided-anti-air-interceptor-fits-into-70mm-rocket-pods",
+      "q": "news"
+    },
+    "addedAt": "2026-12-09T00:28:53.591Z",
+    "orgs": []
+  },
+  {
     "id": "u-20261208-china-tests-space-weapon-for-missile-defense-a-cha",
     "d": "2026-12-08",
     "title": "China Tests Space Weapon for Missile Defense: ‘A Challenge We Must Answer’",
@@ -65,6 +88,1058 @@
     "orgs": [
       "Air & Space Forces Aid Society"
     ]
+  },
+  {
+    "id": "u-20261208-spacex-wins-93m-space-force-task-order-to-launch-r",
+    "d": "2026-12-08",
+    "title": "SpaceX Wins $93M Space Force Task Order to Launch Rocket Lab Satellites",
+    "body": "SpaceX's Falcon 9 vehicle is set to launch Rocket Lab-built satellites in the first quarter of fiscal 2028.",
+    "why": "",
+    "sectors": [
+      "space"
+    ],
+    "type": "Contract",
+    "companies": [
+      "SpaceX",
+      "Rocket Lab"
+    ],
+    "src": {
+      "t": "GovConWire",
+      "u": "https://www.govconwire.com/articles/spacex-93m-space-force-sda-5-launch-task-order",
+      "q": "news"
+    },
+    "addedAt": "2026-12-09T00:28:53.591Z",
+    "orgs": [
+      "SpaceX",
+      "Rocket Lab"
+    ]
+  },
+  {
+    "id": "u-20261208-blue-origin-secures-10b-valuation-tops-140b-in-fir",
+    "d": "2026-12-08",
+    "title": "Blue Origin Secures $10B, Valuation Tops $140B in First Funding Round",
+    "body": "Amazon, NVIDIA and OpenAI joined major investment firms in backing Blue Origin's oversubscribed Series A funding round.",
+    "why": "",
+    "sectors": [
+      "capital"
+    ],
+    "type": "Funding",
+    "companies": [
+      "OpenAI",
+      "Blue Origin"
+    ],
+    "src": {
+      "t": "GovConWire",
+      "u": "https://www.govconwire.com/articles/blue-origin-secures-10b-first-funding-round",
+      "q": "news"
+    },
+    "addedAt": "2026-12-09T00:28:53.591Z",
+    "orgs": [
+      "Blue Origin",
+      "Amazon",
+      "OpenAI"
+    ]
+  },
+  {
+    "id": "u-20261208-peru-doubles-f-16-order-to-24-fighter-jets-in-1-5b",
+    "d": "2026-12-08",
+    "title": "Peru doubles F-16 order to 24 fighter jets in $1.5B deal",
+    "body": "Peru has doubled its order for Lockheed Martin's F-16 Block 70 fighter, signing a second contract for 12 more jets that brings its planned fleet to 24 aircraft. The second contract was signed on Monday, Dec.",
+    "why": "Lockheed Martin has $1.5B on F-16. A rival has to unseat that incumbent to win the next lot.",
+    "sectors": [
+      "air",
+      "primes"
+    ],
+    "type": "",
+    "companies": [
+      "Lockheed Martin"
+    ],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/peru-doubles-f-16-order-to-24-fighter-jets-in-1-5b-deal/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-09T00:28:53.591Z",
+    "orgs": [
+      "Lockheed Martin"
+    ]
+  },
+  {
+    "id": "u-20261208-u-s-coast-guard-to-get-chaser-drone-boats-in-24-7m",
+    "d": "2026-12-08",
+    "title": "U.S. Coast Guard to get Chaser drone boats in $24.7M deal",
+    "body": "The U.S. Department of Homeland Security has awarded AEVEX a $24.7 million contract to supply Chaser unmanned surface vessels to the U.S. Coast Guard for maritime surveillance, the company said Monday.",
+    "why": "",
+    "sectors": [
+      "air",
+      "sea",
+      "sensing"
+    ],
+    "type": "Contract",
+    "companies": [],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/u-s-coast-guard-to-get-chaser-drone-boats-in-24-7m-deal/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-09T00:28:53.591Z",
+    "orgs": [
+      "U.S. Coast Guard",
+      "Chaser",
+      "U.S. Department of Homeland Security"
+    ]
+  },
+  {
+    "id": "u-20261208-honeywell-adds-oneweb-satellite-service-in-bid-for",
+    "d": "2026-12-08",
+    "title": "Honeywell adds OneWeb satellite service in bid for U.S. military aviation market",
+    "body": "Agreement with Eutelsat expands government aircraft connectivity options in a market where SpaceX's Starshield has gained a commanding position.",
+    "why": "",
+    "sectors": [
+      "space"
+    ],
+    "type": "",
+    "companies": [
+      "SpaceX",
+      "Starshield"
+    ],
+    "src": {
+      "t": "SpaceNews",
+      "u": "https://spacenews.com/honeywell-adds-oneweb-satellite-service-in-bid-for-u-s-military-aviation-market/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-09T00:28:53.591Z",
+    "orgs": [
+      "Honeywell",
+      "OneWeb",
+      "Eutelsat",
+      "SpaceX"
+    ]
+  },
+  {
+    "id": "u-20261208-space-force-working-to-speed-shift-to-maneuverable",
+    "d": "2026-12-08",
+    "title": "Space Force working to speed shift to maneuverable sats: CSO Schiess",
+    "body": "A Space Staff mission area design team now working to develop a proposed force design for sustained space maneuver, Chief of Space Operations Gen. Doug Schiess said today.",
+    "why": "",
+    "sectors": [
+      "space"
+    ],
+    "type": "",
+    "companies": [
+      "Space Staff"
+    ],
+    "src": {
+      "t": "Breaking Defense",
+      "u": "https://breakingdefense.com/2026/12/space-force-working-to-speed-shift-to-maneuverable-sats-cso-schiess/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-09T00:28:53.591Z",
+    "orgs": [
+      "Space Force",
+      "Space Staff"
+    ]
+  },
+  {
+    "id": "u-20261208-a-chinese-space-weapons-mystery-plus-a-reagan-defe",
+    "d": "2026-12-08",
+    "title": "A Chinese space weapons mystery plus a Reagan Defense Forum recap",
+    "body": "Beijing's alleged weapons test could have implications for Golden Dome, while the Trump administration's defense spending plans face a challenging road ahead.",
+    "why": "",
+    "sectors": [
+      "space",
+      "missiledef",
+      "adversary"
+    ],
+    "type": "",
+    "companies": [
+      "Golden Dome"
+    ],
+    "src": {
+      "t": "Breaking Defense",
+      "u": "https://breakingdefense.com/2026/12/a-chinese-space-weapons-mystery-plus-a-reagan-defense-forum-recap/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-09T00:28:53.591Z",
+    "orgs": [
+      "Golden Dome"
+    ]
+  },
+  {
+    "id": "u-20261208-dod-buys-casepoint-software-products-to-enhance-ua",
+    "d": "2026-12-08",
+    "title": "DOD buys Casepoint software products to enhance UAP disclosure",
+    "body": "The Pentagon is tapping into Casepoint's software products to process and declassify concealed government and military records on unidentified anomalous phenomena (UAP) under a new contract that's worth up to $4.9 million over five years.",
+    "why": "",
+    "sectors": [
+      "ai"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "DefenseScoop",
+      "u": "https://defensescoop.com/2026/12/08/dod-buys-casepoint-software-products-uap-disclosure/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-09T00:28:53.591Z",
+    "orgs": [
+      "DOD",
+      "Casepoint",
+      "Pentagon"
+    ]
+  },
+  {
+    "id": "u-20261208-germany-restores-army-air-defense-unit-14-years-af",
+    "d": "2026-12-08",
+    "title": "Germany restores Army air defense unit 14 years after disbanding the branch",
+    "body": "VIENNA — Germany reestablished its dedicated Army air defense branch this week, some 14 years after disbanding such a formation following the expectation that time would prove it obsolete.",
+    "why": "",
+    "sectors": [
+      "missiledef",
+      "global",
+      "policy"
+    ],
+    "type": "",
+    "companies": [
+      "VIENNA —"
+    ],
+    "src": {
+      "t": "Defense News",
+      "u": "https://www.defensenews.com/global/europe/2026/12/08/germany-restores-army-air-defense-unit-14-years-after-disbanding-the-branch/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-09T00:28:53.591Z",
+    "orgs": [
+      "Army",
+      "VIENNA —"
+    ]
+  },
+  {
+    "id": "u-20261208-house-lawmakers-release-cr-ahead-of-shutdown-deadl",
+    "d": "2026-12-08",
+    "title": "House Lawmakers Release CR Ahead of Shutdown Deadline, with No Money for Golden Dome",
+    "body": "The House Appropriations Committee on Dec. 8 released its proposal for a three-month stopgap spending bill, looking to prevent a government shutdown but leaving most of the Pentagon's fiscal 2027 budget request still pending.",
+    "why": "",
+    "sectors": [
+      "policy",
+      "missiledef"
+    ],
+    "type": "Policy & budget",
+    "companies": [],
+    "src": {
+      "t": "Air & Space Forces",
+      "u": "https://www.airandspaceforces.com/house-lawmakers-cr-shutdown-deadline-no-money-golden-dome/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-09T00:28:53.591Z",
+    "orgs": [
+      "House Appropriations Committee",
+      "Pentagon"
+    ]
+  },
+  {
+    "id": "u-20261208-carrier-uss-george-washington-drills-near-japan-fo",
+    "d": "2026-12-08",
+    "title": "Carrier USS George Washington Drills Near Japan Following Middle East Deployment",
+    "body": "Japan's JS MURASAME conducted a bilateral exercise with USS George Washington (CVN-73) on Dec. 5-6, 2026, east of Okinawa. Japan Maritime Self-Defense Force photo.",
+    "why": "",
+    "sectors": [
+      "sea",
+      "global"
+    ],
+    "type": "",
+    "companies": [
+      "Japan Maritime Self-Defense Force"
+    ],
+    "src": {
+      "t": "USNI News",
+      "u": "https://news.usni.org/2026/12/08/carrier-uss-george-washington-drills-near-japan-following-middle-east-deployment",
+      "q": "news"
+    },
+    "addedAt": "2026-12-09T00:28:53.591Z",
+    "orgs": [
+      "George",
+      "Japan Maritime Self-Defense Force"
+    ]
+  },
+  {
+    "id": "u-20261208-space-force-chief-orders-study-of-military-logisti",
+    "d": "2026-12-08",
+    "title": "Space Force chief orders study of military logistics in orbit",
+    "body": "The effort could help define military demand for in-orbit refueling, repair and resupply services.",
+    "why": "",
+    "sectors": [
+      "space"
+    ],
+    "type": "Contract",
+    "companies": [],
+    "src": {
+      "t": "SpaceNews",
+      "u": "https://spacenews.com/space-force-chief-orders-study-of-military-logistics-in-orbit/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-09T00:28:53.591Z",
+    "orgs": [
+      "Space Force"
+    ]
+  },
+  {
+    "id": "u-20261208-space-industry-group-urges-stronger-ai-security-sa",
+    "d": "2026-12-08",
+    "title": "Space industry group urges stronger AI security safeguards",
+    "body": "Space ISAC recommendations call for continuous testing of autonomous systems used in critical satellite operations.",
+    "why": "",
+    "sectors": [
+      "space",
+      "ai"
+    ],
+    "type": "",
+    "companies": [
+      "Space ISAC"
+    ],
+    "src": {
+      "t": "SpaceNews",
+      "u": "https://spacenews.com/space-industry-group-urges-stronger-ai-security-safeguards/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-09T00:28:53.591Z",
+    "orgs": [
+      "Space ISAC"
+    ]
+  },
+  {
+    "id": "u-20261208-sophia-space-taps-former-nasa-administrator-as-boa",
+    "d": "2026-12-08",
+    "title": "Sophia Space taps former NASA administrator as board chairman",
+    "body": "ORLANDO — Former NASA Administrator Daniel Goldin will chair the board of Sophia Space, the on-orbit computing infrastructure firm announced Dec. 8.",
+    "why": "",
+    "sectors": [
+      "space"
+    ],
+    "type": "",
+    "companies": [
+      "Sophia Space"
+    ],
+    "src": {
+      "t": "SpaceNews",
+      "u": "https://spacenews.com/sophia-space-taps-former-nasa-administrator-as-board-chairman/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-09T00:28:53.591Z",
+    "orgs": [
+      "Sophia Space",
+      "NASA",
+      "ORLANDO"
+    ]
+  },
+  {
+    "id": "u-20261208-sabre-systems-to-merge-with-army-contractor-janus-",
+    "d": "2026-12-08",
+    "title": "Sabre Systems to Merge With Army Contractor JANUS Research Group",
+    "body": "The deal pairs Sabre Systems' Navy work with JANUS' Army focus and is expected to close in December, pending customary approvals.",
+    "why": "",
+    "sectors": [
+      "policy"
+    ],
+    "type": "",
+    "companies": [
+      "Sabre Systems",
+      "JANUS Research Group"
+    ],
+    "src": {
+      "t": "GovConWire",
+      "u": "https://www.govconwire.com/articles/sabre-systems-janus-research-group-merger-navy-army",
+      "q": "news"
+    },
+    "addedAt": "2026-12-09T00:28:53.591Z",
+    "orgs": [
+      "Sabre Systems",
+      "JANUS Research Group",
+      "Navy",
+      "Army"
+    ]
+  },
+  {
+    "id": "u-20261208-turkish-gunmaker-to-quadruple-30mm-cannon-producti",
+    "d": "2026-12-08",
+    "title": "Turkish gunmaker to quadruple 30mm cannon production in UK",
+    "body": "Turkish arms maker CANIK Group plans to start building remote weapon stations in Britain and quadruple production of 30mm cannons at its UK subsidiary, under an expansion due to begin in March 2027 and finish by mid-2028.",
+    "why": "",
+    "sectors": [
+      "global"
+    ],
+    "type": "",
+    "companies": [
+      "CANIK Group"
+    ],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/turkish-gunmaker-to-quadruple-30mm-cannon-production-in-uk/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-09T00:28:53.591Z",
+    "orgs": [
+      "CANIK Group"
+    ]
+  },
+  {
+    "id": "u-20261208-poland-fires-spike-missiles-from-borsuk-for-the-fi",
+    "d": "2026-12-08",
+    "title": "Poland fires Spike missiles from Borsuk for the first time",
+    "body": "Polish soldiers have fired Spike anti-tank missiles from the country's new Borsuk infantry fighting vehicle for the first time, Poland's Ministry of National Defence said on Tuesday.",
+    "why": "A Chinese anti-tank missile in Moroccan service is a proliferation clue. The firms who benefit sell the counter to that missile, not a ground robot.",
+    "sectors": [
+      "strike",
+      "global",
+      "ground"
+    ],
+    "type": "Tech milestone",
+    "companies": [],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/poland-fires-spike-missiles-from-borsuk-for-the-first-time/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-09T00:28:53.591Z",
+    "orgs": [
+      "Ministry of National Defence"
+    ]
+  },
+  {
+    "id": "u-20261208-house-appropriators-propose-funding-stopgap-with-2",
+    "d": "2026-12-08",
+    "title": "House appropriators propose funding stopgap with $2B boost for DoD cyber, AI",
+    "body": "Congress has a Dec. 11 deadline to approve a new continuing resolution before federal funding runs out, but House and Senate leaders have not come to an agreement on how to scope a stopgap funding package.",
+    "why": "",
+    "sectors": [
+      "policy",
+      "cyber",
+      "ai"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Breaking Defense",
+      "u": "https://breakingdefense.com/2026/12/house-appropriators-propose-funding-stopgap-with-2b-boost-for-dod-cyber-ai/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-09T00:28:53.591Z",
+    "orgs": [
+      "House",
+      "DoD",
+      "Congress",
+      "Senate"
+    ]
+  },
+  {
+    "id": "u-20261208-nato-s-diana-to-begin-first-on-orbit-space-technol",
+    "d": "2026-12-08",
+    "title": "NATO’s DIANA to begin first on-orbit space technology demos in 2027",
+    "body": "The Silver Arrow I mission will give six companies from five NATO countries an opportunity to validate their technologies in orbit, with demonstrations beginning in 2027.",
+    "why": "",
+    "sectors": [
+      "space",
+      "global"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Breaking Defense",
+      "u": "https://breakingdefense.com/2026/12/natos-diana-to-begin-first-on-orbit-space-technology-demos-in-2027/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-09T00:28:53.591Z",
+    "orgs": [
+      "NATO"
+    ]
+  },
+  {
+    "id": "u-20261208-without-fy27-funding-for-ai-infrastructure-and-aut",
+    "d": "2026-12-08",
+    "title": "Without FY27 funding for AI infrastructure and autonomy, Pentagon CTO says he will ‘be bummed’",
+    "body": "Emil Michael identified AI computing infrastructure and autonomous warfare capabilities as two of his top priorities for the department, both of which are heavily reliant on funding from a stalled $350 billion reconciliation package.",
+    "why": "",
+    "sectors": [
+      "ai",
+      "policy"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Breaking Defense",
+      "u": "https://breakingdefense.com/2026/12/without-fy27-funding-for-ai-infrastructure-and-autonomy-pentagon-cto-says-he-will-be-bummed/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-09T00:28:53.591Z",
+    "orgs": [
+      "Pentagon"
+    ]
+  },
+  {
+    "id": "u-20261208-as-global-arms-industry-grows-european-and-high-te",
+    "d": "2026-12-08",
+    "title": "As global arms industry grows, European and high-tech firms reaping rewards: SIPRI",
+    "body": "Though some American firms were highlighted for significant growth, overall the US market lost a step compared to its global competitors, the Swedish think tank found.",
+    "why": "",
+    "sectors": [
+      "global",
+      "ground"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Breaking Defense",
+      "u": "https://breakingdefense.com/2026/12/global-arms-industry-grows-european-and-high-tech-firms-reaping-rewards-sipri/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-09T00:28:53.591Z",
+    "orgs": [
+      "SIPRI"
+    ]
+  },
+  {
+    "id": "u-20261208-army-tests-ai-targeting-system-to-down-drones-in-c",
+    "d": "2026-12-08",
+    "title": "Army tests AI targeting system to down drones in CENTCOM",
+    "body": "The big lesson learned from exercises is there needs to be a way to try to automate drone defeat, said Nolan White, an engineer at the Army's C5ISR Center.",
+    "why": "",
+    "sectors": [
+      "air",
+      "ai",
+      "policy"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Breaking Defense",
+      "u": "https://breakingdefense.com/2026/12/army-tests-ai-targeting-system-to-down-drones-in-centcom/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-09T00:28:53.591Z",
+    "orgs": [
+      "Army"
+    ]
+  },
+  {
+    "id": "u-20261208-integration-is-harder-than-invention-air-force-fac",
+    "d": "2026-12-08",
+    "title": "‘Integration is harder than invention’: Air Force faces challenges amid push for EMS superiority and software-defined systems",
+    "body": "As the Air Force drives to modernize its electronic warfare arsenal, networks and other capabilities and move toward a more software-defined future, its leaders are trying to overcome a major challenge: integration.",
+    "why": "",
+    "sectors": [
+      "air",
+      "ew"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "DefenseScoop",
+      "u": "https://defensescoop.com/2026/12/08/air-force-integration-challenges-electronic-warfare/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-09T00:28:53.591Z",
+    "orgs": [
+      "Air Force"
+    ]
+  },
+  {
+    "id": "u-20261208-us-air-force-confirms-space-weapons-testing-amid-c",
+    "d": "2026-12-08",
+    "title": "US Air Force confirms space weapons testing amid China’s own acceleration",
+    "body": "Three months after the U.S. Department of the Air Force revealed its deployment of an on-orbit space control weapon, the service announced it has begun testing the space weapons.",
+    "why": "",
+    "sectors": [
+      "air",
+      "space",
+      "adversary"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defense News",
+      "u": "https://www.defensenews.com/global/asia-pacific/2026/12/08/us-air-force-confirms-space-weapons-testing-amid-chinas-own-acceleration/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-09T00:28:53.591Z",
+    "orgs": [
+      "US Air Force",
+      "U.S. Department of the Air Force"
+    ]
+  },
+  {
+    "id": "u-20261208-china-unveils-new-submarine-hunting-capabilities-a",
+    "d": "2026-12-08",
+    "title": "China unveils new submarine hunting capabilities as it seeks to protect aircraft carriers",
+    "body": "HONG KONG/ZHUHAI, China — China unveiled a long-awaited shipborne anti-submarine helicopter at its biggest air show in Zhuhai, a sign of its push to give its growing aircraft carrier fleet the kind of airborne protection from submarines that U.S.",
+    "why": "",
+    "sectors": [
+      "sea",
+      "adversary",
+      "air"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defense News",
+      "u": "https://www.defensenews.com/global/asia-pacific/2026/12/08/china-unveils-new-submarine-hunting-capabilities-as-it-seeks-to-protect-aircraft-carriers/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-09T00:28:53.591Z",
+    "orgs": []
+  },
+  {
+    "id": "u-20261208-china-s-shahed-like-drones-point-to-a-potentially-",
+    "d": "2026-12-08",
+    "title": "China’s Shahed-Like Drones Point To A Potentially Alarming New Scale Of Aerial Warfare",
+    "body": "China has unveiled two new jet-powered one-way attack drones designed around an industrial production model that is claimed could eventually support output of up to 100,000 aircraft annually.",
+    "why": "",
+    "sectors": [
+      "air",
+      "adversary"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "The War Zone",
+      "u": "https://www.twz.com/air/chinas-shahed-like-drones-point-to-a-potentially-alarming-new-scale-of-aerial-warfare",
+      "q": "news"
+    },
+    "addedAt": "2026-12-09T00:28:53.591Z",
+    "orgs": []
+  },
+  {
+    "id": "u-20261208-australia-s-hypersonic-missile-testing-push-accele",
+    "d": "2026-12-08",
+    "title": "Australia’s Hypersonic Missile Testing Push Accelerates On Multiple Fronts",
+    "body": "Australia has confirmed recent hypersonic cruise missile testing in cooperation with the United States. An Australian company has also secured a new deal to supply a hypersonic air vehicle to the Pentagon to support further test efforts.",
+    "why": "",
+    "sectors": [
+      "strike",
+      "global"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "The War Zone",
+      "u": "https://www.twz.com/air/australias-hypersonic-missile-testing-push-accelerates-on-multiple-fronts",
+      "q": "news"
+    },
+    "addedAt": "2026-12-09T00:28:53.591Z",
+    "orgs": [
+      "Pentagon"
+    ]
+  },
+  {
+    "id": "u-20261208-navy-munitions-inventories-never-dipped-below-warn",
+    "d": "2026-12-08",
+    "title": "Navy Munitions Inventories Never Dipped Below Warning Thresholds During Epic Fury, CNO Says",
+    "body": "In an exclusive interview with The War Zone on Saturday, the Navy's top admiral offered rare insights into the Pentagon's contingency plans around limited munitions stocks, and stated that despite large expenditures of missiles, such as the Tomahawk and SM-6,…",
+    "why": "",
+    "sectors": [
+      "strike",
+      "missiledef",
+      "sea"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "The War Zone",
+      "u": "https://www.twz.com/sea/navy-munitions-inventories-never-dipped-below-warning-thresholds-during-epic-fury-cno-says",
+      "q": "news"
+    },
+    "addedAt": "2026-12-09T00:28:53.591Z",
+    "orgs": [
+      "Navy Munitions",
+      "CNO",
+      "The War Zone",
+      "Pentagon"
+    ]
+  },
+  {
+    "id": "u-20261208-chinese-philippine-cutters-spar-in-luzon-strait-di",
+    "d": "2026-12-08",
+    "title": "Chinese, Philippine Cutters Spar in Luzon Strait Dispute",
+    "body": "A China Coast Guard cutter uses water cannon blasts against the Philippine Coast Guard's BRP Teresa Magbanua (MRRV-9701) on Dec. 5, 2026. Philippine Coast Guard photo.",
+    "why": "",
+    "sectors": [
+      "global",
+      "adversary"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "USNI News",
+      "u": "https://news.usni.org/2026/12/08/chinese-philippine-cutters-spar-in-luzon-strait-dispute",
+      "q": "news"
+    },
+    "addedAt": "2026-12-09T00:28:53.591Z",
+    "orgs": [
+      "China Coast Guard",
+      "Philippine Coast Guard"
+    ]
+  },
+  {
+    "id": "u-20261208-satellite-imagery-reveals-interior-of-china-s-spac",
+    "d": "2026-12-08",
+    "title": "Satellite imagery reveals interior of China’s spaceplane payload bay",
+    "body": "HELSINKI — Commercial imagery released by Vantor shows the open payload bay of China's experimental reusable spaceplane in orbit showcasing its non-earth imaging capabilities.",
+    "why": "",
+    "sectors": [
+      "space",
+      "adversary"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "SpaceNews",
+      "u": "https://spacenews.com/satellite-imagery-reveals-interior-of-chinas-spaceplane-payload-bay/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-09T00:28:53.591Z",
+    "orgs": [
+      "Vantor"
+    ]
+  },
+  {
+    "id": "u-20261208-craft-prospect-builds-the-foundations-of-smart-sec",
+    "d": "2026-12-08",
+    "title": "Craft Prospect builds the foundations of Smart, Secure, Space",
+    "body": "The future of space is intelligent, connected and secure As satellite networks become more capable and mission requirements become increasingly complex, operators need technologies that enable greater autonomy, higher performance [ ].",
+    "why": "",
+    "sectors": [
+      "space"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "SpaceNews",
+      "u": "https://spacenews.com/craft-prospect-builds-the-foundations-of-smart-secure-space/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-09T00:28:53.591Z",
+    "orgs": []
+  },
+  {
+    "id": "u-20261208-u-s-navy-l3harris-test-new-seeker-against-aerial-t",
+    "d": "2026-12-08",
+    "title": "U.S. Navy, L3Harris test new seeker against aerial target",
+    "body": "L3Harris Technologies fired a missile fitted with its own radio frequency seeker from a VAMPIRE counter-drone launcher at an aerial target at Yuma Proving Ground, Arizona, in a test with the U.S. Navy, the company said Monday.",
+    "why": "",
+    "sectors": [
+      "cuas",
+      "strike",
+      "primes",
+      "sea"
+    ],
+    "type": "",
+    "companies": [
+      "L3Harris"
+    ],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/u-s-navy-l3harris-test-new-seeker-against-aerial-target/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-09T00:28:53.591Z",
+    "orgs": [
+      "U.S. Navy"
+    ]
+  },
+  {
+    "id": "u-20261208-u-s-air-force-executes-first-b-1b-combat-four-ship",
+    "d": "2026-12-08",
+    "title": "U.S. Air Force executes first B-1B combat four-ship in over a decade",
+    "body": "The U.S. Air Force flew its first B-1B Lancer combat four-ship in more than a decade during a mission to protect the rescue of an isolated American service member, after maintainers at Dyess Air Force Base, Texas, produced an extra bomber on short notice.",
+    "why": "",
+    "sectors": [
+      "air"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/u-s-air-force-executes-first-b-1b-combat-four-ship-in-over-a-decade/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-09T00:28:53.591Z",
+    "orgs": [
+      "U.S. Air Force"
+    ]
+  },
+  {
+    "id": "u-20261208-germany-shows-new-boxer-air-defense-vehicle-with-i",
+    "d": "2026-12-08",
+    "title": "Germany shows new Boxer air defense vehicle with IRIS-T missiles",
+    "body": "Rheinmetall has shown a new German air defense vehicle for the first time: a Boxer armored carrier with a turret holding four IRIS-T SLS missiles, six radar panels and a machine gun for shooting down small drones.",
+    "why": "",
+    "sectors": [
+      "missiledef",
+      "strike",
+      "global",
+      "sea"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/germany-shows-new-boxer-air-defense-vehicle-with-iris-t-missiles/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-09T00:28:53.591Z",
+    "orgs": [
+      "Rheinmetall"
+    ]
+  },
+  {
+    "id": "u-20261208-army-showcases-self-navigating-black-hawk-helicopt",
+    "d": "2026-12-08",
+    "title": "Army Showcases Self-Navigating Black Hawk Helicopter",
+    "body": "The Army completed a live flight demonstration of the Responsive Uncrewed Capability-60, a standard UH-60L Black Hawk helicopter equipped with four-axis autopilot control, an intelligent computer \"brain\" and advanced laser vision sensors.",
+    "why": "",
+    "sectors": [
+      "cuas",
+      "policy"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "U.S. Department of War",
+      "u": "https://www.war.gov/News/News-Stories/Article/Article/4671455/army-showcases-self-navigating-black-hawk-helicopter/",
+      "q": "primary"
+    },
+    "addedAt": "2026-12-09T00:28:53.591Z",
+    "orgs": [
+      "Army"
+    ]
+  },
+  {
+    "id": "u-20261208-navy-successfully-tests-adaptable-deck-launcher",
+    "d": "2026-12-08",
+    "title": "Navy Successfully Tests Adaptable Deck Launcher",
+    "body": "A series of live-fire tests of the Adaptable Deck Launcher marked an important milestone in developing a next-generation shipboard capability, successfully launching a RIM-162 Evolved Sea Sparrow Missile and completing a separate restrained firing event.",
+    "why": "",
+    "sectors": [
+      "strike",
+      "sea"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "U.S. Department of War",
+      "u": "https://www.war.gov/News/News-Stories/Article/Article/4671238/navy-successfully-tests-adaptable-deck-launcher/",
+      "q": "primary"
+    },
+    "addedAt": "2026-12-09T00:28:53.591Z",
+    "orgs": [
+      "Navy"
+    ]
+  },
+  {
+    "id": "u-20261208-non-deployed-strike-groups-see-more-sailor-suicide",
+    "d": "2026-12-08",
+    "title": "Non-deployed Strike Groups See More Sailor Suicide Attempts in 2026, Say Navy Stats",
+    "body": "Norfolk Naval Shipyard (NNSY) in Portsmouth, Virginia welcomed USS Gerald R. Ford (CVN-78) July 7, 2026, in advance of its Planned Incremental Availability (PIA). US Navy photo.",
+    "why": "",
+    "sectors": [
+      "sea"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "USNI News",
+      "u": "https://news.usni.org/2026/12/08/non-deployed-strike-groups-see-more-sailor-suicide-attempts-in-2026-say-navy-stats",
+      "q": "news"
+    },
+    "addedAt": "2026-12-09T00:28:53.591Z",
+    "orgs": [
+      "US Navy"
+    ]
+  },
+  {
+    "id": "u-20261208-vantor-reveals-new-software-tool-for-orbital-analy",
+    "d": "2026-12-08",
+    "title": "Vantor reveals new software tool for orbital analysis",
+    "body": "ORLANDO — New software from space intelligence company Vantor could help governments and commercial operators better monitor and characterize how space objects of interest behave over time.",
+    "why": "",
+    "sectors": [
+      "space",
+      "ai"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "SpaceNews",
+      "u": "https://spacenews.com/vantor-reveals-new-software-tool-for-orbital-analysis/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-09T00:28:53.591Z",
+    "orgs": [
+      "Vantor",
+      "ORLANDO"
+    ]
+  },
+  {
+    "id": "u-20261208-space-based-interceptors-must-be-part-of-america-s",
+    "d": "2026-12-08",
+    "title": "Space-based interceptors must be part of America’s homeland shield",
+    "body": "America faces a growing missile threat that our legacy defenses were not designed to counter, in either scale or sophistication.",
+    "why": "",
+    "sectors": [
+      "strike"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "SpaceNews",
+      "u": "https://spacenews.com/space-based-interceptors-must-be-part-of-americas-homeland-shield/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-09T00:28:53.591Z",
+    "orgs": []
+  },
+  {
+    "id": "u-20261208-a-launch-pad-not-a-finish-line-what-next-after-pak",
+    "d": "2026-12-08",
+    "title": "A launch pad, not a finish line: what next after Pakistan’s first human spaceflight?",
+    "body": "A Chinese return capsule came down at the Dongfeng landing site in Inner Mongolia at 2:21 am Pakistan time on Nov. 30. Recovery crews helped Wing Commander Muhammad Zeeshan Ali out a few hours before sunrise.",
+    "why": "",
+    "sectors": [
+      "space"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "SpaceNews",
+      "u": "https://spacenews.com/a-launch-pad-not-a-finish-line-what-next-after-pakistans-first-human-spaceflight/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-09T00:28:53.591Z",
+    "orgs": []
+  },
+  {
+    "id": "u-20261208-noblis-adds-chance-saltzman-to-board-of-trustees",
+    "d": "2026-12-08",
+    "title": "Noblis Adds Chance Saltzman to Board of Trustees",
+    "body": "Chance Saltzman, who served as Space Force chief of space operations until September, will join the Noblis board of trustees on Jan. 1.",
+    "why": "",
+    "sectors": [
+      "space"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "GovConWire",
+      "u": "https://www.govconwire.com/articles/chance-saltzman-named-noblis-board-of-trustees",
+      "q": "news"
+    },
+    "addedAt": "2026-12-09T00:28:53.591Z",
+    "orgs": [
+      "Space Force"
+    ]
+  },
+  {
+    "id": "u-20261208-state-department-probes-hack-of-unclassified-globa",
+    "d": "2026-12-08",
+    "title": "State Department probes hack of unclassified global payment system",
+    "body": "The State Department has suspended access to an internal payment platform after discovering hackers had accessed the system, and the agency is working to implement security patches and improvements, according to a department official and others aware of the…",
+    "why": "",
+    "sectors": [
+      "cyber"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defense One",
+      "u": "https://www.defenseone.com/threats/2026/12/state-dept-probes-hack-unclassified-diplomat-payment-system/417632/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-09T00:28:53.591Z",
+    "orgs": [
+      "State Department"
+    ]
+  },
+  {
+    "id": "u-20261208-two-u-s-army-stryker-brigades-join-a-new-kind-of-p",
+    "d": "2026-12-08",
+    "title": "Two U.S. Army Stryker brigades join a new kind of Pacific command",
+    "body": "The U.S. Army has reflagged its two Stryker brigade combat teams at Joint Base Lewis-McChord, Washington, moving them out of the 2nd Infantry Division's lineage and directly under the 7th Infantry Division (Multi-Domain Command – Pacific).",
+    "why": "",
+    "sectors": [
+      "policy"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/two-u-s-army-stryker-brigades-join-a-new-kind-of-pacific-command/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-09T00:28:53.591Z",
+    "orgs": [
+      "U.S. Army",
+      "Multi-Domain Command"
+    ]
+  },
+  {
+    "id": "u-20261208-russia-claims-first-shootdown-of-a-ukrainian-bars-",
+    "d": "2026-12-08",
+    "title": "Russia claims first shootdown of a Ukrainian Bars missile-drone",
+    "body": "Russia's Rubikon drone unit has published what it says is the first confirmed video of one of its interceptor drones shooting down a Ukrainian Bars, a small jet-powered missile-drone that Kyiv uses for long-range strikes.",
+    "why": "",
+    "sectors": [
+      "cuas",
+      "air",
+      "adversary"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/russia-claims-first-shootdown-of-a-ukrainian-bars-missile-drone/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-09T00:28:53.591Z",
+    "orgs": [
+      "Rubikon"
+    ]
+  },
+  {
+    "id": "u-20261208-sovereign-ai-building-the-foundations-for-greater-",
+    "d": "2026-12-08",
+    "title": "Sovereign AI: Building the foundations for greater defense capability",
+    "body": "[Sponsored] As AI becomes more important to defense, sovereign AI can help organizations manage dependencies and retain control over the technology they rely on.",
+    "why": "",
+    "sectors": [
+      "ai"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Breaking Defense",
+      "u": "https://breakingdefense.com/2026/12/sovereign-ai-building-the-foundations-for-greater-defense-capability/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-09T00:28:53.591Z",
+    "orgs": []
+  },
+  {
+    "id": "u-20261208-building-space-power-together",
+    "d": "2026-12-08",
+    "title": "Building space power together",
+    "body": "[Sponsored] Space power is a shared undertaking, and the decisive edge belongs to the team that builds it together.",
+    "why": "",
+    "sectors": [
+      "space"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Breaking Defense",
+      "u": "https://breakingdefense.com/2026/12/building-space-power-together/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-09T00:28:53.591Z",
+    "orgs": []
   },
   {
     "id": "u-20261207-blue-origin-raises-more-than-10-billion-in-first-o",
