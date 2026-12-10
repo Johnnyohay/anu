@@ -1,5 +1,126 @@
 [
  {
+  "id": "h-20261209-social-housing-momentum-grows-california-makes-ano",
+  "d": "2026-12-09",
+  "title": "Social housing momentum grows, California makes another run",
+  "body": "Newsom vetoed a 2023 version over budget concerns, while a state social housing study is due by Dec. 31",
+  "topics": [],
+  "states": [
+   "CA"
+  ],
+  "src": {
+   "t": "HousingWire",
+   "u": "https://www.housingwire.com/articles/social-housing-momentum-california/",
+   "q": "news"
+  }
+ },
+ {
+  "id": "h-20261209-a-1-listing-sounds-cheap-until-you-see-what-gets-c",
+  "d": "2026-12-09",
+  "title": "A 1% listing sounds cheap, until you see what gets cut",
+  "body": "Coaching script explains how discounts come from negotiation strength or marketing spend, not from thin air",
+  "topics": [
+   "inventory"
+  ],
+  "states": [],
+  "src": {
+   "t": "HousingWire",
+   "u": "https://www.housingwire.com/articles/low-commission-real-costs/",
+   "q": "news"
+  }
+ },
+ {
+  "id": "h-20261209-higher-rates-continue-to-hit-housing-but-the-bleed",
+  "d": "2026-12-09",
+  "title": "Higher rates continue to hit housing, but the bleeding has stopped for now",
+  "body": "Rates jumped, prompting existing home sales to drop fast in November",
+  "topics": [
+   "rates",
+   "sales"
+  ],
+  "states": [],
+  "src": {
+   "t": "HousingWire",
+   "u": "https://www.housingwire.com/articles/mortgage-rates-existing-home-sales/",
+   "q": "news"
+  }
+ },
+ {
+  "id": "h-20261209-fed-raises-rates-with-mortgage-costs-expected-to-s",
+  "d": "2026-12-09",
+  "title": "Fed raises rates with mortgage costs expected to stay above 7%",
+  "body": "Hot inflation and a softening labor market point to at least two more hikes in 2027",
+  "topics": [
+   "rates"
+  ],
+  "states": [],
+  "src": {
+   "t": "HousingWire",
+   "u": "https://www.housingwire.com/articles/fed-rate-hike-keeps-mortgage-rates-elevated/",
+   "q": "news"
+  }
+ },
+ {
+  "id": "h-20261209-aarp-says-top-senior-friendly-communities-are-stru",
+  "d": "2026-12-09",
+  "title": "AARP says top senior-friendly communities are struggling with housing costs, access",
+  "body": "HousingWire Data uncovered a trend of muted demand signals across these 100 markets",
+  "topics": [],
+  "states": [],
+  "src": {
+   "t": "HousingWire",
+   "u": "https://www.housingwire.com/articles/top-livability-high-housing-costs/",
+   "q": "news"
+  }
+ },
+ {
+  "id": "h-20261209-existing-home-sales-slid-again-in-november-here-is",
+  "d": "2026-12-09",
+  "title": "Existing home sales slid again in November, here is what NAR data shows",
+  "body": "Sales fell to a 3.49 million annual rate, the lowest since July 2010, while inventory rose 4.2% year over year",
+  "topics": [
+   "rates",
+   "inventory",
+   "sales"
+  ],
+  "states": [],
+  "src": {
+   "t": "HousingWire",
+   "u": "https://www.housingwire.com/articles/existing-home-sales-november-fall/",
+   "q": "news"
+  }
+ },
+ {
+  "id": "h-20261209-2027-could-be-the-best-time-to-start-investing-in-",
+  "d": "2026-12-09",
+  "title": "2027 Could Be the Best Time to Start Investing in Real Estate (in Years)",
+  "body": "This could be the best time to start investing in real estate in years. Some investors got caught buying overpriced or poorly leveraged properties over the past few years. Now [ ]",
+  "topics": [
+   "investing"
+  ],
+  "states": [],
+  "src": {
+   "t": "BiggerPockets",
+   "u": "https://www.biggerpockets.com/blog/real-estate-1367",
+   "q": "news"
+  }
+ },
+ {
+  "id": "h-20261209-how-to-become-a-millionaire-through-real-estate-st",
+  "d": "2026-12-09",
+  "title": "How to Become a Millionaire Through Real Estate (Starting with One Rental)",
+  "body": "Think you need dozens of rentals to become a millionaire through real estate? You don’t! Even one rental property is quietly building your wealth in six different ways, all at [ ]",
+  "topics": [
+   "rents"
+  ],
+  "states": [],
+  "src": {
+   "t": "BiggerPockets",
+   "u": "https://www.biggerpockets.com/blog/rookie-807",
+   "q": "news"
+  }
+ },
+ {
   "id": "h-20261208-toll-brothers-outlook-for-2027-points-to-choppy-de",
   "d": "2026-12-08",
   "title": "Toll Brothers outlook for 2027 points to choppy demand",
