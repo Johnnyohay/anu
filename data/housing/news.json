@@ -1,5 +1,139 @@
 [
  {
+  "id": "h-20261211-household-real-estate-value-climbed-to-record-high",
+  "d": "2026-12-11",
+  "title": "Household Real Estate Value Climbed to Record High in 2026Q3",
+  "body": "In the third quarter of 2026, the Federal Reserve's Flow of Funds data revealed that the total value of owner-occupied real estate climbed to a record of $49.8 trillion.",
+  "topics": [
+   "rates"
+  ],
+  "states": [],
+  "src": {
+   "t": "Realtor.com Research",
+   "u": "https://www.realtor.com/research/changes-in-value-of-household-real-estate-q3-2026/",
+   "q": "research"
+  }
+ },
+ {
+  "id": "h-20261210-younger-homebuyers-are-piling-into-smaller-markets",
+  "d": "2026-12-10",
+  "title": "Younger homebuyers are piling into smaller markets like Baton Rouge, Omaha",
+  "body": "Mortgage Research Network identified metros where under-25 buyers are prevalent, with HousingWire Data offering context on current market conditions",
+  "topics": [
+   "sales"
+  ],
+  "states": [
+   "NE",
+   "LA"
+  ],
+  "src": {
+   "t": "HousingWire",
+   "u": "https://www.housingwire.com/articles/baton-rouge-under-25-homebuyers/",
+   "q": "news"
+  }
+ },
+ {
+  "id": "h-20261210-hayden-homes-donations-include-funding-for-skilled",
+  "d": "2026-12-10",
+  "title": "Hayden Homes donations include funding for skilled trades training",
+  "body": "The donations, made to two dozen-plus nonprofits, will fund housing, food security and skilled-trades training",
+  "topics": [],
+  "states": [],
+  "src": {
+   "t": "HousingWire",
+   "u": "https://www.housingwire.com/articles/hayden-homes-donations-nonprofits/",
+   "q": "news"
+  }
+ },
+ {
+  "id": "h-20261210-bank-regulators-finalize-basel-iii-capital-rules-r",
+  "d": "2026-12-10",
+  "title": "Bank regulators finalize Basel III capital rules, reshape incentives for mortgages",
+  "body": "Final rule cuts capital reserves by tens of billions while revising mortgage and MSR risk weights",
+  "topics": [
+   "policy"
+  ],
+  "states": [],
+  "src": {
+   "t": "HousingWire",
+   "u": "https://www.housingwire.com/articles/regulators-capital-rules-mortgages/",
+   "q": "news"
+  }
+ },
+ {
+  "id": "h-20261210-as-gen-x-retirement-savings-fall-short-home-equity",
+  "d": "2026-12-10",
+  "title": "As Gen X retirement savings fall short, home equity can offer a lifeline",
+  "body": "Only 17% of Gen X survey respondents say they are saving enough, while 75% cite rising costs as a barrier",
+  "topics": [],
+  "states": [],
+  "src": {
+   "t": "HousingWire",
+   "u": "https://www.housingwire.com/articles/gen-x-retirement-savings-gap/",
+   "q": "news"
+  }
+ },
+ {
+  "id": "h-20261210-crosscountry-mortgage-launches-easy-activate-heloc",
+  "d": "2026-12-10",
+  "title": "CrossCountry Mortgage launches Easy Activate HELOC program",
+  "body": "Easy Activate uses first-mortgage documentation and requires a $25,000 initial draw",
+  "topics": [],
+  "states": [],
+  "src": {
+   "t": "HousingWire",
+   "u": "https://www.housingwire.com/articles/crosscountry-easy-activate-heloc/",
+   "q": "news"
+  }
+ },
+ {
+  "id": "h-20261210-mortgage-rates-up-now-over-a-full-percentage-point",
+  "d": "2026-12-10",
+  "title": "Mortgage Rates Up, Now Over a Full Percentage Point Higher than a Year Ago",
+  "body": "The Freddie Mac 30-year fixed mortgage rate rose 2 basis points this week to 7.23% as the see-saw action of the 10-year Treasury yield spent much of the relevant period for today’s readout in an upswing.",
+  "topics": [
+   "rates",
+   "policy"
+  ],
+  "states": [],
+  "src": {
+   "t": "Realtor.com Research",
+   "u": "https://www.realtor.com/research/freddie-mac-mortgage-rates-december-10-2026/",
+   "q": "research"
+  }
+ },
+ {
+  "id": "h-20261210-november-2026-cpi-inflation-is-hot-housing-market-",
+  "d": "2026-12-10",
+  "title": "November 2026 CPI: Inflation is Hot, Housing Market is Not",
+  "body": "Inflation is hot, the housing market is not. Our take on what November's CPI means for the Fed, mortgage rates, and housing heading into 2027.",
+  "topics": [
+   "rates"
+  ],
+  "states": [],
+  "src": {
+   "t": "Realtor.com Research",
+   "u": "https://www.realtor.com/research/cpi-inflation-november-2026/",
+   "q": "research"
+  }
+ },
+ {
+  "id": "h-20261210-weekly-housing-trends-u-s-market-update-week-endin",
+  "d": "2026-12-10",
+  "title": "Weekly Housing Trends: U.S. Market Update (Week Ending Dec. 5, 2026)",
+  "body": "Get the latest U.S. housing market trends, including inventory shifts, listing activity, prices, and buyer-seller dynamics, with fresh weekly data and insights.",
+  "topics": [
+   "inventory",
+   "sales"
+  ],
+  "states": [],
+  "src": {
+   "t": "Realtor.com Research",
+   "u": "https://www.realtor.com/research/weekly-housing-trends-view-data-week-december-5-2026/",
+   "q": "research"
+  }
+ },
+ {
   "id": "h-20261209-social-housing-momentum-grows-california-makes-ano",
   "d": "2026-12-09",
   "title": "Social housing momentum grows, California makes another run",
@@ -118,6 +252,36 @@
    "t": "BiggerPockets",
    "u": "https://www.biggerpockets.com/blog/rookie-807",
    "q": "news"
+  }
+ },
+ {
+  "id": "h-20261209-existing-home-sales-hit-new-16-year-low-as-prices-",
+  "d": "2026-12-09",
+  "title": "Existing Home Sales Hit New 16-year Low as Prices Slip",
+  "body": "Existing home sales fell 6.2% in November to 3.49M, the lowest pace in 16 years, as median prices slipped 0.1% and months supply rose to its highest level since 2015. Mortgage rates are easing, but limited upside is expected through 2027.",
+  "topics": [
+   "rates",
+   "inventory",
+   "sales"
+  ],
+  "states": [],
+  "src": {
+   "t": "Realtor.com Research",
+   "u": "https://www.realtor.com/research/existing-home-sales-november-2026/",
+   "q": "research"
+  }
+ },
+ {
+  "id": "h-20261209-top-housing-markets-for-2027",
+  "d": "2026-12-09",
+  "title": "Top Housing Markets for 2027",
+  "body": "Not every market will feel the same in 2026. In the year ahead, our forecast shows that some markets will likely see more homes sell and prices are expected to rise faster than in other areas.",
+  "topics": [],
+  "states": [],
+  "src": {
+   "t": "Realtor.com Research",
+   "u": "https://www.realtor.com/research/top-housing-markets-2027/",
+   "q": "research"
   }
  },
  {
