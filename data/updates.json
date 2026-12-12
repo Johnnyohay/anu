@@ -1,5 +1,76 @@
 [
   {
+    "id": "u-20261212-senate-averts-shutdown-passes-funding-stopgap-with",
+    "d": "2026-12-12",
+    "title": "Senate averts shutdown, passes funding stopgap with money for DoD AI, shipbuilding",
+    "body": "The vote capped off a dramatic week on Capitol Hill, where a government shutdown seemed unavoidable until Thursday, when Senate Majority Leader John Thune announced that the upper chamber would take up the House's bill.",
+    "why": "",
+    "sectors": [
+      "sea",
+      "policy",
+      "ai"
+    ],
+    "type": "Policy & budget",
+    "companies": [],
+    "src": {
+      "t": "Breaking Defense",
+      "u": "https://breakingdefense.com/2026/12/senate-averts-shutdown-passes-funding-stopgap-with-money-for-dod-ai-shipbuilding/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-12T06:52:33.833Z",
+    "orgs": [
+      "Senate",
+      "DoD AI",
+      "House"
+    ]
+  },
+  {
+    "id": "u-20261212-senate-passes-three-month-spending-bill-to-avert-s",
+    "d": "2026-12-12",
+    "title": "Senate Passes Three-Month Spending Bill to Avert Shutdown",
+    "body": "The Senate voted overwhelmingly to pass a short-term continuing resolution that will avert a government shutdown, about three hours before funding for federal agencies would have run out.",
+    "why": "",
+    "sectors": [
+      "policy"
+    ],
+    "type": "Policy & budget",
+    "companies": [],
+    "src": {
+      "t": "Air & Space Forces",
+      "u": "https://www.airandspaceforces.com/senate-passes-three-month-spending-bill-to-avert-shutdown/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-12T06:52:33.833Z",
+    "orgs": [
+      "Senate"
+    ]
+  },
+  {
+    "id": "u-20261212-uss-george-washington-returns-to-japan-after-nearl",
+    "d": "2026-12-12",
+    "title": "USS George Washington Returns to Japan After Nearly 7-month Patrol",
+    "body": "Aircraft from Carrier Airwing (CVW) 5, attached to Nimitz-class aircraft carrier USS George Washington (CVN-73), fly in formation in the South China Sea, Dec. 2, 2026. US Navy photo.",
+    "why": "",
+    "sectors": [
+      "sea",
+      "global"
+    ],
+    "type": "",
+    "companies": [
+      "George Washington"
+    ],
+    "src": {
+      "t": "USNI News",
+      "u": "https://news.usni.org/2026/12/11/uss-george-washington-returns-to-japan-after-nearly-7-month-patrol",
+      "q": "news"
+    },
+    "addedAt": "2026-12-12T06:52:33.833Z",
+    "orgs": [
+      "George Washington",
+      "US Navy"
+    ]
+  },
+  {
     "id": "u-20261211-bae-wins-10-year-3-85-billion-contract-to-sustain-",
     "d": "2026-12-11",
     "title": "BAE wins 10-year, £3.85 billion contract to sustain UK’s Typhoon fleet",
@@ -186,6 +257,1077 @@
     "addedAt": "2026-12-11T06:54:09.556Z",
     "orgs": [
       "U.S. Air Force"
+    ]
+  },
+  {
+    "id": "u-20261211-l3harris-books-500m-army-idiq-contract-for-wescam-",
+    "d": "2026-12-11",
+    "title": "L3Harris Books $500M Army IDIQ Contract for WESCAM Counter-Drone Sensors",
+    "body": "The JIATF 401 will field the L3Harris AI-enabled targeting systems to protect U.S. defense sites under the Domestic Shield initiative.",
+    "why": "",
+    "sectors": [
+      "cuas",
+      "primes",
+      "policy"
+    ],
+    "type": "Contract",
+    "companies": [
+      "L3Harris"
+    ],
+    "src": {
+      "t": "GovConWire",
+      "u": "https://www.govconwire.com/articles/l3harris-army-wescam-counter-uas-idiq-jiatf-401",
+      "q": "news"
+    },
+    "addedAt": "2026-12-12T06:52:33.833Z",
+    "orgs": [
+      "L3Harris Books",
+      "JIATF",
+      "Domestic"
+    ]
+  },
+  {
+    "id": "u-20261211-carnegie-robotics-wins-605-7m-deal-for-u-s-army-au",
+    "d": "2026-12-11",
+    "title": "Carnegie Robotics wins $605.7M deal for U.S. Army autonomous convoy trucks",
+    "body": "The U.S. Army has awarded Pittsburgh-based Carnegie Robotics a contract worth up to $605.7 million to produce and support the Autonomous Transport Vehicle System, the kit the service is fielding to let heavy logistics trucks drive themselves in convoys.",
+    "why": "",
+    "sectors": [
+      "policy"
+    ],
+    "type": "Contract",
+    "companies": [
+      "Carnegie Robotics",
+      "Autonomous Transport Vehicle"
+    ],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/carnegie-robotics-wins-605-7m-deal-for-u-s-army-autonomous-convoy-trucks/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-12T06:52:33.833Z",
+    "orgs": [
+      "Carnegie Robotics",
+      "U.S. Army",
+      "Autonomous Transport Vehicle"
+    ]
+  },
+  {
+    "id": "u-20261211-army-awards-carnegie-robotics-606m-to-develop-auto",
+    "d": "2026-12-11",
+    "title": "Army awards Carnegie Robotics $606M to develop autonomous logistics vehicles",
+    "body": "The contract marks the first production award for the Army's Autonomy Transport Vehicle System, which aims to reduce soldiers' exposure to threats and ease the manpower burden of moving supplies.",
+    "why": "",
+    "sectors": [
+      "policy"
+    ],
+    "type": "Contract",
+    "companies": [
+      "Carnegie Robotics"
+    ],
+    "src": {
+      "t": "Breaking Defense",
+      "u": "https://breakingdefense.com/2026/12/army-awards-carnegie-robotics-606m-to-develop-autonomous-logistics-vehicles/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-12T06:52:33.833Z",
+    "orgs": [
+      "Army",
+      "Carnegie Robotics"
+    ]
+  },
+  {
+    "id": "u-20261211-tec-masters-wins-200m-u-s-army-deal-to-test-how-fu",
+    "d": "2026-12-11",
+    "title": "Tec-Masters wins $200M U.S. Army deal to test how future forces fight",
+    "body": "The U.S. Army has awarded Huntsville, Alabama-based Tec-Masters Inc. a contract worth up to $200 million for current and future force concept experimentation, according to the U.S. Department of War's Dec. 10 contract announcement.",
+    "why": "",
+    "sectors": [
+      "policy"
+    ],
+    "type": "Contract",
+    "companies": [
+      "Tec-Masters Inc"
+    ],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/tec-masters-wins-200m-u-s-army-deal-to-test-how-future-forces-fight/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-12T06:52:33.833Z",
+    "orgs": [
+      "U.S. Army",
+      "Tec-Masters Inc",
+      "U.S. Department of War"
+    ]
+  },
+  {
+    "id": "u-20261211-canada-s-mq-9b-drone-program-adds-54-4m-in-u-s-sup",
+    "d": "2026-12-11",
+    "title": "Canada’s MQ-9B drone program adds $54.4M in U.S.-supplied hardware",
+    "body": "The U.S. Air Force has added $54.4 million to a General Atomics Aeronautical Systems contract for Canada's MQ-9B program, bringing the deal's cumulative face value to $155.8 million.",
+    "why": "General Atomics has $54.4 million on MQ-9B. A rival has to unseat that incumbent to win the next lot.",
+    "sectors": [
+      "air"
+    ],
+    "type": "",
+    "companies": [
+      "General Atomics"
+    ],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/canadas-mq-9b-drone-program-adds-54-4m-in-u-s-supplied-hardware/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-12T06:52:33.833Z",
+    "orgs": [
+      "U.S. Air Force",
+      "General Atomics Aeronautical Systems"
+    ]
+  },
+  {
+    "id": "u-20261211-dsa-acquires-systems-technologies-to-expand-advanc",
+    "d": "2026-12-11",
+    "title": "DSA Acquires Systems Technologies to Expand Advanced Tech, Engineering Capabilities",
+    "body": "The deal pairs DSA's AI, analytics and cybersecurity work with Systek's systems engineering, defense acquisition and C5ISR expertise.",
+    "why": "",
+    "sectors": [
+      "capital",
+      "cyber",
+      "ai"
+    ],
+    "type": "M&A & IPO",
+    "companies": [
+      "Systems Technologies",
+      "Advanced Tech"
+    ],
+    "src": {
+      "t": "GovConWire",
+      "u": "https://www.govconwire.com/articles/dsa-acquired-systems-technologies-systek",
+      "q": "news"
+    },
+    "addedAt": "2026-12-12T06:52:33.833Z",
+    "orgs": [
+      "DSA",
+      "Systems Technologies",
+      "Advanced Tech",
+      "Systek"
+    ]
+  },
+  {
+    "id": "u-20261211-carnegie-robotics-secures-606m-army-atv-s-contract",
+    "d": "2026-12-11",
+    "title": "Carnegie Robotics Secures $606M Army ATV-S Contract",
+    "body": "The Army's ATV-S supports convoy operations, waypoint navigation and remote vehicle control for tactical logistics missions.",
+    "why": "",
+    "sectors": [
+      "policy"
+    ],
+    "type": "Contract",
+    "companies": [],
+    "src": {
+      "t": "GovConWire",
+      "u": "https://www.govconwire.com/articles/carnegie-robotics-secures-army-atv-s-contract",
+      "q": "news"
+    },
+    "addedAt": "2026-12-12T06:52:33.833Z",
+    "orgs": [
+      "Army"
+    ]
+  },
+  {
+    "id": "u-20261211-rocket-lab-urges-fcc-to-approve-iridium-deal-detai",
+    "d": "2026-12-11",
+    "title": "Rocket Lab urges FCC to approve Iridium deal, details satellite upgrade plans",
+    "body": "In a letter to the FCC, Rocket Lab cites national security benefits of the acquisition and details plans to operate the Iridium network through a business called RL Space.",
+    "why": "",
+    "sectors": [
+      "space"
+    ],
+    "type": "",
+    "companies": [
+      "Rocket Lab",
+      "RL Space"
+    ],
+    "src": {
+      "t": "SpaceNews",
+      "u": "https://spacenews.com/rocket-lab-urges-fcc-to-approve-iridium-deal-details-satellite-upgrade-plans/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-12T06:52:33.833Z",
+    "orgs": [
+      "Rocket Lab",
+      "FCC",
+      "Iridium",
+      "RL Space"
+    ]
+  },
+  {
+    "id": "u-20261211-dhs-issues-24-awards-on-biometric-capture-device-g",
+    "d": "2026-12-11",
+    "title": "DHS Issues 24 Awards on Biometric Capture Device GWAC",
+    "body": "Awardees include Thales, Parsons, BigBear.ai Federal and Idemia, with multi-modal devices estimated at $258.3 million of the ceiling.",
+    "why": "",
+    "sectors": [
+      "ai"
+    ],
+    "type": "Contract",
+    "companies": [],
+    "src": {
+      "t": "GovConWire",
+      "u": "https://www.govconwire.com/articles/dhs-biometric-capture-device-gwac-awards",
+      "q": "news"
+    },
+    "addedAt": "2026-12-12T06:52:33.833Z",
+    "orgs": [
+      "DHS",
+      "Thales",
+      "Parsons"
+    ]
+  },
+  {
+    "id": "u-20261211-lockheed-demonstrates-drone-swarm-autonomy-guided-",
+    "d": "2026-12-11",
+    "title": "Lockheed demonstrates drone swarm autonomy, guided test of potential Stinger replacement",
+    "body": "Lockheed Martin on Thursday announced two tests aimed at both sides of the drone fight.",
+    "why": "",
+    "sectors": [
+      "air",
+      "primes"
+    ],
+    "type": "Tech milestone",
+    "companies": [
+      "Lockheed Martin"
+    ],
+    "src": {
+      "t": "Defense News",
+      "u": "https://www.defensenews.com/industry/techwatch/2026/12/11/lockheed-demonstrates-drone-swarm-autonomy-guided-test-of-potential-stinger-replacement/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-12T06:52:33.833Z",
+    "orgs": [
+      "Lockheed Martin"
+    ]
+  },
+  {
+    "id": "u-20261211-the-army-s-wheeled-fleet-needs-congress-s-help",
+    "d": "2026-12-11",
+    "title": "The Army’s wheeled fleet needs Congress’s help",
+    "body": "The Army must adapt its existing vehicles for an era of contested logistics while Congress provides the funding and flexibility to sustain them, John Ferrari argues.",
+    "why": "",
+    "sectors": [
+      "policy"
+    ],
+    "type": "Policy & budget",
+    "companies": [],
+    "src": {
+      "t": "Breaking Defense",
+      "u": "https://breakingdefense.com/2026/12/the-armys-wheeled-fleet-needs-congresss-help/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-12T06:52:33.833Z",
+    "orgs": [
+      "Army",
+      "Congress"
+    ]
+  },
+  {
+    "id": "u-20261211-congress-calls-for-new-ic-led-china-taiwan-warning",
+    "d": "2026-12-11",
+    "title": "Congress calls for new IC-led ‘China-Taiwan Warning Strategy’ as ‘Davidson Window’ nears its close",
+    "body": "Congress is proposing the creation of a new U.S. Intelligence Community-led task force that can centralize and streamline scattered early-warning data collection, analysis, and communication functions to flag escalating signs of potential Chinese military…",
+    "why": "",
+    "sectors": [
+      "policy"
+    ],
+    "type": "Policy & budget",
+    "companies": [],
+    "src": {
+      "t": "DefenseScoop",
+      "u": "https://defensescoop.com/2026/12/11/intelligence-community-china-taiwan-warning-strategy/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-12T06:52:33.833Z",
+    "orgs": [
+      "Congress"
+    ]
+  },
+  {
+    "id": "u-20261211-northrop-tests-new-missile-made-to-hit-mobile-air-",
+    "d": "2026-12-11",
+    "title": "Northrop tests new missile made to hit mobile air defenses",
+    "body": "Northrop Grumman and the U.S. Air Force have flight-tested the Stand-In Attack Weapon, a new air-to-ground missile being developed for the F-35A, in a developmental test that validated critical guidance, navigation and mission execution functions, the…",
+    "why": "",
+    "sectors": [
+      "strike",
+      "air",
+      "primes"
+    ],
+    "type": "",
+    "companies": [
+      "Northrop Grumman"
+    ],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/northrop-tests-new-missile-made-to-hit-mobile-air-defenses/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-12T06:52:33.833Z",
+    "orgs": [
+      "Northrop Grumman",
+      "U.S. Air Force"
+    ]
+  },
+  {
+    "id": "u-20261211-helsing-wins-first-u-s-production-deal-for-hx-2-st",
+    "d": "2026-12-11",
+    "title": "Helsing wins first U.S. production deal for HX-2 strike drones",
+    "body": "Helsing has won its first production contract from the U.S. Department of War for its HX-2 strike drone, and the first batches of the AI-enabled weapon, built at the German company's new factory in West Virginia, are headed to U.S.",
+    "why": "",
+    "sectors": [
+      "air",
+      "mfg"
+    ],
+    "type": "",
+    "companies": [
+      "Helsing"
+    ],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/helsing-wins-first-u-s-production-deal-for-hx-2-strike-drones/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-12T06:52:33.833Z",
+    "orgs": [
+      "Helsing",
+      "S. Department of War"
+    ]
+  },
+  {
+    "id": "u-20261211-2nd-infantry-division-expands-aerial-reconnaissanc",
+    "d": "2026-12-11",
+    "title": "2nd Infantry Division Expands Aerial Reconnaissance With New Drones",
+    "body": "Across the 2nd Infantry Division/Republic of Korea – United States Combined Division, next-generation drones are giving soldiers greater battlefield awareness before they put themselves in harm's way.",
+    "why": "",
+    "sectors": [
+      "air",
+      "sensing"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "U.S. Department of War",
+      "u": "https://www.war.gov/News/News-Stories/Article/Article/4673947/2nd-infantry-division-expands-aerial-reconnaissance-with-new-drones/",
+      "q": "primary"
+    },
+    "addedAt": "2026-12-12T06:52:33.833Z",
+    "orgs": [
+      "Infantry Division",
+      "Combined Division"
+    ]
+  },
+  {
+    "id": "u-20261211-portuguese-army-fires-rapidranger-air-defense-for-",
+    "d": "2026-12-11",
+    "title": "Portuguese Army fires RapidRanger air defense for the first time",
+    "body": "The Portuguese Army fired its new Thales RapidRanger air defense system with live missiles for the first time in Portugal this week, and the first missile hit its target, the service said.",
+    "why": "",
+    "sectors": [
+      "missiledef",
+      "strike",
+      "policy"
+    ],
+    "type": "Tech milestone",
+    "companies": [],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/portuguese-army-fires-rapidranger-air-defense-for-the-first-time/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-12T06:52:33.833Z",
+    "orgs": [
+      "Portuguese Army"
+    ]
+  },
+  {
+    "id": "u-20261211-from-orbit-to-operations-turning-space-intelligenc",
+    "d": "2026-12-11",
+    "title": "From orbit to operations: Turning space intelligence into actionable insights",
+    "body": "Join us 12/17 for a live webinar examining how the military and intelligence community are connecting space-based sensing and intelligence collection to operational requirements and the needs of the warfighter.",
+    "why": "",
+    "sectors": [
+      "space"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Breaking Defense",
+      "u": "https://breakingdefense.com/2026/12/from-orbit-to-operations-turning-space-intelligence-into-actionable-insights/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-12T06:52:33.833Z",
+    "orgs": []
+  },
+  {
+    "id": "u-20261211-space-force-leaders-say-ties-with-canada-closest-a",
+    "d": "2026-12-11",
+    "title": "Space Force leaders say ties with Canada, closest allies remain strong despite political turmoil",
+    "body": "Space Force leaders say ties with Canada, closest allies remain strong despite political turmoil.",
+    "why": "",
+    "sectors": [
+      "space"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Breaking Defense",
+      "u": "https://breakingdefense.com/2026/12/space-force-leaders-say-ties-with-canada-closest-allies-remain-strong-despite-political-turmoil/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-12T06:52:33.833Z",
+    "orgs": [
+      "Space Force"
+    ]
+  },
+  {
+    "id": "u-20261211-space-force-standing-up-new-acquisition-shop-for-g",
+    "d": "2026-12-11",
+    "title": "Space Force standing up new acquisition shop for global orbital cargo delivery network",
+    "body": "The new acquisition program is aimed at creating a mature space logistics network, Maj. Gen. Stephen Purdy said.",
+    "why": "",
+    "sectors": [
+      "space"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Breaking Defense",
+      "u": "https://breakingdefense.com/2026/12/space-force-standing-up-new-acquisition-shop-for-global-orbital-cargo-delivery-network/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-12T06:52:33.833Z",
+    "orgs": [
+      "Space Force"
+    ]
+  },
+  {
+    "id": "u-20261211-national-academies-report-comes-out-against-establ",
+    "d": "2026-12-11",
+    "title": "National Academies report comes out against establishing a new cyber-focused military service",
+    "body": "A committee of subject matter experts organized by the National Academies of Sciences, Engineering, and Medicine has weighed in on the Cyber Force debate, recommending in a new report released Friday against the creation of a new military service focused on…",
+    "why": "",
+    "sectors": [
+      "cyber"
+    ],
+    "type": "",
+    "companies": [
+      "Cyber Force"
+    ],
+    "src": {
+      "t": "DefenseScoop",
+      "u": "https://defensescoop.com/2026/12/11/national-academies-report-cyber-force-models/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-12T06:52:33.833Z",
+    "orgs": [
+      "National Academies of Sciences, Engineering,",
+      "Medicine",
+      "Cyber Force"
+    ]
+  },
+  {
+    "id": "u-20261211-adversary-drone-cooperation-expands-amid-new-highe",
+    "d": "2026-12-11",
+    "title": "Adversary drone cooperation expands amid new, higher casualty numbers",
+    "body": "The consequences of growing adversary drone capabilities are proving worse than previously understood. New reporting reveals that at least 43 U.S. service members were wounded in the March 1 drone strike in Kuwait that also killed six U.S. service members.",
+    "why": "",
+    "sectors": [
+      "air"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defense News",
+      "u": "https://www.defensenews.com/opinion/2026/12/11/adversary-drone-cooperation-expands-amid-new-higher-casualty-numbers/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-12T06:52:33.833Z",
+    "orgs": []
+  },
+  {
+    "id": "u-20261211-german-parliament-approves-3-billion-in-military-p",
+    "d": "2026-12-11",
+    "title": "German parliament approves €3 billion in military purchases, mostly Patriot missiles",
+    "body": "VIENNA — Germany's parliamentary budget committee cleared several military procurement and development proposals this week, led by a purchase of additional Patriot air defense interceptors to help replenish stocks after Germany sent missiles to Ukraine.",
+    "why": "",
+    "sectors": [
+      "missiledef",
+      "strike",
+      "policy",
+      "global"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defense News",
+      "u": "https://www.defensenews.com/global/europe/2026/12/11/german-parliament-approves-e3-billion-in-military-purchases-mostly-patriot-missiles/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-12T06:52:33.833Z",
+    "orgs": [
+      "VIENNA"
+    ]
+  },
+  {
+    "id": "u-20261211-replacing-trump-class-battleships-with-destroyers-",
+    "d": "2026-12-11",
+    "title": "Replacing Trump-class battleships with destroyers would save $66 billion: CBO",
+    "body": "The U.S. Navy could buy three next-generation destroyers for the price of one Trump-class battleship, congressional budget analysts said Thursday.",
+    "why": "",
+    "sectors": [
+      "policy"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defense News",
+      "u": "https://www.defensenews.com/naval/2026/12/11/replacing-trump-class-battleships-with-destroyers-would-save-66-billion-cbo/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-12T06:52:33.833Z",
+    "orgs": [
+      "U.S. Navy"
+    ]
+  },
+  {
+    "id": "u-20261211-estonia-selects-csg-to-build-nation-s-explosives-p",
+    "d": "2026-12-11",
+    "title": "Estonia selects CSG to build nation’s explosives plant",
+    "body": "WARSAW, Poland — Prague-based CSG has teamed up with the Estonian government to build the first RDX production facility in the Baltics, with construction work set to begin next spring.",
+    "why": "",
+    "sectors": [
+      "global"
+    ],
+    "type": "Contract",
+    "companies": [],
+    "src": {
+      "t": "Defense News",
+      "u": "https://www.defensenews.com/global/europe/2026/12/11/estonia-selects-csg-to-build-nations-explosives-plant/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-12T06:52:33.833Z",
+    "orgs": [
+      "CSG"
+    ]
+  },
+  {
+    "id": "u-20261211-saudi-arabia-is-sweeping-everything-off-the-artill",
+    "d": "2026-12-11",
+    "title": "Saudi Arabia Is “Sweeping Everything” Off The Artillery Shell Marketplace, Ukrainian Arms Maker Warns",
+    "body": "Saudi Arabia's hunt for artillery ammunition is eating into a global supply chain that Ukraine depends on, according to the head of one Ukrainian arms maker.",
+    "why": "",
+    "sectors": [
+      "strike",
+      "mfg",
+      "global"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "The War Zone",
+      "u": "https://www.twz.com/news-features/saudi-arabia-is-sweeping-everything-off-the-artillery-shell-marketplace-ukrainian-arms-maker-warns",
+      "q": "news"
+    },
+    "addedAt": "2026-12-12T06:52:33.833Z",
+    "orgs": []
+  },
+  {
+    "id": "u-20261211-ohio-subs-e-6b-jets-move-to-new-navy-fleet-focused",
+    "d": "2026-12-11",
+    "title": "Ohio Subs, E-6B Jets Move To New Navy Fleet Focused Entirely On Nuclear Deterrence",
+    "body": "For the first time in nearly a decade, the U.S. Navy has created a new numbered fleet .",
+    "why": "",
+    "sectors": [
+      "sea"
+    ],
+    "type": "",
+    "companies": [
+      "Ohio Subs"
+    ],
+    "src": {
+      "t": "The War Zone",
+      "u": "https://www.twz.com/sea/ohio-subs-e-6b-jets-move-to-new-navy-fleet-focused-entirely-on-nuclear-deterrence",
+      "q": "news"
+    },
+    "addedAt": "2026-12-12T06:52:33.833Z",
+    "orgs": [
+      "Ohio Subs",
+      "U.S. Navy"
+    ]
+  },
+  {
+    "id": "u-20261211-spacecom-developing-ops-plan-based-on-new-on-orbit",
+    "d": "2026-12-11",
+    "title": "SPACECOM Developing Ops Plan Based on New On-Orbit Space Weapons",
+    "body": "ORLANDO, Fla. —In September, the Space Force acknowledged it has on-orbit space weapons. Now, U.S. Space Command has revealed a team crafting new war plans based on those and other weapons.",
+    "why": "",
+    "sectors": [
+      "space"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Air & Space Forces",
+      "u": "https://www.airandspaceforces.com/spacecom-developing-ops-plan-based-on-new-on-orbit-space-weapons/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-12T06:52:33.833Z",
+    "orgs": [
+      "Space Force",
+      "U.S. Space Command"
+    ]
+  },
+  {
+    "id": "u-20261211-pla-showcases-new-hypersonic-ballistic-missiles-at",
+    "d": "2026-12-11",
+    "title": "PLA Showcases New Hypersonic, Ballistic Missiles at Chinese Air Show",
+    "body": "A Chinese Air Force bomber equipped with air-launched ASBMs arrives at Zhuhai Air Show 2026 on Dec. 2, 2026. PLA photo.",
+    "why": "",
+    "sectors": [
+      "strike",
+      "air",
+      "adversary"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "USNI News",
+      "u": "https://news.usni.org/2026/12/11/pla-showcases-new-hypersonic-ballistic-missiles-at-chinese-air-show",
+      "q": "news"
+    },
+    "addedAt": "2026-12-12T06:52:33.833Z",
+    "orgs": [
+      "PLA",
+      "Chinese Air Force"
+    ]
+  },
+  {
+    "id": "u-20261211-what-comes-next-for-the-space-development-agency",
+    "d": "2026-12-11",
+    "title": "What comes next for the Space Development Agency",
+    "body": "In this episode of Space Minds at Spacepower in Orlando, SpaceNews' Mike Gruss sits down with GP Sandhoo, the director of the Space Development Agency and the U.S. Space Force [ ].",
+    "why": "",
+    "sectors": [
+      "space"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "SpaceNews",
+      "u": "https://spacenews.com/what-comes-next-for-the-space-development-agency/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-12T06:52:33.833Z",
+    "orgs": [
+      "Spacepower",
+      "SpaceNews",
+      "S. Space Force"
+    ]
+  },
+  {
+    "id": "u-20261211-astroscale-expands-in-france-exits-israel-as-debri",
+    "d": "2026-12-11",
+    "title": "Astroscale expands in France, exits Israel as debris removal market evolves",
+    "body": "ATLANTA – Astroscale is opening a new cleanroom in France, sold its Israeli entity and has its eyes on Germany amid changes in government funding for debris removal and satellite servicing missions.",
+    "why": "",
+    "sectors": [
+      "global",
+      "space"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "SpaceNews",
+      "u": "https://spacenews.com/astroscale-expands-in-france-exits-israel-as-debris-removal-market-evolves/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-12T06:52:33.833Z",
+    "orgs": [
+      "ATLANTA",
+      "Astroscale"
+    ]
+  },
+  {
+    "id": "u-20261211-space-policy-workshop-flags-concerns-with-nasa-ove",
+    "d": "2026-12-11",
+    "title": "Space policy workshop flags concerns with NASA oversight",
+    "body": "BOULDER, Colorado — NASA needs to do more to determine how well America's space investments translate into scientific discoveries, space policy experts said during a recent workshop here.",
+    "why": "",
+    "sectors": [
+      "space"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "SpaceNews",
+      "u": "https://spacenews.com/space-policy-workshop-flags-concerns-with-nasa-oversight/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-12T06:52:33.833Z",
+    "orgs": [
+      "NASA"
+    ]
+  },
+  {
+    "id": "u-20261211-more-than-a-space-program-the-citizens-mandate-in-",
+    "d": "2026-12-11",
+    "title": "More than a space program: the citizens’ mandate in pursuit of a European future",
+    "body": "On Dec. 15 in Rome, Europe's space ministers will meet for ESA's Intermediate Ministerial Meeting (IMM). On paper, it is a midterm checkpoint on another space program. In reality it is not a meeting about space. It is a test of European identity.",
+    "why": "",
+    "sectors": [
+      "global",
+      "space"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "SpaceNews",
+      "u": "https://spacenews.com/more-than-a-space-program-the-citizens-mandate-in-pursuit-of-a-european-future/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-12T06:52:33.833Z",
+    "orgs": [
+      "ESA"
+    ]
+  },
+  {
+    "id": "u-20261211-in-the-new-space-race-speed-matters-more-than-swap",
+    "d": "2026-12-11",
+    "title": "In the new space race, speed matters more than SWaP",
+    "body": "Satellites are beautiful feats of engineering. They bring together different engineering disciplines to build systems that must survive launch and operate in the vacuum of space, with little opportunity for repair.",
+    "why": "",
+    "sectors": [
+      "space"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "SpaceNews",
+      "u": "https://spacenews.com/in-the-new-space-race-speed-matters-more-than-swap/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-12T06:52:33.833Z",
+    "orgs": []
+  },
+  {
+    "id": "u-20261211-the-autonomous-battlefield-ai-drones-robotics-the-",
+    "d": "2026-12-11",
+    "title": "The Autonomous Battlefield: AI, Drones, Robotics the New Architecture of Warfare",
+    "body": "Brooks Consulting President Chuck Brooks, a GovCon Expert, explains why AI-driven autonomous warfare depends on cybersecurity.",
+    "why": "",
+    "sectors": [
+      "air",
+      "ai",
+      "cyber"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "GovConWire",
+      "u": "https://www.govconwire.com/articles/chuck-brooks-autonomous-warfare-ai-drones-cybersecurity-military-innovation",
+      "q": "news"
+    },
+    "addedAt": "2026-12-12T06:52:33.833Z",
+    "orgs": [
+      "Brooks"
+    ]
+  },
+  {
+    "id": "u-20261211-pentagon-has-approved-classified-version-of-long-a",
+    "d": "2026-12-11",
+    "title": "Pentagon has approved classified version of long-awaited cyber strategy, sources say",
+    "body": "A classified version of the Pentagon's long-awaited cybersecurity strategy received approval in recent weeks, according to a former defense official and a second source familiar with the matter.",
+    "why": "",
+    "sectors": [
+      "cyber",
+      "policy"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defense One",
+      "u": "https://www.defenseone.com/policy/2026/12/pentagon-cyber-strategy/417752/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-12T06:52:33.833Z",
+    "orgs": [
+      "Pentagon"
+    ]
+  },
+  {
+    "id": "u-20261211-france-tests-voice-recognition-ai-on-mirage-2000-f",
+    "d": "2026-12-11",
+    "title": "France tests voice-recognition AI on Mirage 2000 fighter",
+    "body": "A French Mirage 2000 fighter has flown with an artificial intelligence program that listens to tactical instructions, transcribes them in real time and pulls out the keywords, as France's defense procurement agency moves to lighten the workload of pilots who…",
+    "why": "",
+    "sectors": [
+      "ai",
+      "air"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/france-tests-voice-recognition-ai-on-mirage-2000-fighter/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-12T06:52:33.833Z",
+    "orgs": []
+  },
+  {
+    "id": "u-20261211-france-flies-drone-on-missile-style-thermal-batter",
+    "d": "2026-12-11",
+    "title": "France flies drone on missile-style thermal battery",
+    "body": "France's defense procurement agency has flown a drone powered by a thermal battery, the single-use power source normally found inside missiles and space rockets, instead of the lithium-ion batteries that power almost every small military drone today.",
+    "why": "",
+    "sectors": [
+      "air",
+      "strike",
+      "space",
+      "energy"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/france-flies-drone-on-missile-style-thermal-battery/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-12T06:52:33.833Z",
+    "orgs": []
+  },
+  {
+    "id": "u-20261211-over-20-companies-demoed-ew-manpacks-for-army-in-s",
+    "d": "2026-12-11",
+    "title": "Over 20 companies demoed EW manpacks for Army in start of rolling evaluations: Official",
+    "body": "While there aren't hard plans to replace the current TLS Manpack solution, the Army is testing the waters to see what else might exist in industry.",
+    "why": "",
+    "sectors": [
+      "ew",
+      "policy"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Breaking Defense",
+      "u": "https://breakingdefense.com/2026/12/over-20-companies-demoed-ew-manpacks-for-army-in-start-of-rolling-evaluations-official/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-12T06:52:33.833Z",
+    "orgs": [
+      "Army"
+    ]
+  },
+  {
+    "id": "u-20261211-army-taps-oshkosh-defense-to-build-autonomous-vehi",
+    "d": "2026-12-11",
+    "title": "Army taps Oshkosh Defense to build autonomous vehicle platform for CAML-medium launcher",
+    "body": "The autonomous mobility platform is the part of the CAML that controls the self-driving, optionally crewed base and the munitions pallet of the platform.",
+    "why": "",
+    "sectors": [
+      "strike",
+      "policy"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Breaking Defense",
+      "u": "https://breakingdefense.com/2026/12/army-taps-oshkosh-defense-to-build-autonomous-vehicle-platform-for-caml-medium-launcher/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-12T06:52:33.833Z",
+    "orgs": [
+      "Army"
+    ]
+  },
+  {
+    "id": "u-20261211-congressional-authorizers-shield-mq-9-reaper-from-",
+    "d": "2026-12-11",
+    "title": "Congressional authorizers shield MQ-9 Reaper from cuts amid MMA advancement",
+    "body": "Congressional authorizers have moved to shield Air Force MQ-9 Reaper inventories from further slips as the service advances the Group 5 drone's replacement, the Massed Modular Aircraft program.",
+    "why": "",
+    "sectors": [
+      "air"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "DefenseScoop",
+      "u": "https://defensescoop.com/2026/12/11/congress-ndaa-mq-9-reaper-mma-drone-programs/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-12T06:52:33.833Z",
+    "orgs": [
+      "Air Force"
+    ]
+  },
+  {
+    "id": "u-20261211-italy-weighs-sovereignty-fallout-of-iceye-s-bid-fo",
+    "d": "2026-12-11",
+    "title": "Italy weighs sovereignty fallout of Iceye’s bid for Avio; Leonardo to up its stake",
+    "body": "ROME — Italy's state-controlled defense giant Leonardo has announced plans to increase its stake in Italian missile fuel and space firm Avio following moves by a Finnish firm to buy out the company .",
+    "why": "",
+    "sectors": [
+      "strike",
+      "space"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defense News",
+      "u": "https://www.defensenews.com/industry/2026/12/11/italy-weighs-sovereignty-fallout-of-iceyes-bid-for-avio-leonardo-to-up-its-stake/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-12T06:52:33.833Z",
+    "orgs": [
+      "Iceye",
+      "Leonardo",
+      "ROME",
+      "Avio"
+    ]
+  },
+  {
+    "id": "u-20261211-china-showcases-hardened-aircraft-shelter-designed",
+    "d": "2026-12-11",
+    "title": "China Showcases Hardened Aircraft Shelter Designed To Protect Against U.S. Bunker Busters",
+    "body": "A Chinese industrial concern is showing off a model of a hardened aircraft shelter design constructed using layers of reinforced concrete and solid steel at the biennial Zhuhai Airshow.",
+    "why": "",
+    "sectors": [
+      "adversary",
+      "air"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "The War Zone",
+      "u": "https://www.twz.com/news-features/china-showcases-hardened-aircraft-shelter-designed-to-protect-against-u-s-bunker-busters",
+      "q": "news"
+    },
+    "addedAt": "2026-12-12T06:52:33.833Z",
+    "orgs": []
+  },
+  {
+    "id": "u-20261211-usni-news-western-pacific-pulse-dec-11-2026",
+    "d": "2026-12-11",
+    "title": "USNI News Western Pacific Pulse: Dec. 11, 2026",
+    "body": "The following is a summary of major ship movements and exercises in the Western Pacific over the last week.",
+    "why": "",
+    "sectors": [
+      "sea"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "USNI News",
+      "u": "https://news.usni.org/2026/12/11/usni-news-western-pacific-pulse-dec-11-2026",
+      "q": "news"
+    },
+    "addedAt": "2026-12-12T06:52:33.833Z",
+    "orgs": [
+      "USNI News Western Pacific"
+    ]
+  },
+  {
+    "id": "u-20261211-vantor-projects-2027-tipping-point-for-non-earth-i",
+    "d": "2026-12-11",
+    "title": "Vantor projects 2027 ‘tipping point’ for non-Earth imaging demand",
+    "body": "ORLANDO — Commercial imagery companies have spent decades capturing what's happening on Earth, whether it is foreign military installations, shipyards or conflict areas. Now, they are finding a new revenue stream by turning their cameras toward space.",
+    "why": "",
+    "sectors": [
+      "space",
+      "capital"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "SpaceNews",
+      "u": "https://spacenews.com/vantor-projects-2027-tipping-point-for-non-earth-imaging-demand/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-12T06:52:33.833Z",
+    "orgs": [
+      "Vantor",
+      "ORLANDO"
+    ]
+  },
+  {
+    "id": "u-20261211-raytheon-expands-massachusetts-plant-to-build-more",
+    "d": "2026-12-11",
+    "title": "Raytheon expands Massachusetts plant to build more LTAMDS",
+    "body": "Raytheon has finished a $53 million expansion of its plant in Andover, Massachusetts, adding about 2,100 square meters (23,000 square feet) of space to speed up production of the Lower Tier Air and Missile Defense Sensor, the radar that is replacing the one…",
+    "why": "",
+    "sectors": [
+      "sensing",
+      "missiledef",
+      "strike",
+      "primes"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/raytheon-expands-massachusetts-plant-to-build-more-ltamds/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-12T06:52:33.833Z",
+    "orgs": [
+      "Raytheon"
+    ]
+  },
+  {
+    "id": "u-20261211-latvia-s-new-drone-hunter-platoon-holds-first-live",
+    "d": "2026-12-11",
+    "title": "Latvia’s new drone-hunter platoon holds first live-fire drills",
+    "body": "Soldiers from a specialized interceptor-drone platoon of the Latvian National Guard carried out live-fire training against aerial targets this week at the National Armed Forces' Sēlija training area, using interceptor drones made in Latvia, the country's…",
+    "why": "",
+    "sectors": [
+      "cuas",
+      "air"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/latvias-new-drone-hunter-platoon-holds-first-live-fire-drills/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-12T06:52:33.833Z",
+    "orgs": [
+      "Latvian National Guard",
+      "National Armed Forces"
+    ]
+  },
+  {
+    "id": "u-20261211-from-factory-floor-to-front-line-super-intelligenc",
+    "d": "2026-12-11",
+    "title": "From factory floor to front line: Super Intelligence scales when it’s trusted and secure",
+    "body": "[Sponsored] Warfighter trust, data quality, and compute limits define whether SI becomes operational.",
+    "why": "",
+    "sectors": [
+      "mfg"
+    ],
+    "type": "",
+    "companies": [
+      "Super Intelligence"
+    ],
+    "src": {
+      "t": "Breaking Defense",
+      "u": "https://breakingdefense.com/2026/12/from-factory-floor-to-front-line-super-intelligence-scales-when-its-trusted-and-secure/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-12T06:52:33.833Z",
+    "orgs": [
+      "Super Intelligence"
     ]
   },
   {
