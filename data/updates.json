@@ -71,6 +71,182 @@
     ]
   },
   {
+    "id": "u-20261212-northrop-grumman-gets-86-9m-for-columbia-dreadnoug",
+    "d": "2026-12-12",
+    "title": "Northrop Grumman gets $86.9M for Columbia, Dreadnought missile launchers",
+    "body": "The U.S. Navy has awarded Northrop Grumman $86.9 million to keep building missile launcher hardware for the U.S. Columbia-class and British Dreadnought-class ballistic missile submarines, with work running through Jan. 8, 2032.",
+    "why": "",
+    "sectors": [
+      "strike",
+      "primes"
+    ],
+    "type": "Contract",
+    "companies": [
+      "Northrop Grumman"
+    ],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/northrop-grumman-gets-86-9m-for-columbia-dreadnought-missile-launchers/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-13T05:28:05.638Z",
+    "orgs": [
+      "Northrop Grumman",
+      "U.S. Navy"
+    ]
+  },
+  {
+    "id": "u-20261212-u-s-army-awards-university-of-kansas-27-8m-for-mim",
+    "d": "2026-12-12",
+    "title": "U.S. Army awards University of Kansas $27.8M for MIMO radar research",
+    "body": "The U.S. Army has awarded the University of Kansas Center for Research a contract worth up to $27.8 million for fundamental research and development services supporting electromagnetic spectrum sensing, direction finding and multiple-input, multiple-output…",
+    "why": "",
+    "sectors": [
+      "sensing",
+      "policy"
+    ],
+    "type": "Contract",
+    "companies": [],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/u-s-army-awards-university-of-kansas-27-8m-for-mimo-radar-research/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-13T05:28:05.638Z",
+    "orgs": [
+      "U.S. Army",
+      "University of Kansas Center for Research"
+    ]
+  },
+  {
+    "id": "u-20261212-u-s-army-awards-d-fend-200-million-for-drone-hijac",
+    "d": "2026-12-12",
+    "title": "U.S. Army awards D-Fend $200 million for drone-hijacking defense tech",
+    "body": "The U.S. Army has awarded D-Fend Solutions a contract worth up to $200 million for its radio-frequency cyber takeover counter-drone technology, which seizes control of hostile drones and lands them rather than jamming or shooting them down.",
+    "why": "",
+    "sectors": [
+      "cuas",
+      "ew",
+      "air",
+      "cyber"
+    ],
+    "type": "Contract",
+    "companies": [
+      "D-Fend Solutions"
+    ],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/u-s-army-awards-d-fend-200-million-for-drone-hijacking-defense-tech/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-13T05:28:05.638Z",
+    "orgs": [
+      "U.S. Army",
+      "D-Fend Solutions"
+    ]
+  },
+  {
+    "id": "u-20261212-nasa-and-northrop-to-develop-sls-kick-stage",
+    "d": "2026-12-12",
+    "title": "NASA and Northrop to develop SLS kick stage",
+    "body": "NASA and Northrop Grumman will develop a kick stage for the Space Launch System to enable future Orion missions to enter a low orbit around the moon.",
+    "why": "",
+    "sectors": [
+      "space",
+      "primes"
+    ],
+    "type": "",
+    "companies": [
+      "Northrop Grumman",
+      "Space Launch"
+    ],
+    "src": {
+      "t": "SpaceNews",
+      "u": "https://spacenews.com/nasa-and-northrop-to-develop-sls-kick-stage/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-13T05:28:05.638Z",
+    "orgs": [
+      "NASA",
+      "Northrop Grumman",
+      "Space Launch",
+      "Orion"
+    ]
+  },
+  {
+    "id": "u-20261212-golden-dome-funding-request-left-out-of-shutdown-d",
+    "d": "2026-12-12",
+    "title": "Golden Dome funding request left out of shutdown deal",
+    "body": "The stopgap bill keeps the Pentagon funded through March 19 but leaves major Space Force investments dependent on existing appropriations and an unresolved fiscal 2027 budget.",
+    "why": "",
+    "sectors": [
+      "missiledef",
+      "policy",
+      "space"
+    ],
+    "type": "",
+    "companies": [
+      "Golden Dome"
+    ],
+    "src": {
+      "t": "SpaceNews",
+      "u": "https://spacenews.com/golden-dome-funding-request-left-out-of-shutdown-deal/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-13T05:28:05.638Z",
+    "orgs": [
+      "Golden Dome",
+      "Pentagon",
+      "Space Force"
+    ]
+  },
+  {
+    "id": "u-20261212-kosovo-buys-its-first-air-defense-missile-system-f",
+    "d": "2026-12-12",
+    "title": "Kosovo buys its first air defense missile system from the U.S.",
+    "body": "Kosovo has signed a contract with American company MSI Defense Solutions for the EAGLS X air defense system, giving the Kosovo Security Force its first missile-based air defense capability, Defense Minister Ejup Maqedonci announced on Saturday.",
+    "why": "",
+    "sectors": [
+      "missiledef",
+      "strike"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/kosovo-buys-its-first-air-defense-missile-system-from-the-u-s/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-13T05:28:05.638Z",
+    "orgs": [
+      "MSI Defense Solutions",
+      "Kosovo Security Force"
+    ]
+  },
+  {
+    "id": "u-20261212-stopgap-spending-bill-frees-up-gateway-funding-for",
+    "d": "2026-12-12",
+    "title": "Stopgap spending bill frees up Gateway funding for other exploration programs",
+    "body": "A stopgap funding bill approved by Congress to keep the federal government operating does not give NASA any new funding but does free up money previously allocated for the Gateway.",
+    "why": "",
+    "sectors": [
+      "policy"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "SpaceNews",
+      "u": "https://spacenews.com/stopgap-spending-bill-frees-up-gateway-funding-for-other-exploration-programs/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-13T05:28:05.638Z",
+    "orgs": [
+      "Gateway",
+      "Congress",
+      "NASA"
+    ]
+  },
+  {
     "id": "u-20261211-bae-wins-10-year-3-85-billion-contract-to-sustain-",
     "d": "2026-12-11",
     "title": "BAE wins 10-year, £3.85 billion contract to sustain UK’s Typhoon fleet",
