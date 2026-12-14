@@ -1,5 +1,269 @@
 [
   {
+    "id": "u-20261214-blue-flag-exercise-marks-50-years-of-command-and-c",
+    "d": "2026-12-14",
+    "title": "Blue Flag Exercise Marks 50 Years of Command and Control Training",
+    "body": "HURLBURT FIELD, Fla. —The Air Force's premier command-and-control training event, Blue Flag, marks 50 years of preparing commanders for operational-level warfighting this month.",
+    "why": "",
+    "sectors": [
+      "ai",
+      "air"
+    ],
+    "type": "",
+    "companies": [
+      "Blue Flag"
+    ],
+    "src": {
+      "t": "Air & Space Forces",
+      "u": "https://www.airandspaceforces.com/air-force-blue-flag-exercise-50-years/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-14T04:45:05.504Z",
+    "orgs": [
+      "Blue Flag",
+      "Air Force"
+    ]
+  },
+  {
+    "id": "u-20261213-u-s-marines-train-with-rogue-1-kamikaze-drone-in-c",
+    "d": "2026-12-13",
+    "title": "U.S. Marines train with Rogue 1 kamikaze drone in California",
+    "body": "U.S. Marines from Fox Company, 2nd Battalion, 1st Marines trained with the Rogue 1 loitering munition on Dec. 9 at Marine Corps Base Camp Pendleton, California, during the 1st Marine Division's Exercise Steel Knight 26, according to the Marine Corps.",
+    "why": "",
+    "sectors": [
+      "air",
+      "strike"
+    ],
+    "type": "",
+    "companies": [
+      "Fox Company"
+    ],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/u-s-marines-train-with-rogue-1-kamikaze-drone-in-california/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-14T04:45:05.504Z",
+    "orgs": [
+      "Fox Company",
+      "Marine Corps"
+    ]
+  },
+  {
+    "id": "u-20261213-british-startup-s-undersea-autonomy-software-wins-",
+    "d": "2026-12-13",
+    "title": "British startup’s undersea autonomy software wins NATO spot",
+    "body": "British subsea defense startup Ray Systems has been picked for NATO's 2027 Defence Innovation Accelerator for the North Atlantic cohort, where it will work to extend its NelsonOS autonomy software beyond the underwater vehicle it now runs on, the company said…",
+    "why": "",
+    "sectors": [
+      "sea",
+      "global",
+      "ai"
+    ],
+    "type": "",
+    "companies": [
+      "Ray Systems"
+    ],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/british-startups-undersea-autonomy-software-wins-nato-spot/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-14T04:45:05.504Z",
+    "orgs": [
+      "NATO",
+      "Ray Systems"
+    ]
+  },
+  {
+    "id": "u-20261213-u-s-air-force-airlift-from-ramstein-to-middle-east",
+    "d": "2026-12-13",
+    "title": "U.S. Air Force airlift from Ramstein to Middle East continues",
+    "body": "Six U.S. Air Force heavy cargo aircraft, five Boeing C-17A Globemaster IIIs and a Lockheed C-5M Super Galaxy, were tracked on Sunday flying between American bases in Europe and the Middle East, with five of them departing from Ramstein Air Base in Germany,…",
+    "why": "",
+    "sectors": [
+      "air",
+      "primes",
+      "global"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/u-s-air-force-airlift-from-ramstein-to-middle-east-continues/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-14T04:45:05.504Z",
+    "orgs": [
+      "U.S. Air Force"
+    ]
+  },
+  {
+    "id": "u-20261213-u-s-marines-test-3d-printed-drones-they-built-them",
+    "d": "2026-12-13",
+    "title": "U.S. Marines test 3D-printed drones they built themselves",
+    "body": "U.S. Marines printed, assembled and flew a small drone during a timed demonstration at Marine Corps Base Camp Pendleton, California, on Dec. 9, as part of the 1st Marine Division's Exercise Steel Knight 26, according to the Marine Corps. Sgt.",
+    "why": "",
+    "sectors": [
+      "air"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/u-s-marines-test-3d-printed-drones-they-built-themselves/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-14T04:45:05.504Z",
+    "orgs": [
+      "U.S. Marines",
+      "Marine Corps"
+    ]
+  },
+  {
+    "id": "u-20261213-u-s-air-force-fighter-drones-join-their-first-big-",
+    "d": "2026-12-13",
+    "title": "U.S. Air Force fighter drones join their first big exercise",
+    "body": "The U.S. Air Force's YFQ-42A Vengeance drone wingman flew alongside crewed F-16 fighters during the Emerald Flag test event in Florida this week, with Air Force Secretary Troy Meink riding in one of the F-16s to watch it operate, the service said.",
+    "why": "",
+    "sectors": [
+      "air"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/u-s-air-force-fighter-drones-join-their-first-big-exercise/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-14T04:45:05.504Z",
+    "orgs": [
+      "U.S. Air Force"
+    ]
+  },
+  {
+    "id": "u-20261213-u-s-army-tests-kit-that-turns-old-black-hawks-into",
+    "d": "2026-12-13",
+    "title": "U.S. Army tests kit that turns old Black Hawks into drones",
+    "body": "A U.S. Army UH-60L Black Hawk fitted with an autonomy kit took off, flew low over hilly terrain, checked an unprepared field for hazards and landed during a two-hour mission at Redstone Army Airfield in Huntsville, Alabama, in November, all without a pilot…",
+    "why": "",
+    "sectors": [
+      "air",
+      "policy"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/u-s-army-tests-kit-that-turns-old-black-hawks-into-drones/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-14T04:45:05.504Z",
+    "orgs": [
+      "U.S. Army"
+    ]
+  },
+  {
+    "id": "u-20261213-german-pilots-begin-f-35-training-flights-in-arkan",
+    "d": "2026-12-13",
+    "title": "German pilots begin F-35 training flights in Arkansas",
+    "body": "German pilots flew their country's own F-35A Lightning II fighters for the first time on Dec. 9, taking off from Ebbing Air National Guard Base in Fort Smith, Arkansas, where the U.S.",
+    "why": "",
+    "sectors": [
+      "air"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/german-pilots-begin-f-35-training-flights-in-arkansas/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-14T04:45:05.504Z",
+    "orgs": []
+  },
+  {
+    "id": "u-20261213-kazakhstan-signs-the-artemis-accords",
+    "d": "2026-12-13",
+    "title": "Kazakhstan signs the Artemis Accords",
+    "body": "Kazakhstan, the former Soviet republic that is home to the spaceport used for Russian missions to the International Space Station, is the latest nation to sign the U.S.-led Artemis Accords.",
+    "why": "",
+    "sectors": [
+      "space"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "SpaceNews",
+      "u": "https://spacenews.com/kazakhstan-signs-the-artemis-accords/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-14T04:45:05.504Z",
+    "orgs": []
+  },
+  {
+    "id": "u-20261213-record-russian-airlift-hits-kaliningrad-days-after",
+    "d": "2026-12-13",
+    "title": "Record Russian airlift hits Kaliningrad days after Putin’s vow",
+    "body": "Russian military transport aircraft landed in Kaliningrad at a pace not seen in more than a year and a half of tracking this week, with at least 16 Il-76 and An-124 arrivals recorded between Dec.",
+    "why": "",
+    "sectors": [
+      "adversary"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/record-russian-airlift-hits-kaliningrad-days-after-putins-vow/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-14T04:45:05.504Z",
+    "orgs": []
+  },
+  {
+    "id": "u-20261213-france-denied-u-s-spy-plane-flight-near-nuclear-su",
+    "d": "2026-12-13",
+    "title": "France denied U.S. spy plane flight near nuclear sub base",
+    "body": "A U.S. Air Force RC-135W Rivet Joint spy plane flew an unusual U-turn off the coast of France on Saturday, circling over the Atlantic near the home of France's nuclear-armed submarines before abandoning its planned route and flying the long way around the…",
+    "why": "",
+    "sectors": [
+      "air"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/france-denied-u-s-spy-plane-flight-near-nuclear-sub-base/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-14T04:45:05.504Z",
+    "orgs": [
+      "Air Force"
+    ]
+  },
+  {
+    "id": "u-20261213-u-s-navy-yard-trains-australians-to-repair-nuclear",
+    "d": "2026-12-13",
+    "title": "U.S. Navy yard trains Australians to repair nuclear subs",
+    "body": "More than 200 workers from Australian shipbuilder ASC are training at Pearl Harbor Naval Shipyard in Hawaii on U.S.",
+    "why": "",
+    "sectors": [
+      "sea"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/u-s-navy-yard-trains-australians-to-repair-nuclear-subs/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-14T04:45:05.504Z",
+    "orgs": [
+      "U.S. Navy",
+      "ASC"
+    ]
+  },
+  {
     "id": "u-20261212-senate-averts-shutdown-passes-funding-stopgap-with",
     "d": "2026-12-12",
     "title": "Senate averts shutdown, passes funding stopgap with money for DoD AI, shipbuilding",
