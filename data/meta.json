@@ -69,40 +69,16 @@
       ]
     }
   ],
-  "collectedAt": "2026-12-14T04:45:05.504Z",
+  "collectedAt": "2026-12-15T11:05:40.649Z",
   "feedHealth": {
-    "checkedAt": "2026-12-14T04:45:05.504Z",
+    "checkedAt": "2026-12-15T11:05:40.649Z",
     "flags": [
-      {
-        "name": "DefenseScoop",
-        "flag": "stale: newest item 2026-12-11 is more than 2 days old"
-      },
-      {
-        "name": "The War Zone",
-        "flag": "stale: newest item 2026-12-11 is more than 2 days old"
-      },
-      {
-        "name": "Defense News",
-        "flag": "stale: newest item 2026-12-11 is more than 2 days old"
-      },
-      {
-        "name": "GovConWire",
-        "flag": "stale: newest item 2026-12-11 is more than 2 days old"
-      },
-      {
-        "name": "Defense One",
-        "flag": "stale: newest item 2026-12-11 is more than 2 days old"
-      },
       {
         "name": "ExecutiveGov",
         "flag": "0 items for 14 straight runs (HTTP 403)"
-      },
-      {
-        "name": "U.S. Department of War",
-        "flag": "stale: newest item 2026-12-11 is more than 2 days old"
       }
     ]
   },
-  "week": "574 stories since 2026-11-30, led by drones (123), space (120), budget and policy (60).",
-  "weekAsOf": "2026-12-14"
+  "week": "575 stories since 2026-12-01, led by drones (124), space (122), budget and policy (58).",
+  "weekAsOf": "2026-12-15"
 }

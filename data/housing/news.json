@@ -1,5 +1,167 @@
 [
  {
+  "id": "h-20261215-the-contradiction-tax-why-ai-alone-cannot-fix-mort",
+  "d": "2026-12-15",
+  "title": "The Contradiction Tax: Why AI alone cannot fix mortgage lending",
+  "body": "Redesigning mortgage operations is necessary; establishing which financial facts can be relied upon is essential",
+  "topics": [
+   "policy"
+  ],
+  "states": [],
+  "src": {
+   "t": "HousingWire",
+   "u": "https://www.housingwire.com/articles/contradiction-tax-ai-mortgage-costs/",
+   "q": "news"
+  }
+ },
+ {
+  "id": "h-20261215-what-investors-and-realtors-still-get-wrong-about-",
+  "d": "2026-12-15",
+  "title": "What investors and realtors still get wrong about DSCR qualification in 2026",
+  "body": "Rates near 7.21% and insurance and HOA hurdles can flip DSCR deals, even with strong rent comps",
+  "topics": [
+   "rates",
+   "rents",
+   "investing",
+   "policy"
+  ],
+  "states": [],
+  "src": {
+   "t": "HousingWire",
+   "u": "https://www.housingwire.com/articles/dscr-qualification-myths-2026/",
+   "q": "news"
+  }
+ },
+ {
+  "id": "h-20261214-why-my-home-communities-is-expanding-despite-a-sun",
+  "d": "2026-12-14",
+  "title": "Why My Home Communities is expanding despite a Sun Belt slump",
+  "body": "My Home Communities CEO Jacob Prather points to land opportunities and a deeper hiring pool amid a housing downturn",
+  "topics": [],
+  "states": [],
+  "src": {
+   "t": "HousingWire",
+   "u": "https://www.housingwire.com/articles/why-my-home-communities-is-expanding-despite-a-sun-belt-slump/",
+   "q": "news"
+  }
+ },
+ {
+  "id": "h-20261214-geneva-financial-merges-with-premier-mortgage-reso",
+  "d": "2026-12-14",
+  "title": "Geneva Financial merges with Premier Mortgage Resources, keeps brand intact",
+  "body": "Deal creates larger employee-owned retail mortgage platform",
+  "topics": [],
+  "states": [],
+  "src": {
+   "t": "HousingWire",
+   "u": "https://www.housingwire.com/articles/premier-mortgage-resources-merger-geneva-financial/",
+   "q": "news"
+  }
+ },
+ {
+  "id": "h-20261214-how-apartment-owners-can-fend-off-a-debt-cliff-add",
+  "d": "2026-12-14",
+  "title": "How apartment owners can fend off a ‘debt cliff:’ Add more equity",
+  "body": "Most maturing apartment loans can refinance, but some deals need fresh equity as higher rates persist",
+  "topics": [
+   "rates",
+   "rents"
+  ],
+  "states": [],
+  "src": {
+   "t": "HousingWire",
+   "u": "https://www.housingwire.com/articles/apartment-debt-cliff/",
+   "q": "news"
+  }
+ },
+ {
+  "id": "h-20261214-hometap-s-new-api-expands-access-to-home-equity-in",
+  "d": "2026-12-14",
+  "title": "Hometap’s new API expands access to home equity investments",
+  "body": "The integration passes intake data by API and comes as Hometap reports a homeowner pre-qualifies every 3 minutes",
+  "topics": [],
+  "states": [],
+  "src": {
+   "t": "HousingWire",
+   "u": "https://www.housingwire.com/articles/hometap-api-home-equity-investments/",
+   "q": "news"
+  }
+ },
+ {
+  "id": "h-20261214-second-lien-home-equity-withdrawals-hit-highest-le",
+  "d": "2026-12-14",
+  "title": "Second-lien home equity withdrawals hit highest level since 2007",
+  "body": "Second liens reached $31.1 billion in Q3, with HELOCs and home equity loans making up 56% of withdrawals",
+  "topics": [],
+  "states": [],
+  "src": {
+   "t": "HousingWire",
+   "u": "https://www.housingwire.com/articles/second-lien-withdrawals-2007/",
+   "q": "news"
+  }
+ },
+ {
+  "id": "h-20261214-video-december-14-2026-economic-and-housing-market",
+  "d": "2026-12-14",
+  "title": "Video: December 14, 2026, Economic and Housing Market Outlook",
+  "body": "The December 14, 2026 Weekly Housing Outlook video gives you the info you need to know to navigate the housing market as a homebuyer, home seller, renter, or industry professional.",
+  "topics": [
+   "sales"
+  ],
+  "states": [],
+  "src": {
+   "t": "Realtor.com Research",
+   "u": "https://www.realtor.com/research/video-economic-and-housing-market-update-december-14-2026/",
+   "q": "research"
+  }
+ },
+ {
+  "id": "h-20261214-november-2026-rental-report-higher-minimum-wages-h",
+  "d": "2026-12-14",
+  "title": "November 2026 Rental Report: Higher minimum wages help, but don’t close the affordability gap",
+  "body": "In November 2026, the median asking rent rose 0.2% year over year, the second consecutive annual increase after more than three years of declines.",
+  "topics": [
+   "rents"
+  ],
+  "states": [],
+  "src": {
+   "t": "Realtor.com Research",
+   "u": "https://www.realtor.com/research/november-2026-rent/",
+   "q": "research"
+  }
+ },
+ {
+  "id": "h-20261214-he-bought-his-first-rental-at-18-now-he-has-9-unit",
+  "d": "2026-12-14",
+  "title": "He Bought His First Rental at 18. Now He Has 9 Units (4 Properties)",
+  "body": "Think you’re too young to buy your first rental? Tyrell Hulshof sold his pickup truck at 18 and used the money to buy a $125,000 property while he was still [ ]",
+  "topics": [
+   "rents"
+  ],
+  "states": [],
+  "src": {
+   "t": "BiggerPockets",
+   "u": "https://www.biggerpockets.com/blog/rookie-809",
+   "q": "news"
+  }
+ },
+ {
+  "id": "h-20261214-68-rental-units-in-just-4-years-starting-with-almo",
+  "d": "2026-12-14",
+  "title": "68 Rental Units in Just 4 Years, Starting with Almost No Money Experience",
+  "body": "At just 23 years old, Conner Kinney has already built a rental portfolio of 68 units and counting. But just four years ago, he was a college dropout with no [ ]",
+  "topics": [
+   "rents",
+   "investing"
+  ],
+  "states": [],
+  "src": {
+   "t": "BiggerPockets",
+   "u": "https://www.biggerpockets.com/blog/real-estate-1369",
+   "q": "news"
+  }
+ },
+ {
   "id": "h-20261213-why-your-2027-business-plan-needs-more-granular-ho",
   "d": "2026-12-13",
   "title": "Why your 2027 business plan needs more granular housing data",
@@ -7364,129 +7526,6 @@
   "src": {
    "t": "BiggerPockets",
    "u": "https://www.biggerpockets.com/blog/i-timed-every-hour-i-spent-chasing-rent-heres-what-automating-it-actually-saved",
-   "q": "news"
-  }
- },
- {
-  "id": "h-20260925-new-home-sales-back-in-the-range-after-uncommonly-",
-  "d": "2026-09-25",
-  "title": "New Home Sales Back in The Range After Uncommonly Big Bounce",
-  "body": "The new home market returned to the longer-term range last month, with sales seeing their 4th biggest rebound in 4 years.",
-  "topics": [
-   "sales",
-   "construction"
-  ],
-  "states": [],
-  "src": {
-   "t": "Mortgage News Daily",
-   "u": "https://www.mortgagenewsdaily.com/news/09252026-new-home-sales",
-   "q": "news"
-  }
- },
- {
-  "id": "h-20260925-refi-demand-logically-lower-while-purchases-grind-",
-  "d": "2026-09-25",
-  "title": "Refi Demand Logically Lower While Purchases Grind Sideways",
-  "body": "Mortgage demand remained subdued last week as the 30-year fixed rate climbed above 7%. The Mortgage Bankers Association (MBA) reported a 1.5% decline in total mortgage application volume for the week ending September 18, following a 4.1% drop the week before.",
-  "topics": [
-   "rates"
-  ],
-  "states": [],
-  "src": {
-   "t": "Mortgage News Daily",
-   "u": "https://www.mortgagenewsdaily.com/news/09252026-mortgage-applications-mba",
-   "q": "news"
-  }
- },
- {
-  "id": "h-20260918-pending-sales-rebound-slightly-as-regional-results",
-  "d": "2026-09-18",
-  "title": "Pending Sales Rebound Slightly as Regional Results Diverge",
-  "body": "Pending home sales edged higher in August as gains in the South and West offset declines in the Northeast and Midwest.",
-  "topics": [
-   "sales"
-  ],
-  "states": [],
-  "src": {
-   "t": "Mortgage News Daily",
-   "u": "https://www.mortgagenewsdaily.com/news/09182026-pending-home-sales",
-   "q": "news"
-  }
- },
- {
-  "id": "h-20260918-more-mixed-results-in-residential-construction-rep",
-  "d": "2026-09-18",
-  "title": "More Mixed Results in Residential Construction Report",
-  "body": "Residential construction was mixed in August as housing starts recovered in the single-family sector, while building permits declined from July levels and completions fell sharply.",
-  "topics": [
-   "construction"
-  ],
-  "states": [],
-  "src": {
-   "t": "Mortgage News Daily",
-   "u": "https://www.mortgagenewsdaily.com/news/09182026-new-residential-construction-housing-starts-b",
-   "q": "news"
-  }
- },
- {
-  "id": "h-20260918-labor-land-and-rising-costs-push-builder-confidenc",
-  "d": "2026-09-18",
-  "title": "Labor, Land, and Rising Costs Push Builder Confidence to 3 Year Lows",
-  "body": "Builder sentiment took a meaningful step backward in September, with higher mortgage rates, rising construction costs and worsening labor shortages weighing on the market for newly built homes.",
-  "topics": [
-   "rates",
-   "construction"
-  ],
-  "states": [],
-  "src": {
-   "t": "Mortgage News Daily",
-   "u": "https://www.mortgagenewsdaily.com/news/09182026-builder-confidence-nahb-hmi",
-   "q": "news"
-  }
- },
- {
-  "id": "h-20260918-refi-demand-falls-but-still-higher-than-early-2025",
-  "d": "2026-09-18",
-  "title": "Refi Demand Falls, But Still Higher Than Early 2025 Levels",
-  "body": "Mortgage application activity weakened again last week, with higher mortgage rates weighing on both purchase and refinance demand.",
-  "topics": [
-   "rates"
-  ],
-  "states": [],
-  "src": {
-   "t": "Mortgage News Daily",
-   "u": "https://www.mortgagenewsdaily.com/news/09182026-mortgage-applications-mba",
-   "q": "news"
-  }
- },
- {
-  "id": "h-20260911-existing-home-sales-dip-below-4-million-as-invento",
-  "d": "2026-09-11",
-  "title": "Existing Home Sales Dip Below 4 Million as Inventory Builds",
-  "body": "Existing-home sales slipped in August, falling below the 4 million annualized pace for the first time since June 2025, while a sharp increase in inventory gave buyers more options and pushed the supply of homes to its highest level in more than a decade.",
-  "topics": [
-   "inventory",
-   "sales"
-  ],
-  "states": [],
-  "src": {
-   "t": "Mortgage News Daily",
-   "u": "https://www.mortgagenewsdaily.com/news/09112026-existing-home-sales-nar-inventory-prices-appr",
-   "q": "news"
-  }
- },
- {
-  "id": "h-20260911-refi-demand-declining-even-before-most-recent-rate",
-  "d": "2026-09-11",
-  "title": "Refi Demand Declining Even Before Most Recent Rate Spike",
-  "body": "Mortgage application activity pulled back last week, with a sharp decline in refinancing more than offsetting relatively stable purchase demand as mortgage rates moved higher.",
-  "topics": [
-   "rates"
-  ],
-  "states": [],
-  "src": {
-   "t": "Mortgage News Daily",
-   "u": "https://www.mortgagenewsdaily.com/news/09112026-mortgage-applications-mba",
    "q": "news"
   }
  }

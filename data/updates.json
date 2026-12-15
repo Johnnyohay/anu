@@ -1,5 +1,259 @@
 [
   {
+    "id": "u-20261215-four-european-nations-order-patriot-interceptors-w",
+    "d": "2026-12-15",
+    "title": "Four European nations order Patriot interceptors worth $2.6 billion made in Bavaria",
+    "body": "VIENNA — The NATO Support and Procurement Agency has awarded COMLOG, a German-based joint venture of Raytheon and MBDA Deutschland, a €2.42 billion ($2.6 billion) contract to produce Patriot GEM-T interceptors for Germany, the Netherlands, Spain and Sweden,…",
+    "why": "MBDA Deutschland has $2.6B on GEM-T. A rival has to unseat that incumbent to win the next lot.",
+    "sectors": [
+      "missiledef",
+      "global",
+      "primes"
+    ],
+    "type": "",
+    "companies": [
+      "MBDA Deutschland"
+    ],
+    "src": {
+      "t": "Defense News",
+      "u": "https://www.defensenews.com/global/europe/2026/12/15/four-european-nations-order-patriot-interceptors-worth-2-6-billion-made-in-bavaria/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-15T11:05:40.649Z",
+    "orgs": [
+      "NATO Support",
+      "Procurement Agency",
+      "COMLOG",
+      "Raytheon",
+      "MBDA Deutschland"
+    ]
+  },
+  {
+    "id": "u-20261215-lockheed-hands-u-s-army-one-300-kilowatt-valkyrie-",
+    "d": "2026-12-15",
+    "title": "Lockheed hands U.S. Army one 300-kilowatt Valkyrie laser prototype",
+    "body": "Lockheed Martin says it has delivered its 300-kilowatt Valkyrie laser weapon prototype to the U.S. Army, handing over one of the most powerful lasers built for the American military months after the service decided it would not put the system into service.",
+    "why": "",
+    "sectors": [
+      "cuas",
+      "primes",
+      "policy"
+    ],
+    "type": "Tech milestone",
+    "companies": [
+      "Lockheed Martin"
+    ],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/lockheed-hands-u-s-army-one-300-kilowatt-valkyrie-laser-prototype/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-15T11:05:40.649Z",
+    "orgs": [
+      "U.S. Army",
+      "Lockheed Martin"
+    ]
+  },
+  {
+    "id": "u-20261215-trump-says-turkey-made-a-deal-to-get-rid-of-russia",
+    "d": "2026-12-15",
+    "title": "Trump says Turkey made a deal to get rid of Russian S-400 missile defenses",
+    "body": "DORAL, Florida — President Donald Trump said on Monday that Turkey has made a deal to get rid of its Russian S-400 missile defenses that paves the way for the possible and long-anticipated U.S. sale of F-35 fighter jets to Ankara.",
+    "why": "",
+    "sectors": [
+      "strike",
+      "air",
+      "adversary"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defense News",
+      "u": "https://www.defensenews.com/air/2026/12/15/trump-says-turkey-made-a-deal-to-get-rid-of-russian-s-400-missile-defenses/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-15T11:05:40.649Z",
+    "orgs": []
+  },
+  {
+    "id": "u-20261215-sentinel-icbm-after-major-cost-breach-ready-for-bi",
+    "d": "2026-12-15",
+    "title": "Sentinel ICBM, After Major Cost Breach, Ready for Big Year Ahead",
+    "body": "The Air Force's next intercontinental ballistic missile is set to reach a major—and long-awaited—milestone in 2027 with the first test launch of the LGM-35A Sentinel.",
+    "why": "",
+    "sectors": [
+      "strike",
+      "air"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Air & Space Forces",
+      "u": "https://www.airandspaceforces.com/sentinel-icbm-after-major-cost-breach-ready-for-big-year-ahead/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-15T11:05:40.649Z",
+    "orgs": [
+      "Air Force"
+    ]
+  },
+  {
+    "id": "u-20261215-russia-gets-fourth-batch-of-su-34-fighter-bombers-",
+    "d": "2026-12-15",
+    "title": "Russia gets fourth batch of Su-34 fighter-bombers this year",
+    "body": "Russia's United Aircraft Corporation has handed another batch of Su-34 fighter-bombers to the Russian Aerospace Forces, the fourth delivery of the twin-seat strike jets that the state defense conglomerate Rostec has announced this year, though the company…",
+    "why": "",
+    "sectors": [
+      "adversary"
+    ],
+    "type": "",
+    "companies": [
+      "United Aircraft Corporation"
+    ],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/russia-gets-fourth-batch-of-su-34-fighter-bombers-this-year/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-15T11:05:40.649Z",
+    "orgs": [
+      "United Aircraft Corporation",
+      "Russian Aerospace Forces"
+    ]
+  },
+  {
+    "id": "u-20261215-south-korea-gets-its-first-embraer-c-390-cargo-pla",
+    "d": "2026-12-15",
+    "title": "South Korea gets its first Embraer C-390 cargo plane",
+    "body": "South Korea's air force has received its first Embraer C-390 Millennium, a Brazilian-built transport plane that can carry 26 tons of cargo, making the country the first operator of the aircraft in East Asia, the manufacturer said Monday at a delivery ceremony…",
+    "why": "",
+    "sectors": [
+      "global",
+      "air",
+      "mfg"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/south-korea-gets-its-first-embraer-c-390-cargo-plane/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-15T11:05:40.649Z",
+    "orgs": []
+  },
+  {
+    "id": "u-20261215-aeon-to-integrate-zeus-missiles-on-mv-20-uncrewed-",
+    "d": "2026-12-15",
+    "title": "Aeon to integrate Zeus missiles on MV-20 uncrewed boats",
+    "body": "Small uncrewed boats built by Lyntris will carry racks of Aeon's Zeus guided missiles under an order from the U.S. Department of War, the Texas missile maker said, after test firings from the MV-20 vessel that both companies described as successful.",
+    "why": "",
+    "sectors": [
+      "strike"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/aeon-to-integrate-zeus-missiles-on-mv-20-uncrewed-boats/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-15T11:05:40.649Z",
+    "orgs": [
+      "U.S. Department of War"
+    ]
+  },
+  {
+    "id": "u-20261215-china-ships-more-weapons-to-mali-from-howitzers-to",
+    "d": "2026-12-15",
+    "title": "China ships more weapons to Mali, from howitzers to air defense",
+    "body": "Mali's armed forces have received another shipment of Chinese weapons that includes short-range air defense systems, truck-mounted rocket launchers, self-propelled howitzers and armored personnel carriers, according to an open-source intelligence account that…",
+    "why": "",
+    "sectors": [
+      "missiledef",
+      "sea",
+      "adversary",
+      "ground"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/china-ships-more-weapons-to-mali-from-howitzers-to-air-defense/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-15T11:05:40.649Z",
+    "orgs": []
+  },
+  {
+    "id": "u-20261215-germany-austria-four-others-back-joint-cbrn-drone-",
+    "d": "2026-12-15",
+    "title": "Germany, Austria, four others back joint CBRN drone purchase",
+    "body": "Six European countries have agreed to work toward buying, together, a system that sends drones and ground robots into areas possibly contaminated by chemical, biological, radiological or nuclear agents so that soldiers can stay outside the danger zone,…",
+    "why": "",
+    "sectors": [
+      "air",
+      "global",
+      "ground"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/germany-austria-four-others-back-joint-cbrn-drone-purchase/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-15T11:05:40.649Z",
+    "orgs": [
+      "CBRN"
+    ]
+  },
+  {
+    "id": "u-20261215-vantor-to-provide-3d-terrain-data-for-nga-cocoms",
+    "d": "2026-12-15",
+    "title": "Vantor to provide 3D terrain data for NGA, COCOMs",
+    "body": "WASHINGTON — The National Geospatial-Intelligence Agency tapped space intelligence firm Vantor to provide 3D terrain data of areas of interest in the Caribbean, Asia and the Middle East, the company announced Dec. 15.",
+    "why": "",
+    "sectors": [
+      "space"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "SpaceNews",
+      "u": "https://spacenews.com/vantor-to-provide-3d-terrain-data-for-nga-cocoms/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-15T11:05:40.649Z",
+    "orgs": [
+      "Vantor",
+      "NGA",
+      "WASHINGTON",
+      "National Geospatial-Intelligence Agency"
+    ]
+  },
+  {
+    "id": "u-20261215-six-kc-135-tankers-leave-romania-for-mediterranean",
+    "d": "2026-12-15",
+    "title": "Six KC-135 tankers leave Romania for Mediterranean",
+    "body": "Six U.S. Air Force KC-135 Stratotanker refueling aircraft took off from Romania on Tuesday and flew south across the Balkans toward the eastern Mediterranean, according to data from the flight-tracking service Flightradar24 that an open-source aviation…",
+    "why": "",
+    "sectors": [
+      "air"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/six-kc-135-tankers-leave-romania-for-mediterranean/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-15T11:05:40.649Z",
+    "orgs": [
+      "U.S. Air Force"
+    ]
+  },
+  {
     "id": "u-20261214-blue-flag-exercise-marks-50-years-of-command-and-c",
     "d": "2026-12-14",
     "title": "Blue Flag Exercise Marks 50 Years of Command and Control Training",
@@ -23,6 +277,929 @@
       "Blue Flag",
       "Air Force"
     ]
+  },
+  {
+    "id": "u-20261214-bae-systems-lands-421m-air-force-iff-contract-for-",
+    "d": "2026-12-14",
+    "title": "BAE Systems Lands $421M Air Force IFF Contract for F-16s",
+    "body": "Work runs at Greenlawn, New York, through December 2037, with $22.5 million in fiscal 2027 aircraft procurement funds obligated.",
+    "why": "",
+    "sectors": [
+      "air",
+      "primes"
+    ],
+    "type": "Contract",
+    "companies": [
+      "BAE Systems"
+    ],
+    "src": {
+      "t": "GovConWire",
+      "u": "https://www.govconwire.com/articles/bae-systems-air-force-f-16-iff-contract",
+      "q": "news"
+    },
+    "addedAt": "2026-12-15T11:05:40.649Z",
+    "orgs": [
+      "BAE Systems"
+    ]
+  },
+  {
+    "id": "u-20261214-d-fend-solutions-wins-200m-jiatf-401-counter-drone",
+    "d": "2026-12-14",
+    "title": "D-Fend Solutions Wins $200M JIATF 401 Counter-Drone IDIQ Contract",
+    "body": "D-Fend Solutions will add radio frequency cyber-takeover drone defense to JIATF 401's marketplace under a firm-fixed-price award.",
+    "why": "",
+    "sectors": [
+      "cuas",
+      "air"
+    ],
+    "type": "Contract",
+    "companies": [
+      "D-Fend Solutions"
+    ],
+    "src": {
+      "t": "GovConWire",
+      "u": "https://www.govconwire.com/articles/d-fend-solutions-jiatf-401-counter-drone-idiq-contract",
+      "q": "news"
+    },
+    "addedAt": "2026-12-15T11:05:40.649Z",
+    "orgs": [
+      "D-Fend Solutions"
+    ]
+  },
+  {
+    "id": "u-20261214-planet-expands-european-footprint-with-new-militar",
+    "d": "2026-12-14",
+    "title": "Planet expands European footprint with new military contract",
+    "body": "WASHINGTON — Planet Labs' recent 450 million euro ($483 million) contract from an undisclosed European government customer will expand its operational footprint in Europe, the company said in its third quarter earnings report.",
+    "why": "",
+    "sectors": [
+      "global"
+    ],
+    "type": "Contract",
+    "companies": [
+      "Planet Labs"
+    ],
+    "src": {
+      "t": "SpaceNews",
+      "u": "https://spacenews.com/planet-expands-european-footprint-with-new-military-contract/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-15T11:05:40.649Z",
+    "orgs": [
+      "WASHINGTON",
+      "Planet Labs"
+    ]
+  },
+  {
+    "id": "u-20261214-one-stop-systems-buys-satellite-computing-firm-nov",
+    "d": "2026-12-14",
+    "title": "One Stop Systems buys satellite computing firm NOVI Space for $32 million",
+    "body": "The acquisition gives the defense computing firm OSS a foothold in the military space market.",
+    "why": "",
+    "sectors": [
+      "space"
+    ],
+    "type": "",
+    "companies": [
+      "One Stop Systems",
+      "NOVI Space"
+    ],
+    "src": {
+      "t": "SpaceNews",
+      "u": "https://spacenews.com/one-stop-systems-buys-satellite-computing-firm-novi-space-for-32-million/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-15T11:05:40.649Z",
+    "orgs": [
+      "One Stop Systems",
+      "NOVI Space",
+      "OSS"
+    ]
+  },
+  {
+    "id": "u-20261214-f-15-tasks-anduril-cca-drone-with-missile-live-fir",
+    "d": "2026-12-14",
+    "title": "F-15 tasks Anduril CCA drone with missile live fire in program first",
+    "body": "Last week an Anduril-built Collaborative Combat Aircraft for the first time fired an air-to-air missile at a live target after taking orders from a flanking F-15 hosting the Air Force's highest ranking officer.",
+    "why": "",
+    "sectors": [
+      "air",
+      "strike"
+    ],
+    "type": "",
+    "companies": [
+      "Anduril",
+      "Collaborative Combat Aircraft"
+    ],
+    "src": {
+      "t": "DefenseScoop",
+      "u": "https://defensescoop.com/2026/12/14/f-15-tasks-anduril-cca-drone-missile-live-fire-program-first/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-15T11:05:40.649Z",
+    "orgs": [
+      "CCA",
+      "Collaborative Combat Aircraft",
+      "Air Force"
+    ]
+  },
+  {
+    "id": "u-20261214-u-s-marine-corps-to-get-tyr-attack-drones-in-2027",
+    "d": "2026-12-14",
+    "title": "U.S. Marine Corps to get TYR attack drones in 2027",
+    "body": "Heaviside Industries, a Los Angeles defense startup that unveiled its first loitering munition only in October, said on Monday that the U.S.",
+    "why": "",
+    "sectors": [
+      "air",
+      "strike"
+    ],
+    "type": "Conflict & allies",
+    "companies": [
+      "Heaviside Industries"
+    ],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/u-s-marine-corps-to-get-tyr-attack-drones-in-2027/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-15T11:05:40.649Z",
+    "orgs": [
+      "U.S. Marine Corps",
+      "Heaviside Industries"
+    ]
+  },
+  {
+    "id": "u-20261214-congress-wants-dod-to-penalize-insider-trading-on-",
+    "d": "2026-12-14",
+    "title": "Congress wants DOD to penalize insider trading on prediction markets",
+    "body": "Congress aims to formally ban military personnel, Defense Department civilian employees and contractors from using non-public information obtained in their official capacities to inform bets and trades on online prediction markets.",
+    "why": "",
+    "sectors": [
+      "policy"
+    ],
+    "type": "Policy & budget",
+    "companies": [],
+    "src": {
+      "t": "DefenseScoop",
+      "u": "https://defensescoop.com/2026/12/14/congress-ndaa-provisions-prediction-markets-insider-trading/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-15T11:05:40.649Z",
+    "orgs": [
+      "Congress",
+      "DOD",
+      "Defense Department"
+    ]
+  },
+  {
+    "id": "u-20261214-f-15ex-ordered-fq-44-to-fire-aim-120-at-live-targe",
+    "d": "2026-12-14",
+    "title": "F-15EX Ordered FQ-44 To Fire AIM-120 At Live Target In Major Milestone For CCA Drone Program",
+    "body": "The crew of a U.S. Air Force F-15EX Eagle II has directed a YFQ-44 Fury Collaborative Combat Aircraft (CCA) to fire an AIM-120 Advanced Medium-Range Air-to-Air Missile (AMRAAM) at a live target in a first-of-its-kind test.",
+    "why": "",
+    "sectors": [
+      "air",
+      "strike"
+    ],
+    "type": "",
+    "companies": [
+      "Fury Collaborative Combat Aircraft"
+    ],
+    "src": {
+      "t": "The War Zone",
+      "u": "https://www.twz.com/air/f-15ex-ordered-fq-44-to-fire-aim-120-at-live-target-in-major-milestone-for-cca-drone-program",
+      "q": "news"
+    },
+    "addedAt": "2026-12-15T11:05:40.649Z",
+    "orgs": [
+      "Air Force",
+      "Fury Collaborative Combat Aircraft",
+      "CCA"
+    ]
+  },
+  {
+    "id": "u-20261214-here-s-what-collaborative-combat-aircraft-did-at-e",
+    "d": "2026-12-14",
+    "title": "Here’s What Collaborative Combat Aircraft Did at Emerald Flag Exercise",
+    "body": "An Air Force's Collaborative Combat Aircraft has fired a missile at a live target for the first time—with Air Force Chief of Staff Gen. Ken Wilsbach at the controls of the fighter directing the drone.",
+    "why": "",
+    "sectors": [
+      "air",
+      "strike"
+    ],
+    "type": "",
+    "companies": [
+      "Combat Aircraft"
+    ],
+    "src": {
+      "t": "Air & Space Forces",
+      "u": "https://www.airandspaceforces.com/heres-what-collaborative-combat-aircraft-did-at-emerald-flag-exercise-and-how-air-force-chief-wilsbach-played-a-part/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-15T11:05:40.649Z",
+    "orgs": [
+      "Combat Aircraft",
+      "Air Force"
+    ]
+  },
+  {
+    "id": "u-20261214-what-exactly-is-the-rapidly-expanding-space-data-n",
+    "d": "2026-12-14",
+    "title": "What Exactly Is the Rapidly Expanding Space Data Network? Space Force Leaders Explain",
+    "body": "ORLANDO, Fla. —The Space Force has launched 200-plus communications satellites in a matter of months as part of its new Space Data Network Backbone and will have regional coverage imminently, leaders said recently.",
+    "why": "",
+    "sectors": [
+      "space"
+    ],
+    "type": "",
+    "companies": [
+      "Space Data Network"
+    ],
+    "src": {
+      "t": "Air & Space Forces",
+      "u": "https://www.airandspaceforces.com/space-data-network-space-force-leaders-explain/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-15T11:05:40.649Z",
+    "orgs": [
+      "Space Force",
+      "Space Data Network"
+    ]
+  },
+  {
+    "id": "u-20261214-electron-launches-imaging-satellite-for-confidenti",
+    "d": "2026-12-14",
+    "title": "Electron launches imaging satellite for confidential customer",
+    "body": "Rocket Lab launched an Electron Dec. 14 carrying a payload for a confidential commercial customer, most likely Earth imaging company BlackSky.",
+    "why": "",
+    "sectors": [
+      "space"
+    ],
+    "type": "",
+    "companies": [
+      "Rocket Lab"
+    ],
+    "src": {
+      "t": "SpaceNews",
+      "u": "https://spacenews.com/electron-launches-imaging-satellite-for-confidential-customer/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-15T11:05:40.649Z",
+    "orgs": [
+      "Electron",
+      "Rocket Lab",
+      "BlackSky"
+    ]
+  },
+  {
+    "id": "u-20261214-katalyst-space-wins-funding-to-develop-modular-spa",
+    "d": "2026-12-14",
+    "title": "Katalyst Space wins funding to develop modular spacecraft refueling system",
+    "body": "Katalyst Space Technologies has won funding from the Space Force to develop a modular system for refueling spacecraft in orbit.",
+    "why": "",
+    "sectors": [
+      "space"
+    ],
+    "type": "",
+    "companies": [
+      "Katalyst Space Technologies"
+    ],
+    "src": {
+      "t": "SpaceNews",
+      "u": "https://spacenews.com/katalyst-space-wins-funding-to-develop-modular-spacecraft-refueling-system/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-15T11:05:40.649Z",
+    "orgs": [
+      "Katalyst Space Technologies",
+      "Space Force"
+    ]
+  },
+  {
+    "id": "u-20261214-space-firm-katalyst-to-demo-on-orbit-fuel-depot-fo",
+    "d": "2026-12-14",
+    "title": "Space firm Katalyst to demo on-orbit fuel depot for Space Force",
+    "body": "Katalyst touts the Propellant Orbital Delivery (POD) as able to carry different types of fuel and multiple refueling interfaces in order to service both government and commercial satellites.",
+    "why": "",
+    "sectors": [
+      "space"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Breaking Defense",
+      "u": "https://breakingdefense.com/2026/12/space-firm-katalyst-to-demo-on-orbit-fuel-depot-for-space-force/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-15T11:05:40.649Z",
+    "orgs": [
+      "Katalyst",
+      "Space Force"
+    ]
+  },
+  {
+    "id": "u-20261214-from-air-force-one-to-navy-shipyards-a-look-at-rep",
+    "d": "2026-12-14",
+    "title": "From Air Force One to Navy shipyards: A look at Rep. Joe Courtney’s congressional agenda",
+    "body": "The Connecticut Democrat discusses opportunities for greater Pentagon oversight and expanding the Navy's repair and maintenance capacity.",
+    "why": "",
+    "sectors": [
+      "air",
+      "sea"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Breaking Defense",
+      "u": "https://breakingdefense.com/2026/12/from-air-force-one-to-navy-shipyards-a-look-at-rep-joe-courtneys-congressional-agenda/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-15T11:05:40.649Z",
+    "orgs": [
+      "Air Force One",
+      "Navy",
+      "Pentagon"
+    ]
+  },
+  {
+    "id": "u-20261214-after-c-130-loss-in-iran-us-air-force-seeks-new-ca",
+    "d": "2026-12-14",
+    "title": "After C-130 loss in Iran, US Air Force seeks new capability for aircraft self-rescue",
+    "body": "Instead of bringing in cranes to extricate C-130s stuck in mud or sand, the U.S. Air Force wants to acquire portable self-recovery kits that allow the aircraft to free themselves.",
+    "why": "",
+    "sectors": [
+      "air",
+      "adversary"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defense News",
+      "u": "https://www.defensenews.com/industry/techwatch/2026/12/14/after-c-130-loss-in-iran-us-air-force-seeks-new-capability-for-aircraft-self-rescue/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-15T11:05:40.649Z",
+    "orgs": [
+      "US Air Force",
+      "U.S. Air Force"
+    ]
+  },
+  {
+    "id": "u-20261214-government-funding-bill-includes-27b-boost-for-mil",
+    "d": "2026-12-14",
+    "title": "Government funding bill includes $27B boost for military",
+    "body": "Legislation signed Friday by President Donald Trump to keep the federal government funded until March 19 includes an additional $27 billion for the Defense Department for equipment, shipbuilding, cybersecurity and artificial intelligence.",
+    "why": "",
+    "sectors": [
+      "sea",
+      "cyber",
+      "ai"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defense News",
+      "u": "https://www.defensenews.com/pentagon/2026/12/14/government-funding-bill-includes-27b-boost-for-military/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-15T11:05:40.649Z",
+    "orgs": [
+      "Defense Department"
+    ]
+  },
+  {
+    "id": "u-20261214-stealth-jets-robots-and-combat-drones-headline-spl",
+    "d": "2026-12-14",
+    "title": "Stealth jets, robots and combat drones headline splashy Chinese air show",
+    "body": "Little-seen weapons systems, from stealth fighters to collaborative combat aircraft, were front and center at the recent six-day China International Aviation & Aerospace Exhibition.",
+    "why": "",
+    "sectors": [
+      "air",
+      "adversary"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defense News",
+      "u": "https://www.defensenews.com/video/2026/12/14/stealth-jets-robots-and-combat-drones-headline-splashy-chinese-air-show/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-15T11:05:40.649Z",
+    "orgs": []
+  },
+  {
+    "id": "u-20261214-china-shows-stealth-jets-copters-drones-at-in-your",
+    "d": "2026-12-14",
+    "title": "China shows stealth jets, copters, drones at in-your-face air show for the world",
+    "body": "Whether a Chinese citizen or a foreign rival of China – possibly even an eager overseas weapons buyer – people with stakes in China's militarization were all but caught off guard when the normally low-key People's Liberation Army unveiled an endless cavalcade…",
+    "why": "",
+    "sectors": [
+      "air",
+      "adversary"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defense News",
+      "u": "https://www.defensenews.com/global/asia-pacific/2026/12/14/china-shows-stealth-jets-copters-drones-at-in-your-face-air-show-for-the-world/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-15T11:05:40.649Z",
+    "orgs": [
+      "People's Liberation Army"
+    ]
+  },
+  {
+    "id": "u-20261214-usaf-accelerating-1-000-mile-range-air-to-air-miss",
+    "d": "2026-12-14",
+    "title": "USAF Accelerating 1,000-Mile-Range Air-To-Air Missile Program",
+    "body": "The U.S. Air Force is looking to broaden the pool of potential vendors to work on parts of a new air-to-air missile able to reach targets a minimum of 1,000 nautical miles away.",
+    "why": "",
+    "sectors": [
+      "strike",
+      "air"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "The War Zone",
+      "u": "https://www.twz.com/air/usaf-accelerating-1000-mile-range-air-to-air-missile-program",
+      "q": "news"
+    },
+    "addedAt": "2026-12-15T11:05:40.649Z",
+    "orgs": [
+      "USAF",
+      "U.S. Air Force"
+    ]
+  },
+  {
+    "id": "u-20261214-carrier-tracker-december-14-2026-uss-george-washin",
+    "d": "2026-12-14",
+    "title": "Carrier Tracker December 14, 2026: USS George Washington Returns Home To Japan",
+    "body": "The Navy's only forward-deployed aircraft carrier, USS George Washington, moored at Commander, Fleet Activities in Yokosuka, Japan, over the weekend after a nearly seven-month deployment that included three months of combat operations in the Middle East.",
+    "why": "",
+    "sectors": [
+      "sea",
+      "global"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "The War Zone",
+      "u": "https://www.twz.com/sea/navys-only-forward-deployed-carrier-uss-george-washington-returns-to-japan-after-combat-ops-against-iran",
+      "q": "news"
+    },
+    "addedAt": "2026-12-15T11:05:40.649Z",
+    "orgs": [
+      "Navy"
+    ]
+  },
+  {
+    "id": "u-20261214-the-story-of-the-next-generation-air-dominance-pro",
+    "d": "2026-12-14",
+    "title": "The Story Of The Next Generation Air Dominance Program That Gave Birth To The F-47 From Its Creator",
+    "body": "It isn't a stretch to suggest that ex-Air Force Secretary Frank Kendall is the father of America's Next Generation Air Dominance (NGAD) program.",
+    "why": "",
+    "sectors": [
+      "air"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "The War Zone",
+      "u": "https://www.twz.com/air/the-story-of-the-next-generation-air-dominance-program-that-gave-birth-to-the-f-47-from-its-creator",
+      "q": "news"
+    },
+    "addedAt": "2026-12-15T11:05:40.649Z",
+    "orgs": [
+      "Air Force"
+    ]
+  },
+  {
+    "id": "u-20261214-air-force-wants-new-portable-air-traffic-control-h",
+    "d": "2026-12-14",
+    "title": "Air Force Wants New Portable Air Traffic Control Hub Called TACOS",
+    "body": "The Air Force wants an industry blueprint for a portable air traffic control hub that fits in a 20-by-20-foot space and fuses multi-domain data from radar, Link 16 tactical data links, weather feeds, battle management, and other sensors into a single…",
+    "why": "",
+    "sectors": [
+      "air",
+      "sensing",
+      "space"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Air & Space Forces",
+      "u": "https://www.airandspaceforces.com/air-force-air-traffic-command-hub-tacos/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-15T11:05:40.649Z",
+    "orgs": [
+      "Air Force"
+    ]
+  },
+  {
+    "id": "u-20261214-royal-navy-carrier-queen-elizabeth-wraps-up-3-mont",
+    "d": "2026-12-14",
+    "title": "Royal Navy Carrier Queen Elizabeth Wraps Up 3-month Underway",
+    "body": "A loadmaster on an Osprey looks out at HMS Queen Elizabeth (R08) in an undated photo from 2026. Royal Navy photo.",
+    "why": "",
+    "sectors": [
+      "sea"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "USNI News",
+      "u": "https://news.usni.org/2026/12/14/royal-navy-carrier-queen-elizabeth-wraps-up-3-month-underway",
+      "q": "news"
+    },
+    "addedAt": "2026-12-15T11:05:40.649Z",
+    "orgs": [
+      "Royal Navy"
+    ]
+  },
+  {
+    "id": "u-20261214-space-force-considering-inland-sites-for-future-la",
+    "d": "2026-12-14",
+    "title": "Space Force considering inland sites for future launch range",
+    "body": "WASHINGTON — Space Force officials are exploring whether an inland launch range could satisfy the service's requirements for a third domestic spaceport.",
+    "why": "",
+    "sectors": [
+      "space"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "SpaceNews",
+      "u": "https://spacenews.com/space-force-considering-inland-sites-for-future-launch-range/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-15T11:05:40.649Z",
+    "orgs": [
+      "Space Force",
+      "WASHINGTON"
+    ]
+  },
+  {
+    "id": "u-20261214-cbo-defends-space-interceptor-cost-model-after-pen",
+    "d": "2026-12-14",
+    "title": "CBO defends space interceptor cost model after Pentagon pushback",
+    "body": "Space-based interceptor costs could fall with volume, but savings have limits, the agency tells lawmakers.",
+    "why": "",
+    "sectors": [
+      "missiledef",
+      "space",
+      "policy"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "SpaceNews",
+      "u": "https://spacenews.com/cbo-defends-space-interceptor-cost-model-after-pentagon-pushback/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-15T11:05:40.649Z",
+    "orgs": [
+      "CBO",
+      "Pentagon"
+    ]
+  },
+  {
+    "id": "u-20261214-german-space-agency-jumpstarts-four-satellite-resp",
+    "d": "2026-12-14",
+    "title": "German Space Agency jumpstarts four-satellite responsive space mission",
+    "body": "ATLANTA – The German Space Agency, DLR, is spearheading a national program to launch four domestically built satellites for rendezvous and proximity operations by 2028.",
+    "why": "",
+    "sectors": [
+      "space"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "SpaceNews",
+      "u": "https://spacenews.com/german-space-agency-jumpstarts-four-satellite-responsive-space-mission/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-15T11:05:40.649Z",
+    "orgs": [
+      "German Space Agency",
+      "ATLANTA",
+      "DLR"
+    ]
+  },
+  {
+    "id": "u-20261214-space-force-to-take-a-fresh-look-at-missile-warnin",
+    "d": "2026-12-14",
+    "title": "Space Force to take a fresh look at missile-warning satellite acquisitions",
+    "body": "Procurement chief says Space Force will reassess LEO and MEO missile-warning satellite programs.",
+    "why": "",
+    "sectors": [
+      "space"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "SpaceNews",
+      "u": "https://spacenews.com/space-force-to-take-a-fresh-look-at-missile-warning-satellite-acquisitions/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-15T11:05:40.649Z",
+    "orgs": [
+      "Space Force"
+    ]
+  },
+  {
+    "id": "u-20261214-exclusive-cailabs-shortlists-5-us-states-for-optic",
+    "d": "2026-12-14",
+    "title": "Exclusive: Cailabs shortlists 5 US states for optical ground station factory",
+    "body": "TAMPA, Fla. — French optical ground station provider Cailabs has shortlisted five U.S. states for its first manufacturing facility in the country, targeting the capacity to produce 20 more stations a year by early 2028 to meet growing demand for laser satcoms.",
+    "why": "",
+    "sectors": [
+      "mfg",
+      "cuas"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "SpaceNews",
+      "u": "https://spacenews.com/exclusive-cailabs-shortlists-5-us-states-for-optical-ground-station-factory/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-15T11:05:40.649Z",
+    "orgs": [
+      "Cailabs",
+      "TAMPA"
+    ]
+  },
+  {
+    "id": "u-20261214-the-spread-of-space-militarization-how-emerging-co",
+    "d": "2026-12-14",
+    "title": "The spread of space militarization: how emerging countries are building and sustaining space capabilities",
+    "body": "More than 100 countries now allocate resources to space activities. Around 30 of them use space systems for military or national security purposes.",
+    "why": "",
+    "sectors": [
+      "space"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "SpaceNews",
+      "u": "https://spacenews.com/the-spread-of-space-militarization-how-emerging-countries-are-building-and-sustaining-space-capabilities/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-15T11:05:40.649Z",
+    "orgs": []
+  },
+  {
+    "id": "u-20261214-pacom-state-of-hawaii-using-ai-to-detect-potential",
+    "d": "2026-12-14",
+    "title": "PACOM, state of Hawaii using AI to detect potential biothreats",
+    "body": "KO OLINA, Hawaii —U.S. Pacific Command and the Hawaii governor's office are piloting a biodefense program that uses artificial intelligence tools to monitor air quality and wastewater for pathogens, Adm. Samuel Paparo said Friday.",
+    "why": "",
+    "sectors": [
+      "ai",
+      "bio"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defense One",
+      "u": "https://www.defenseone.com/threats/2026/12/pacom-state-hawaii-using-ai-detect-potential-biothreats/417779/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-15T11:05:40.649Z",
+    "orgs": [
+      "OLINA",
+      "U.S. Pacific Command"
+    ]
+  },
+  {
+    "id": "u-20261214-cisa-installed-partially-untested-cybersecurity-to",
+    "d": "2026-12-14",
+    "title": "CISA installed partially-untested cybersecurity tools at 96 agencies, watchdog finds",
+    "body": "The Cybersecurity and Infrastructure Security Agency's Continuous Diagnostics and Mitigation program failed to fully test cybersecurity tools before deploying them across the 96 participating federal agencies, potentially leaving government systems vulnerable.",
+    "why": "",
+    "sectors": [
+      "cyber"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defense One",
+      "u": "https://www.defenseone.com/threats/2026/12/cisa-test-cybersecurity-tools/417777/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-15T11:05:40.649Z",
+    "orgs": [
+      "Infrastructure Security Agency"
+    ]
+  },
+  {
+    "id": "u-20261214-navy-establishes-new-fleet-strengthens-strategic-f",
+    "d": "2026-12-14",
+    "title": "Navy Establishes New Fleet, Strengthens Strategic Forces",
+    "body": "The establishment of U.S. 9th Fleet aligns the Navy's strategic forces under a numbered fleet command and strengthens the service's command-and-control structure for the strategic deterrence mission.",
+    "why": "",
+    "sectors": [
+      "sea"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "U.S. Department of War",
+      "u": "https://www.war.gov/News/News-Stories/Article/Article/4677245/navy-establishes-new-fleet-strengthens-strategic-forces/",
+      "q": "primary"
+    },
+    "addedAt": "2026-12-15T11:05:40.649Z",
+    "orgs": [
+      "Navy",
+      "New"
+    ]
+  },
+  {
+    "id": "u-20261214-eu-backs-visa-ban-for-foreign-personnel-who-served",
+    "d": "2026-12-14",
+    "title": "EU backs visa ban for foreign personnel who served with Russian military",
+    "body": "The ban would require member states to deny short-stay Schengen visas to Russian and other foreign nationals who have fought alongside Moscow's forces in Ukraine since February 2022, with limited exceptions.",
+    "why": "",
+    "sectors": [
+      "adversary",
+      "global"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Breaking Defense",
+      "u": "https://breakingdefense.com/2026/12/eu-backs-visa-ban-for-foreign-personnel-who-served-with-russian-military/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-15T11:05:40.649Z",
+    "orgs": []
+  },
+  {
+    "id": "u-20261214-the-pentagon-s-next-base-needs-more-than-land",
+    "d": "2026-12-14",
+    "title": "The Pentagon’s next base needs more than land",
+    "body": "The search for a new installation must take into account its surrounding roads, railways and ports to support a major military mobilization.",
+    "why": "",
+    "sectors": [
+      "policy"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Breaking Defense",
+      "u": "https://breakingdefense.com/2026/12/the-pentagons-next-base-needs-more-than-land/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-15T11:05:40.649Z",
+    "orgs": [
+      "Pentagon"
+    ]
+  },
+  {
+    "id": "u-20261214-buzz-off-us-army-wants-uniforms-to-repel-insects",
+    "d": "2026-12-14",
+    "title": "Buzz off: US Army wants uniforms to repel insects",
+    "body": "The U.S. Army wants uniforms that keep soldiers dry, warm – and safe from hungry insects.",
+    "why": "",
+    "sectors": [
+      "policy"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defense News",
+      "u": "https://www.defensenews.com/industry/techwatch/2026/12/14/buzz-off-us-army-wants-uniforms-to-repel-insects/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-15T11:05:40.649Z",
+    "orgs": [
+      "US Army",
+      "U.S. Army"
+    ]
+  },
+  {
+    "id": "u-20261214-more-critical-supplies-faster-a-conversation-with-",
+    "d": "2026-12-14",
+    "title": "More critical supplies, faster: A conversation with the Army Material Command",
+    "body": "Lt. Gen. Gavin Lawrence discusses initiatives his command is working on to speed up the production of supplies and arms for soldiers.",
+    "why": "",
+    "sectors": [
+      "policy"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defense News",
+      "u": "https://www.defensenews.com/video/2026/12/14/more-critical-supplies-faster-a-conversation-with-the-army-material-command/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-15T11:05:40.649Z",
+    "orgs": [
+      "Army Material Command"
+    ]
+  },
+  {
+    "id": "u-20261214-uss-zumwalt-now-in-the-eastern-pacific-after-panam",
+    "d": "2026-12-14",
+    "title": "USS Zumwalt Now in the Eastern Pacific After Panama Canal Transit",
+    "body": "Guided-missile destroyer USS Zumwalt (DDG-1000) is in the Pacific after transiting the Panama Canal, according to ship spotters.",
+    "why": "",
+    "sectors": [
+      "sea"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "USNI News",
+      "u": "https://news.usni.org/2026/12/14/uss-zumwalt-now-in-the-eastern-pacific-after-panama-canal-transit",
+      "q": "news"
+    },
+    "addedAt": "2026-12-15T11:05:40.649Z",
+    "orgs": [
+      "USS"
+    ]
+  },
+  {
+    "id": "u-20261214-usni-news-fleet-and-marine-tracker-dec-14-2026",
+    "d": "2026-12-14",
+    "title": "USNI News Fleet and Marine Tracker: Dec. 14, 2026",
+    "body": "These are the approximate positions of the U.S. Navy's deployed carrier strike groups and amphibious ready groups throughout the world as of Dec. 14, 2026, based on Navy and public data.",
+    "why": "",
+    "sectors": [
+      "sea"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "USNI News",
+      "u": "https://news.usni.org/2026/12/14/usni-news-fleet-and-marine-tracker-dec-14-2026",
+      "q": "news"
+    },
+    "addedAt": "2026-12-15T11:05:40.649Z",
+    "orgs": [
+      "USNI News",
+      "U.S. Navy"
+    ]
+  },
+  {
+    "id": "u-20261214-trump-settlement-gives-hiring-preference-to-federa",
+    "d": "2026-12-14",
+    "title": "Trump settlement gives hiring preference to federal workers laid off last year",
+    "body": "The Trump administration will give hiring preference to former federal employees laid off as a result of the president s February 2025 executive order, as part of a settlement in a lawsuit challenging those removals.",
+    "why": "",
+    "sectors": [
+      "policy"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defense One",
+      "u": "https://www.defenseone.com/policy/2026/12/federal-workers-layoff-lawsuit/417780/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-15T11:05:40.649Z",
+    "orgs": []
+  },
+  {
+    "id": "u-20261214-british-and-u-s-spy-planes-circle-russia-s-kalinin",
+    "d": "2026-12-14",
+    "title": "British and U.S. spy planes circle Russia’s Kaliningrad together",
+    "body": "An American spy plane and a British one were circling Russia's Kaliningrad exclave at the same time on Monday, according to open-source flight trackers, days after a record run of Russian military cargo flights into the territory.",
+    "why": "",
+    "sectors": [
+      "adversary"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/british-and-u-s-spy-planes-circle-russias-kaliningrad-together/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-15T11:05:40.649Z",
+    "orgs": []
+  },
+  {
+    "id": "u-20261214-the-missing-ingredient-in-ai-powered-military-inte",
+    "d": "2026-12-14",
+    "title": "The missing ingredient in AI-powered military intelligence is persistent satellite coverage",
+    "body": "[Sponsored] A steady flow of big-picture intelligence helps paint a clear picture of what is changing and why it matters.",
+    "why": "",
+    "sectors": [
+      "space"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Breaking Defense",
+      "u": "https://breakingdefense.com/2026/12/the-missing-ingredient-in-ai-powered-military-intelligence-is-persistent-satellite-coverage/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-15T11:05:40.649Z",
+    "orgs": []
   },
   {
     "id": "u-20261213-u-s-marines-train-with-rogue-1-kamikaze-drone-in-c",
