@@ -33,6 +33,80 @@
   }
  },
  {
+  "id": "h-20261215-equityprotect-white-paper-flags-limits-of-deed-fra",
+  "d": "2026-12-15",
+  "title": "EquityProtect white paper flags limits of deed fraud alerts",
+  "body": "The paper cites 9,359 FBI complaints and $173.6 million in 2024 losses tied to real estate fraud",
+  "topics": [],
+  "states": [],
+  "src": {
+   "t": "HousingWire",
+   "u": "https://www.housingwire.com/articles/equityprotect-deed-fraud-prevention/",
+   "q": "news"
+  }
+ },
+ {
+  "id": "h-20261215-hud-opens-fair-lending-investigation-into-southsta",
+  "d": "2026-12-15",
+  "title": "HUD opens fair lending investigation into SouthState Bank’s mortgage practices",
+  "body": "Probe centers on $1.5B ‘historically underserved’ lending pledge under bank’s community benefits agreement",
+  "topics": [
+   "policy"
+  ],
+  "states": [],
+  "src": {
+   "t": "HousingWire",
+   "u": "https://www.housingwire.com/articles/hud-investigation-southstate-bank/",
+   "q": "news"
+  }
+ },
+ {
+  "id": "h-20261215-seniors-aren-t-prepared-for-family-shocks-includin",
+  "d": "2026-12-15",
+  "title": "Seniors aren’t prepared for family shocks, including divorce and widowhood, that threaten retirement",
+  "body": "Boston College study finds that households rarely have dedicated savings and often rely on debt or retirement withdrawals, raising long-term risks",
+  "topics": [],
+  "states": [
+   "MA"
+  ],
+  "src": {
+   "t": "HousingWire",
+   "u": "https://www.housingwire.com/articles/older-adults-unprepared-family-risks-retirement-security/",
+   "q": "news"
+  }
+ },
+ {
+  "id": "h-20261215-mortgage-rates-slip-below-7-5-as-non-qm-grows-and-",
+  "d": "2026-12-15",
+  "title": "Mortgage rates slip below 7.5% as non-QM grows and banks get Basel III relief",
+  "body": "While applications stay stagnant, conforming rates eased slightly and bank regulations are set to change in 2028",
+  "topics": [
+   "rates",
+   "policy"
+  ],
+  "states": [],
+  "src": {
+   "t": "HousingWire",
+   "u": "https://www.housingwire.com/articles/mortgage-rates-non-qm-basel-iii/",
+   "q": "news"
+  }
+ },
+ {
+  "id": "h-20261215-redfin-s-optimistic-2027-housing-market-prediction",
+  "d": "2026-12-15",
+  "title": "Redfin’s Optimistic 2027 Housing Market Prediction",
+  "body": "Redfin has a surprisingly optimistic 2027 housing market prediction. While home sales volume hits its lowest in decades, buyers “give up” on housing, and sellers pray for an offer to [ ]",
+  "topics": [
+   "sales"
+  ],
+  "states": [],
+  "src": {
+   "t": "BiggerPockets",
+   "u": "https://www.biggerpockets.com/blog/on-the-market-486",
+   "q": "news"
+  }
+ },
+ {
   "id": "h-20261214-why-my-home-communities-is-expanding-despite-a-sun",
   "d": "2026-12-14",
   "title": "Why My Home Communities is expanding despite a Sun Belt slump",
@@ -7450,82 +7524,6 @@
   "src": {
    "t": "BiggerPockets",
    "u": "https://www.biggerpockets.com/blog/rookie-778",
-   "q": "news"
-  }
- },
- {
-  "id": "h-20260930-how-to-go-from-1-to-10-rentals-with-the-stack-meth",
-  "d": "2026-09-30",
-  "title": "How to Go From 1 to 10 Rentals with “The Stack” Method",
-  "body": "The idea of building and scaling a rental portfolio can seem daunting to most rookies starting off. What if we told you there’s a realistic, proven formula most rookies don’t [ ]",
-  "topics": [
-   "rents",
-   "investing"
-  ],
-  "states": [],
-  "src": {
-   "t": "BiggerPockets",
-   "u": "https://www.biggerpockets.com/blog/rookie-777",
-   "q": "news"
-  }
- },
- {
-  "id": "h-20260930-apolo-ohno-s-patient-real-estate-investing-approac",
-  "d": "2026-09-30",
-  "title": "Apolo Ohno’s “Patient” Real Estate Investing Approach for Financial Freedom",
-  "body": "You don’t need to be the smartest person in the room to build wealth through real estate. But you do need patience, discipline, and a willingness to play the long [ ]",
-  "topics": [
-   "investing"
-  ],
-  "states": [],
-  "src": {
-   "t": "BiggerPockets",
-   "u": "https://www.biggerpockets.com/blog/real-estate-1337",
-   "q": "news"
-  }
- },
- {
-  "id": "h-20260929-the-path-to-8-mortgage-rates",
-  "d": "2026-09-29",
-  "title": "The Path to 8% Mortgage Rates",
-  "body": "8% mortgage rates are now on the table, and unfortunately, that’s not even the high end of estimates for where we’re going next. With bond yields hitting 20-year peaks and [ ]",
-  "topics": [
-   "rates"
-  ],
-  "states": [],
-  "src": {
-   "t": "BiggerPockets",
-   "u": "https://www.biggerpockets.com/blog/on-the-market-464",
-   "q": "news"
-  }
- },
- {
-  "id": "h-20260928-unauthorized-pets-in-rentals-what-they-cost-landlo",
-  "d": "2026-09-28",
-  "title": "Unauthorized Pets in Rentals: What They Cost Landlords",
-  "body": "I want to tell you about a puppy. It was a mixed-breed puppy, which is the dog version of a mystery box (you don’t know exactly what’s inside, and I’m [ ]",
-  "topics": [
-   "rents"
-  ],
-  "states": [],
-  "src": {
-   "t": "BiggerPockets",
-   "u": "https://www.biggerpockets.com/blog/unauthorized-pets-in-rentals",
-   "q": "news"
-  }
- },
- {
-  "id": "h-20260928-i-timed-every-hour-i-spent-chasing-rent-here-s-wha",
-  "d": "2026-09-28",
-  "title": "I Timed Every Hour I Spent Chasing Rent—Here’s What Automating It Actually Saved",
-  "body": "One of my tenants has never paid on the first. He pays on the fourth, every month, for two years, and he’s never actually missed. So for three days each [ ]",
-  "topics": [
-   "rents"
-  ],
-  "states": [],
-  "src": {
-   "t": "BiggerPockets",
-   "u": "https://www.biggerpockets.com/blog/i-timed-every-hour-i-spent-chasing-rent-heres-what-automating-it-actually-saved",
    "q": "news"
   }
  }

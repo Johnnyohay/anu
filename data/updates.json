@@ -1,5 +1,72 @@
 [
   {
+    "id": "u-20261216-hegseth-announces-sweeping-expansion-of-pentagon-s",
+    "d": "2026-12-16",
+    "title": "Hegseth Announces Sweeping Expansion of Pentagon’s Drone Dominance Effort",
+    "body": "RESTON, Va.— The Pentagon is planning to focus its unmanned systems effort on eight different types of drones, Secretary of Defense Pete Hegseth told defense industry executives here Dec. 15.",
+    "why": "",
+    "sectors": [
+      "policy",
+      "air"
+    ],
+    "type": "Policy & budget",
+    "companies": [],
+    "src": {
+      "t": "Air & Space Forces",
+      "u": "https://www.airandspaceforces.com/hegseth-announces-sweeping-expansion-pentagons-drone-dominance-effort/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-16T06:51:59.748Z",
+    "orgs": [
+      "Pentagon"
+    ]
+  },
+  {
+    "id": "u-20261216-general-atomics-bets-600-million-of-its-own-money-",
+    "d": "2026-12-16",
+    "title": "General Atomics bets $600 million of its own money to restart Reaper fleet production",
+    "body": "General Atomics is restarting MQ-9A Reaper production with a six-figure investment in a self-funded bid to replenish the Air Force's drone fleet, which has incurred major losses during the Iran war, as the military looks for a more expendable replacement .",
+    "why": "General Atomics has $600 million on MQ-9A. A rival has to unseat that incumbent to win the next lot.",
+    "sectors": [
+      "air"
+    ],
+    "type": "",
+    "companies": [
+      "General Atomics"
+    ],
+    "src": {
+      "t": "Defense One",
+      "u": "https://www.defenseone.com/business/2026/12/general-atomics-bets-600-million-its-own-money-restart-reaper-fleet-production/417816/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-16T06:51:59.748Z",
+    "orgs": [
+      "General Atomics",
+      "Air Force"
+    ]
+  },
+  {
+    "id": "u-20261216-army-cuts-red-tape-to-speed-up-international-arms-",
+    "d": "2026-12-16",
+    "title": "Army cuts red tape to speed up international arms deals",
+    "body": "SIMI VALLEY, Calif.— The Army is now processing its foreign weapons sales requests about three times faster than it was previously, thanks to a digital live-data tool and the service's storied night court audits.",
+    "why": "",
+    "sectors": [
+      "policy"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defense One",
+      "u": "https://www.defenseone.com/business/2026/12/army-cuts-red-tape-speed-international-arms-deals/417815/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-16T06:51:59.748Z",
+    "orgs": [
+      "Army"
+    ]
+  },
+  {
     "id": "u-20261215-four-european-nations-order-patriot-interceptors-w",
     "d": "2026-12-15",
     "title": "Four European nations order Patriot interceptors worth $2.6 billion made in Bavaria",
@@ -251,6 +318,1150 @@
     "addedAt": "2026-12-15T11:05:40.649Z",
     "orgs": [
       "U.S. Air Force"
+    ]
+  },
+  {
+    "id": "u-20261215-full-spectrum-operations-books-110m-air-force-c2se",
+    "d": "2026-12-15",
+    "title": "Full Spectrum Operations Books $110M Air Force C2SET Training Contract",
+    "body": "FSO will upgrade an Air Force simulation training environment with Omni Federal, KBR and Radius Method as subcontractors.",
+    "why": "",
+    "sectors": [
+      "air",
+      "ew"
+    ],
+    "type": "Contract",
+    "companies": [
+      "Full Spectrum Operations Books"
+    ],
+    "src": {
+      "t": "GovConWire",
+      "u": "https://www.govconwire.com/articles/vincir-fso-110m-air-force-c2set-contract",
+      "q": "news"
+    },
+    "addedAt": "2026-12-16T06:51:59.748Z",
+    "orgs": [
+      "Full Spectrum Operations Books",
+      "Air Force",
+      "FSO",
+      "Omni Federal",
+      "KBR",
+      "Method"
+    ]
+  },
+  {
+    "id": "u-20261215-nato-places-2-7-billion-order-for-patriot-intercep",
+    "d": "2026-12-15",
+    "title": "NATO places $2.7 billion order for Patriot interceptors from RTX, MBDA joint venture",
+    "body": "The NATO Support and Procurement Agency (NSPA) awarded the deal under a five-year framework agreement with COMLOG, in an attempt to fast-track orders for Germany, the Netherlands, Spain and Sweden.",
+    "why": "",
+    "sectors": [
+      "missiledef",
+      "global",
+      "primes"
+    ],
+    "type": "",
+    "companies": [
+      "RTX"
+    ],
+    "src": {
+      "t": "Breaking Defense",
+      "u": "https://breakingdefense.com/2026/12/nato-places-2-7-billion-order-for-patriot-interceptors-from-rtx-mbda-joint-venture/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-16T06:51:59.748Z",
+    "orgs": [
+      "MBDA",
+      "NATO Support",
+      "Procurement Agency",
+      "NSPA"
+    ]
+  },
+  {
+    "id": "u-20261215-diu-awards-hermeus-921-million-for-high-speed-airc",
+    "d": "2026-12-15",
+    "title": "DIU awards Hermeus $921 million for high-speed aircraft work",
+    "body": "The contract modification brings the cumulative value of Hermeus' contract ceiling to $1.15 billion, which the company says is the largest in the Defense Innovation Unit's history.",
+    "why": "",
+    "sectors": [
+      "air",
+      "policy"
+    ],
+    "type": "Contract",
+    "companies": [],
+    "src": {
+      "t": "Breaking Defense",
+      "u": "https://breakingdefense.com/2026/12/diu-awards-hermeus-921-million-for-high-speed-aircraft-work/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-16T06:51:59.748Z",
+    "orgs": [
+      "DIU",
+      "Hermeus",
+      "Defense Innovation Unit"
+    ]
+  },
+  {
+    "id": "u-20261215-fcc-approves-rocket-lab-s-8-billion-acquisition-of",
+    "d": "2026-12-15",
+    "title": "FCC approves Rocket Lab’s $8 billion acquisition of Iridium",
+    "body": "Rocket Lab said it has received all required regulatory approvals and expects the acquisition to close Dec. 17, subject to customary closing conditions.",
+    "why": "",
+    "sectors": [
+      "capital"
+    ],
+    "type": "M&A & IPO",
+    "companies": [
+      "Rocket Lab"
+    ],
+    "src": {
+      "t": "SpaceNews",
+      "u": "https://spacenews.com/fcc-approves-rocket-labs-8-billion-acquisition-of-iridium/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-16T06:51:59.748Z",
+    "orgs": [
+      "FCC",
+      "Rocket Lab",
+      "Iridium"
+    ]
+  },
+  {
+    "id": "u-20261215-antares-raises-465-million-for-space-and-terrestri",
+    "d": "2026-12-15",
+    "title": "Antares raises $465 million for space and terrestrial nuclear reactors",
+    "body": "Nuclear power developer Antares has raised $465 million to support its work on nuclear reactors for space and terrestrial applications.",
+    "why": "",
+    "sectors": [
+      "capital",
+      "space",
+      "energy"
+    ],
+    "type": "Funding",
+    "companies": [
+      "Antares"
+    ],
+    "src": {
+      "t": "SpaceNews",
+      "u": "https://spacenews.com/antares-raises-465-million-for-space-and-terrestrial-nuclear-reactors/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-16T06:51:59.748Z",
+    "orgs": [
+      "Antares"
+    ]
+  },
+  {
+    "id": "u-20261215-poland-buys-its-first-combat-ground-drones-in-9-mi",
+    "d": "2026-12-15",
+    "title": "Poland buys its first combat ground drones in $9 million deal",
+    "body": "Poland is buying six-wheeled GOBLIN robots that can carry a heavy machine gun, haul ammunition or evacuate wounded soldiers, under a contract worth about $9 million (PLN 37 million) that the Polish Defense Ministry says will give the country its first combat…",
+    "why": "",
+    "sectors": [
+      "air",
+      "global"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/poland-buys-its-first-combat-ground-drones-in-9-million-deal/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-16T06:51:59.748Z",
+    "orgs": [
+      "Defense Ministry"
+    ]
+  },
+  {
+    "id": "u-20261215-report-to-congress-on-u-s-southern-command",
+    "d": "2026-12-15",
+    "title": "Report to Congress on U.S. Southern Command",
+    "body": "The following is the Dec. 4, 2026, Congressional Research Service report, U.S. Southern Command.",
+    "why": "",
+    "sectors": [
+      "policy"
+    ],
+    "type": "Policy & budget",
+    "companies": [
+      "Congressional Research Service"
+    ],
+    "src": {
+      "t": "USNI News",
+      "u": "https://news.usni.org/2026/12/15/report-to-congress-on-u-s-southern-command",
+      "q": "news"
+    },
+    "addedAt": "2026-12-16T06:51:59.748Z",
+    "orgs": [
+      "Southern Command",
+      "Congressional Research Service"
+    ]
+  },
+  {
+    "id": "u-20261215-isee-raises-12-million-for-bodyguard-satellites",
+    "d": "2026-12-15",
+    "title": "iSEE raises $12 million for bodyguard satellites",
+    "body": "ATLANTA – German-U.S. startup iSEE closed an 11 million euro ($11.8 million) seed round to advance its work on bodyguard and space domain awareness satellites.",
+    "why": "",
+    "sectors": [
+      "capital",
+      "space"
+    ],
+    "type": "Funding",
+    "companies": [],
+    "src": {
+      "t": "SpaceNews",
+      "u": "https://spacenews.com/isee-raises-12-million-for-bodyguard-satellites/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-16T06:51:59.748Z",
+    "orgs": [
+      "iSEE",
+      "ATLANTA"
+    ]
+  },
+  {
+    "id": "u-20261215-terma-acquires-space-inventor-eyes-european-defens",
+    "d": "2026-12-15",
+    "title": "Terma acquires Space Inventor, eyes European defense market",
+    "body": "ATLANTA – Danish defense and technology company Terma has purchased small satellite builder Space Inventor in a deal exceeding 100 million euros ($107.6 million), aimed at bolstering the company's stake in the growing European defense market.",
+    "why": "",
+    "sectors": [
+      "space",
+      "global",
+      "capital"
+    ],
+    "type": "M&A & IPO",
+    "companies": [
+      "Space Inventor"
+    ],
+    "src": {
+      "t": "SpaceNews",
+      "u": "https://spacenews.com/terma-acquires-space-inventor-eyes-european-defense-market/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-16T06:51:59.748Z",
+    "orgs": [
+      "Terma",
+      "Space Inventor",
+      "ATLANTA"
+    ]
+  },
+  {
+    "id": "u-20261215-second-front-s-michael-neumann-on-secure-ai-tech-a",
+    "d": "2026-12-15",
+    "title": "Second Front’s Michael Neumann on Secure AI Tech Adoption for Agencies",
+    "body": "Second Front Systems Chief Data Scientist Michael Neumann outlines how AWS GovCloud and 2F Game Warden provide control inheritance.",
+    "why": "",
+    "sectors": [
+      "ai"
+    ],
+    "type": "",
+    "companies": [
+      "Second Front Systems",
+      "Game Warden"
+    ],
+    "src": {
+      "t": "GovConWire",
+      "u": "https://www.govconwire.com/articles/second-front-michael-neumann-ai-security-game-warden",
+      "q": "news"
+    },
+    "addedAt": "2026-12-16T06:51:59.748Z",
+    "orgs": [
+      "Second Front Systems",
+      "Game Warden"
+    ]
+  },
+  {
+    "id": "u-20261215-kratos-secures-200m-in-additional-funding-for-hype",
+    "d": "2026-12-15",
+    "title": "Kratos Secures $200M in Additional Funding for Hypersonic National Security Work",
+    "body": "Kratos' hypersonic portfolio includes Erinyes and Dark Fury flyers, Zeus and Oriole rocket motors, and Nemesis and Kraken initiatives.",
+    "why": "",
+    "sectors": [
+      "strike"
+    ],
+    "type": "",
+    "companies": [
+      "Kratos"
+    ],
+    "src": {
+      "t": "GovConWire",
+      "u": "https://www.govconwire.com/articles/kratos-secures-additional-hypersonic-funding",
+      "q": "news"
+    },
+    "addedAt": "2026-12-16T06:51:59.748Z",
+    "orgs": [
+      "Security Work",
+      "Kratos",
+      "Zeus"
+    ]
+  },
+  {
+    "id": "u-20261215-nato-agency-orders-2-67b-in-patriot-missiles-for-f",
+    "d": "2026-12-15",
+    "title": "NATO agency orders $2.67B in Patriot missiles for four allies",
+    "body": "Germany, the Netherlands, Spain and Sweden are buying Patriot GEM-T interceptors worth $2.67 billion (€2.42 billion) in a joint order that will be built in Bavaria, NATO's procurement agency announced on Tuesday.",
+    "why": "NATO has $2.67B on GEM-T. A rival has to unseat that incumbent to win the next lot.",
+    "sectors": [
+      "missiledef",
+      "strike",
+      "global"
+    ],
+    "type": "Contract",
+    "companies": [],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/nato-agency-orders-2-67b-in-patriot-missiles-for-four-allies/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-16T06:51:59.748Z",
+    "orgs": [
+      "NATO"
+    ]
+  },
+  {
+    "id": "u-20261215-german-brigade-in-lithuania-to-get-thousands-of-hx",
+    "d": "2026-12-15",
+    "title": "German brigade in Lithuania to get thousands of HX-2 attack drones",
+    "body": "Thousands of HX-2 strike drones are leaving Helsing's factories for the German armored brigade stationed in Lithuania, on NATO's border with Russia and Belarus, the German defense company said on Tuesday.",
+    "why": "",
+    "sectors": [
+      "air",
+      "ground",
+      "global"
+    ],
+    "type": "Conflict & allies",
+    "companies": [
+      "Helsing"
+    ],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/german-brigade-in-lithuania-to-get-thousands-of-hx-2-attack-drones/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-16T06:51:59.748Z",
+    "orgs": [
+      "Helsing",
+      "NATO"
+    ]
+  },
+  {
+    "id": "u-20261215-laneve-s-army-chief-nomination-hits-senate-roadblo",
+    "d": "2026-12-15",
+    "title": "LaNeve’s Army Chief nomination hits Senate roadblock amid bipartisan concerns",
+    "body": "A Congressional aide confirmed to Breaking Defense that LaNeve's nomination, which the White House put forth on Nov. 16, has stalled out despite Republican control of Congress.",
+    "why": "",
+    "sectors": [
+      "policy"
+    ],
+    "type": "Policy & budget",
+    "companies": [],
+    "src": {
+      "t": "Breaking Defense",
+      "u": "https://breakingdefense.com/2026/12/laneves-army-chief-nomination-hits-senate-roadblock-amid-bipartisan-concerns/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-16T06:51:59.748Z",
+    "orgs": [
+      "Army",
+      "Senate",
+      "Congressional",
+      "Breaking Defense"
+    ]
+  },
+  {
+    "id": "u-20261215-hegseth-announces-8-drone-dominance-pathways-and-p",
+    "d": "2026-12-15",
+    "title": "Hegseth announces 8 Drone Dominance pathways and product lines",
+    "body": "Hegseth announces 8 Drone Dominance pathways and product lines.",
+    "why": "",
+    "sectors": [
+      "air",
+      "policy"
+    ],
+    "type": "Policy & budget",
+    "companies": [],
+    "src": {
+      "t": "Breaking Defense",
+      "u": "https://breakingdefense.com/2026/12/hegseth-announces-eight-drone-dominance-pathways-and-product-lines/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-16T06:51:59.748Z",
+    "orgs": []
+  },
+  {
+    "id": "u-20261215-congress-kicked-the-budget-fight-to-march-here-s-w",
+    "d": "2026-12-15",
+    "title": "Congress kicked the budget fight to March. Here’s what to know.",
+    "body": "Some Pentagon projects got extra cash in the CR, though well short of what the department says it needs.",
+    "why": "",
+    "sectors": [
+      "policy"
+    ],
+    "type": "Policy & budget",
+    "companies": [],
+    "src": {
+      "t": "Breaking Defense",
+      "u": "https://breakingdefense.com/2026/12/congress-kicked-the-budget-fight-to-march-heres-what-to-know/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-16T06:51:59.748Z",
+    "orgs": [
+      "Congress",
+      "Pentagon"
+    ]
+  },
+  {
+    "id": "u-20261215-dod-led-industry-day-new-hegseth-memo-reflect-trum",
+    "d": "2026-12-15",
+    "title": "DOD-led industry day, new Hegseth memo reflect Trump administration’s latest plans for Autonomous Warfare Command",
+    "body": "Defense officials, uniformed service members and drone vendors packed into an expansive hotel ballroom in northern Virginia on Tuesday to hear from high-profile Pentagon leaders who are two months into the Trump administration's one-year sprint to establish…",
+    "why": "",
+    "sectors": [
+      "policy",
+      "air"
+    ],
+    "type": "Policy & budget",
+    "companies": [],
+    "src": {
+      "t": "DefenseScoop",
+      "u": "https://defensescoop.com/2026/12/15/autonomous-warfare-command-hegseth-industry-day/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-16T06:51:59.748Z",
+    "orgs": [
+      "Autonomous Warfare Command",
+      "Pentagon"
+    ]
+  },
+  {
+    "id": "u-20261215-we-get-our-best-look-at-lockheed-s-ramjet-powered-",
+    "d": "2026-12-15",
+    "title": "We Get Our Best Look At Lockheed’s Ramjet-Powered PrSM Increment 4 After Its First HIMARS Launch",
+    "body": "Lockheed Martin has conducted the first flight test of its Precision Strike Missile (PrSM) Increment 4 offering, launching the ramjet-powered weapon from an M142 High Mobility Artillery Rocket System (HIMARS) and demonstrating its transition from booster…",
+    "why": "",
+    "sectors": [
+      "strike",
+      "primes",
+      "space"
+    ],
+    "type": "",
+    "companies": [
+      "Lockheed Martin"
+    ],
+    "src": {
+      "t": "The War Zone",
+      "u": "https://www.twz.com/land/we-get-our-best-look-at-lockheeds-ramjet-powered-prsm-increment-4-after-its-first-himars-flight",
+      "q": "news"
+    },
+    "addedAt": "2026-12-16T06:51:59.748Z",
+    "orgs": [
+      "Lockheed Martin"
+    ]
+  },
+  {
+    "id": "u-20261215-mq-9-reaper-back-in-production-after-heavy-losses-",
+    "d": "2026-12-15",
+    "title": "MQ-9 Reaper Back In Production After Heavy Losses, New Variant In Development",
+    "body": "In an unexpected announcement, General Atomics says it restarted production of MQ-9A Reaper drones to meet demands from the U.S. Air Force and other customers. A new Block 10 version is also in the works. A key driver here is the dozens of U.S.",
+    "why": "",
+    "sectors": [
+      "air"
+    ],
+    "type": "",
+    "companies": [
+      "General Atomics",
+      "MQ-9 Reaper"
+    ],
+    "src": {
+      "t": "The War Zone",
+      "u": "https://www.twz.com/news-features/mq-9-reaper-is-back-into-production-after-heavy-losses-new-variant-in-development",
+      "q": "news"
+    },
+    "addedAt": "2026-12-16T06:51:59.748Z",
+    "orgs": [
+      "MQ-9 Reaper",
+      "General Atomics",
+      "S. Air Force"
+    ]
+  },
+  {
+    "id": "u-20261215-general-atomics-reopens-mq-9-production-line-after",
+    "d": "2026-12-15",
+    "title": "General Atomics Reopens MQ-9 Production Line After Reaper Losses Against Iran",
+    "body": "General Atomics Aeronautical Systems is reopening its MQ-9A Reaper production line, following months of Air Force losses of the key drone in operations against Iran .",
+    "why": "",
+    "sectors": [
+      "mfg",
+      "air",
+      "adversary"
+    ],
+    "type": "",
+    "companies": [
+      "General Atomics"
+    ],
+    "src": {
+      "t": "Air & Space Forces",
+      "u": "https://www.airandspaceforces.com/general-atomics-reopens-mq-9-production-line-after-reaper-losses-against-iran/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-16T06:51:59.748Z",
+    "orgs": [
+      "General Atomics Aeronautical Systems",
+      "Air Force"
+    ]
+  },
+  {
+    "id": "u-20261215-spacex-outlines-plans-for-next-starship-flight",
+    "d": "2026-12-15",
+    "title": "SpaceX outlines plans for next Starship flight",
+    "body": "SpaceX is gearing up for its next Starship launch, making minor changes to the mission to improve the chances of recovering both stages of the vehicle.",
+    "why": "",
+    "sectors": [
+      "space"
+    ],
+    "type": "",
+    "companies": [
+      "SpaceX"
+    ],
+    "src": {
+      "t": "SpaceNews",
+      "u": "https://spacenews.com/spacex-outlines-plans-for-next-starship-flight/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-16T06:51:59.748Z",
+    "orgs": [
+      "SpaceX"
+    ]
+  },
+  {
+    "id": "u-20261215-havoc-missile-completes-high-speed-flight-test-at-",
+    "d": "2026-12-15",
+    "title": "HAVOC missile completes high-speed flight test at Wallops",
+    "body": "Colorado-based Ursa Major has flown a high-speed test of its HAVOC Missile System from NASA's Wallops Flight Facility on Virginia's Eastern Shore, the company said in a release on Tuesday.",
+    "why": "",
+    "sectors": [
+      "strike"
+    ],
+    "type": "",
+    "companies": [
+      "Ursa Major"
+    ],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/havoc-missile-completes-high-speed-flight-test-at-wallops/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-16T06:51:59.748Z",
+    "orgs": [
+      "HAVOC",
+      "NASA"
+    ]
+  },
+  {
+    "id": "u-20261215-4-vendors-win-drone-bomber-competition-as-pentagon",
+    "d": "2026-12-15",
+    "title": "4 vendors win drone ‘bomber’ competition as Pentagon prepares to buy new robotic attack capabilities",
+    "body": "Four vendors came out on top in the latest Gauntlet competition for the U.S. military's Drone Dominance Program, according to an official announcement posted on the program's website.",
+    "why": "",
+    "sectors": [
+      "air",
+      "policy"
+    ],
+    "type": "Conflict & allies",
+    "companies": [],
+    "src": {
+      "t": "DefenseScoop",
+      "u": "https://defensescoop.com/2026/12/15/pentagon-drone-dominance-program-bomber-gauntlet/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-16T06:51:59.748Z",
+    "orgs": [
+      "Pentagon"
+    ]
+  },
+  {
+    "id": "u-20261215-house-scuttles-rule-to-advance-1-1t-defense-policy",
+    "d": "2026-12-15",
+    "title": "House scuttles rule to advance $1.1T defense policy bill",
+    "body": "In less than a week, a contingent of House Republicans twice have joined with Democrats to prevent the advance of the NDAA.",
+    "why": "",
+    "sectors": [
+      "policy"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Breaking Defense",
+      "u": "https://breakingdefense.com/2026/12/house-scuttles-rule-to-advance-1-1t-defense-policy-bill/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-16T06:51:59.748Z",
+    "orgs": [
+      "House"
+    ]
+  },
+  {
+    "id": "u-20261215-estonian-defense-plan-delays-ballistic-missile-pus",
+    "d": "2026-12-15",
+    "title": "Estonian defense plan delays ballistic missile push, outlines CV90 future",
+    "body": "Estonia Defense Minister Martin Herem warned today that Russia's objectives have not changed, and the threat they pose to Estonia's security is existential.",
+    "why": "",
+    "sectors": [
+      "strike"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Breaking Defense",
+      "u": "https://breakingdefense.com/2026/12/estonian-defense-plan-delays-ballistic-missile-push-outlines-cv90-future/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-16T06:51:59.748Z",
+    "orgs": []
+  },
+  {
+    "id": "u-20261215-spacecom-looking-to-allies-to-fill-gaps-in-space-c",
+    "d": "2026-12-15",
+    "title": "SPACECOM looking to allies to fill ‘gaps’ in space capabilities: Whiting",
+    "body": "Gen. Stephen Whiting, who retires in January, also said that US Space Command is already testing the Space Force's new satellites for tracking airborne targets.",
+    "why": "",
+    "sectors": [
+      "space"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Breaking Defense",
+      "u": "https://breakingdefense.com/2026/12/spacecom-looking-to-allies-to-fill-gaps-in-space-capabilities-whiting/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-16T06:51:59.748Z",
+    "orgs": [
+      "SPACECOM",
+      "US Space Command",
+      "Space Force"
+    ]
+  },
+  {
+    "id": "u-20261215-general-atomics-reopens-reaper-production-pushing-",
+    "d": "2026-12-15",
+    "title": "General Atomics reopens Reaper production, pushing back on DoD replacement plans",
+    "body": "The company says the unusual move of restarting the MQ-9A Reaper's production line can provide a path to a future Block 10 version of the drone, which the firm argues would be a better investment than a budding DoD program to replace it.",
+    "why": "",
+    "sectors": [
+      "air",
+      "mfg"
+    ],
+    "type": "",
+    "companies": [
+      "General Atomics"
+    ],
+    "src": {
+      "t": "Breaking Defense",
+      "u": "https://breakingdefense.com/2026/12/general-atomics-reopens-reaper-production-pushing-back-on-dod-replacement-plans/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-16T06:51:59.748Z",
+    "orgs": [
+      "General Atomics",
+      "DoD"
+    ]
+  },
+  {
+    "id": "u-20261215-australia-issues-fresh-rfi-for-lead-in-fighter-tra",
+    "d": "2026-12-15",
+    "title": "Australia issues fresh RFI for lead-in fighter trainer",
+    "body": "Canberra is seeking aircraft, simulators and a training system to train future fast jet pilots.",
+    "why": "",
+    "sectors": [
+      "air",
+      "global"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Breaking Defense",
+      "u": "https://breakingdefense.com/2026/12/australia-issues-fresh-rfi-for-lead-in-fighter-trainer/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-16T06:51:59.748Z",
+    "orgs": []
+  },
+  {
+    "id": "u-20261215-pilot-program-will-test-firefighting-drone-aircraf",
+    "d": "2026-12-15",
+    "title": "Pilot program will test firefighting drone aircraft at military bases",
+    "body": "At least one military base will be selected next year to test out fighting wildfires with unmanned aircraft, according to a provision in the pending defense budget bill .",
+    "why": "",
+    "sectors": [
+      "air",
+      "policy"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defense News",
+      "u": "https://www.defensenews.com/congress/2026/12/15/pilot-program-will-test-firefighting-drone-aircraft-at-military-bases/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-16T06:51:59.748Z",
+    "orgs": []
+  },
+  {
+    "id": "u-20261215-chinese-made-wing-loong-iii-combat-drones-spotted-",
+    "d": "2026-12-15",
+    "title": "Chinese-made Wing Loong III combat drones spotted at Ethiopian air base",
+    "body": "VIENNA — Satellite images show the Chinese-made Wing Loong III drone at the Ethiopian air force's main air base, suggesting the East African country has become the first known user besides China.",
+    "why": "",
+    "sectors": [
+      "air",
+      "space"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defense News",
+      "u": "https://www.defensenews.com/global/asia-pacific/2026/12/15/chinese-made-wing-loong-iii-combat-drones-spotted-at-ethiopian-air-base/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-16T06:51:59.748Z",
+    "orgs": []
+  },
+  {
+    "id": "u-20261215-south-korea-considers-new-military-command-amid-wa",
+    "d": "2026-12-15",
+    "title": "South Korea considers new military command amid wartime control talks with US",
+    "body": "South Korea is considering establishing a new joint operations command, as Seoul and Washington discuss transferring wartime operational control of South Korean troops from the United States, Seoul's Defence Ministry said on Tuesday.",
+    "why": "",
+    "sectors": [
+      "global"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defense News",
+      "u": "https://www.defensenews.com/pentagon/2026/12/15/south-korea-considers-new-military-command-amid-wartime-control-talks-with-us/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-16T06:51:59.748Z",
+    "orgs": [
+      "Defence Ministry"
+    ]
+  },
+  {
+    "id": "u-20261215-medium-uncrewed-surface-vessels-could-replace-crew",
+    "d": "2026-12-15",
+    "title": "Medium Uncrewed Surface Vessels Could Replace Crewed Ships For Iran Blockade, Acting Navy Secretary Claims",
+    "body": "With an ongoing and seemingly indefinite naval blockade of the Strait of Hormuz adding billions to the Navy's current and anticipated expenditures, acting Navy Secretary Hung Cao says that medium uncrewed surface vessels (MUSVs), a category of drone boat that…",
+    "why": "",
+    "sectors": [
+      "sea",
+      "air",
+      "adversary"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "The War Zone",
+      "u": "https://www.twz.com/sea/medium-uncrewed-surface-vessels-could-replace-crewed-ships-for-iran-blockade-acting-navy-secretary-claims",
+      "q": "news"
+    },
+    "addedAt": "2026-12-16T06:51:59.748Z",
+    "orgs": [
+      "Navy"
+    ]
+  },
+  {
+    "id": "u-20261215-russia-s-new-geran-5k-pelargonia-heavy-warhead-jet",
+    "d": "2026-12-15",
+    "title": "Russia’s New Geran-5K “Pelargonia” Heavy-Warhead Jet Drone Reportedly Used Against Kherson Bridge",
+    "body": "Russia appears to have fielded a heavier-hitting version of its jet-powered Geran-5 one-way attack drone, designated Geran-5K and reportedly nicknamed Pelargonia, and may have already used it against the wrecked Antonivskyi Bridge near Kherson.",
+    "why": "",
+    "sectors": [
+      "air",
+      "adversary"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "The War Zone",
+      "u": "https://www.twz.com/air/russias-new-geran-5k-pelargonia-heavy-warhead-jet-drone-reportedly-used-against-kherson-bridge",
+      "q": "news"
+    },
+    "addedAt": "2026-12-16T06:51:59.748Z",
+    "orgs": []
+  },
+  {
+    "id": "u-20261215-air-force-wants-special-kit-to-rescue-c-130s-stuck",
+    "d": "2026-12-15",
+    "title": "Air Force Wants Special Kit to Rescue C-130s Stuck in Mud",
+    "body": "The Air Force wants to equip C-130 aircrews with a lightweight self-recovery system designed to free aircraft mired in the soft soil of expeditionary airstrips—without heavy equipment.",
+    "why": "",
+    "sectors": [
+      "air"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Air & Space Forces",
+      "u": "https://www.airandspaceforces.com/air-force-wants-de-bogging-kit-for-air-crew-recovery-of-c-130s/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-16T06:51:59.748Z",
+    "orgs": [
+      "Air Force"
+    ]
+  },
+  {
+    "id": "u-20261215-air-force-seeks-ai-agents-to-unify-air-and-missile",
+    "d": "2026-12-15",
+    "title": "Air Force Seeks AI Agents to Unify Air and Missile Defense Data for AOCs",
+    "body": "The Air Force is looking to commercial software and possible artificial intelligence agents to help it create a common picture for air and missile defense data as part of its larger push to create a next-generation air operations center.",
+    "why": "",
+    "sectors": [
+      "ai",
+      "missiledef",
+      "strike",
+      "air"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Air & Space Forces",
+      "u": "https://www.airandspaceforces.com/air-force-seeks-ai-agents-to-unify-air-and-missile-defense-data/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-16T06:51:59.748Z",
+    "orgs": [
+      "Air Force",
+      "Missile Defense"
+    ]
+  },
+  {
+    "id": "u-20261215-u-s-philippines-wrap-south-china-sea-exercise-with",
+    "d": "2026-12-15",
+    "title": "U.S., Philippines Wrap South China Sea Exercise with Reduced American Footprint",
+    "body": "U.S. and Philippine naval forces concluded the Sama Sama maritime training activity last week in the latest South China Sea exercise held between the two allies.",
+    "why": "",
+    "sectors": [
+      "global",
+      "adversary",
+      "sea"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "USNI News",
+      "u": "https://news.usni.org/2026/12/15/u-s-philippines-wrap-south-china-sea-exercise-with-reduced-american-footprint",
+      "q": "news"
+    },
+    "addedAt": "2026-12-16T06:51:59.748Z",
+    "orgs": []
+  },
+  {
+    "id": "u-20261215-air-force-opens-competition-for-satcom-demonstrati",
+    "d": "2026-12-15",
+    "title": "Air Force opens competition for satcom demonstration from medium Earth orbit",
+    "body": "The goal is to demonstrate MEO-based narrowband communications now provided by the geostationary MUOS network.",
+    "why": "",
+    "sectors": [
+      "space",
+      "air"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "SpaceNews",
+      "u": "https://spacenews.com/air-force-opens-competition-for-satcom-demonstration-from-medium-earth-orbit/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-16T06:51:59.748Z",
+    "orgs": [
+      "Air Force"
+    ]
+  },
+  {
+    "id": "u-20261215-as-whiting-nears-retirement-space-command-steps-up",
+    "d": "2026-12-15",
+    "title": "As Whiting nears retirement, Space Command steps up planning for conflict in orbit",
+    "body": "Outgoing commander Gen. Stephen Whiting approved a multinational contingency plan and efforts to integrate commercial capabilities into military space planning.",
+    "why": "",
+    "sectors": [
+      "space"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "SpaceNews",
+      "u": "https://spacenews.com/as-whiting-nears-retirement-space-command-steps-up-planning-for-conflict-in-orbit/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-16T06:51:59.748Z",
+    "orgs": [
+      "Space Command"
+    ]
+  },
+  {
+    "id": "u-20261215-house-lawmaker-pitches-ping-test-to-track-nvidia-a",
+    "d": "2026-12-15",
+    "title": "House Lawmaker Pitches Ping Test to Track NVIDIA AI Chips",
+    "body": "Rep. Bill Foster has pitched a one-millisecond ping test to locate AI chips; an analyst puts its yearly cost at up to $72 million.",
+    "why": "",
+    "sectors": [
+      "ai"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "GovConWire",
+      "u": "https://www.govconwire.com/articles/bill-foster-ping-test-nvidia-ai-chip-tracking-china",
+      "q": "news"
+    },
+    "addedAt": "2026-12-16T06:51:59.748Z",
+    "orgs": []
+  },
+  {
+    "id": "u-20261215-dhs-hunts-aging-encryption-as-ai-advances-rattle-o",
+    "d": "2026-12-15",
+    "title": "DHS hunts aging encryption as AI advances rattle officials",
+    "body": "The Department of Homeland Security's main intelligence unit is asking companies how they would find aging encryption across its networks and help replace it with protections designed to withstand a future quantum computer, amid concerns over how quickly…",
+    "why": "",
+    "sectors": [
+      "ai"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defense One",
+      "u": "https://www.defenseone.com/threats/2026/12/dhs-intelligence-arm-hunts-aging-encryption-ai-advances-rattle-officials/417798/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-16T06:51:59.748Z",
+    "orgs": [
+      "DHS",
+      "Department of Homeland Security"
+    ]
+  },
+  {
+    "id": "u-20261215-israeli-air-force-marks-10-years-with-the-f-35i-ad",
+    "d": "2026-12-15",
+    "title": "Israeli Air Force marks 10 years with the F-35I Adir",
+    "body": "Ten years after two F-35I stealth fighters touched down in the Negev Desert, Israel flies 48 of them and plans to roughly double that number, with the Israeli Air Force celebrating the anniversary this week at the base where the first pair landed.",
+    "why": "",
+    "sectors": [
+      "air",
+      "global"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/israeli-air-force-marks-10-years-with-the-f-35i-adir/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-16T06:51:59.748Z",
+    "orgs": [
+      "Israeli Air Force"
+    ]
+  },
+  {
+    "id": "u-20261215-u-s-air-force-studies-how-kc-135-tankers-could-tal",
+    "d": "2026-12-15",
+    "title": "U.S. Air Force studies how KC-135 tankers could talk to drones",
+    "body": "The U.S. Air Force Research Laboratory wants to know what it would take to let a KC-135 Stratotanker talk directly to a drone while refueling it, and has asked industry to study which radios, antennas and wiring the 1950s-era tanker would need to pass…",
+    "why": "",
+    "sectors": [
+      "air"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/u-s-air-force-studies-how-kc-135-tankers-could-talk-to-drones/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-16T06:51:59.748Z",
+    "orgs": [
+      "U.S. Air Force Research Laboratory"
+    ]
+  },
+  {
+    "id": "u-20261215-leidos-to-install-new-submarine-noise-arrays-at-uk",
+    "d": "2026-12-15",
+    "title": "Leidos to install new submarine noise arrays at UK underwater test range",
+    "body": "The U.S. Navy has hired Leidos to build and install new underwater acoustic measurement arrays at the British Underwater Test and Evaluation Centre, the Royal Navy range off northwest Scotland used to measure how much noise British submarines and surface…",
+    "why": "",
+    "sectors": [
+      "sea",
+      "global",
+      "primes"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/leidos-to-install-new-submarine-noise-arrays-at-uk-underwater-test-range/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-16T06:51:59.748Z",
+    "orgs": [
+      "Leidos",
+      "U.S. Navy",
+      "and",
+      "Royal Navy"
+    ]
+  },
+  {
+    "id": "u-20261215-poland-turns-to-m-code-gps-as-russian-jamming-hits",
+    "d": "2026-12-15",
+    "title": "Poland turns to M-code GPS as Russian jamming hits the Baltic region",
+    "body": "Poland is buying a batch of jam-resistant military GPS receivers for precision weapons through the U.S. government, after the U.S.",
+    "why": "",
+    "sectors": [
+      "ew",
+      "global",
+      "adversary"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/poland-turns-to-m-code-gps-as-russian-jamming-hits-the-baltic-region/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-16T06:51:59.748Z",
+    "orgs": []
+  },
+  {
+    "id": "u-20261215-uss-john-finn-returns-to-japan-after-11-months",
+    "d": "2026-12-15",
+    "title": "USS John Finn Returns to Japan After 11 Months",
+    "body": "U.S. Navy sailors man the rails aboard Arleigh Burke-class guided-missile destroyer USS John Finn (DDG-113) while returns to Commander, Fleet Activities Yokosuka, Japan, following an 11-month deployment in support of Operation Epic Fury, Dec. 12, 2026.",
+    "why": "",
+    "sectors": [
+      "sea",
+      "global"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "USNI News",
+      "u": "https://news.usni.org/2026/12/15/uss-john-finn-returns-to-japan-after-11-months",
+      "q": "news"
+    },
+    "addedAt": "2026-12-16T06:51:59.748Z",
+    "orgs": [
+      "U.S. Navy"
+    ]
+  },
+  {
+    "id": "u-20261215-nasa-eyes-program-to-give-startups-access-to-test-",
+    "d": "2026-12-15",
+    "title": "NASA eyes program to give startups access to test facilities",
+    "body": "WASHINGTON — NASA is considering a new program to give space startups and small businesses access to the agency's test facilities as part of its NASA Builds initiative.",
+    "why": "",
+    "sectors": [
+      "space"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "SpaceNews",
+      "u": "https://spacenews.com/nasa-eyes-program-to-give-startups-access-to-test-facilities/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-16T06:51:59.748Z",
+    "orgs": [
+      "WASHINGTON",
+      "NASA Builds"
+    ]
+  },
+  {
+    "id": "u-20261215-china-matches-annual-launch-record-with-long-march",
+    "d": "2026-12-15",
+    "title": "China matches annual launch record with Long March mission trio",
+    "body": "China matches annual launch record with Long March mission trio.",
+    "why": "",
+    "sectors": [
+      "adversary",
+      "space"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "SpaceNews",
+      "u": "https://spacenews.com/china-matches-annual-launch-record-with-long-march-mission-trio/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-16T06:51:59.748Z",
+    "orgs": []
+  },
+  {
+    "id": "u-20261215-greynoise-earns-awardable-status-on-tradewinds-mar",
+    "d": "2026-12-15",
+    "title": "GreyNoise Earns Awardable Status on Tradewinds Marketplace",
+    "body": "GreyNoise runs a deception sensor network that processes half a billion sessions a day across more than 50 million IP addresses.",
+    "why": "",
+    "sectors": [
+      "sensing"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "GovConWire",
+      "u": "https://www.govconwire.com/articles/greynoise-tradewinds-solutions-marketplace-awardable",
+      "q": "news"
+    },
+    "addedAt": "2026-12-16T06:51:59.748Z",
+    "orgs": [
+      "GreyNoise"
+    ]
+  },
+  {
+    "id": "u-20261215-six-u-s-coast-guard-cutters-shift-from-gulf-to-sou",
+    "d": "2026-12-15",
+    "title": "Six U.S. Coast Guard cutters shift from Gulf to South China Sea",
+    "body": "The U.S. Coast Guard cutter Glen Harris, one of six patrol ships that Washington moved from the Middle East to the western Pacific this year, has been tracked at speed northeast of Singapore, on the edge of the South China Sea, according to ship-tracking data…",
+    "why": "",
+    "sectors": [
+      "adversary",
+      "sea"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/six-u-s-coast-guard-cutters-shift-from-gulf-to-south-china-sea/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-16T06:51:59.748Z",
+    "orgs": [
+      "U.S. Coast Guard"
+    ]
+  },
+  {
+    "id": "u-20261215-swedish-gulfstream-spy-jet-circles-near-russia-s-a",
+    "d": "2026-12-15",
+    "title": "Swedish Gulfstream spy jet circles near Russia’s Arctic bases",
+    "body": "A Swedish Air Force S 102B Korpen, a spy plane built from a Gulfstream business jet, spent several hours on Tuesday flying long loops over Finland, across the border from Russia's heavily armed Kola Peninsula, according to flight-tracking data.",
+    "why": "",
+    "sectors": [
+      "air",
+      "adversary"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/swedish-gulfstream-spy-jet-circles-near-russias-arctic-bases/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-16T06:51:59.748Z",
+    "orgs": [
+      "Gulfstream",
+      "Air Force"
     ]
   },
   {
