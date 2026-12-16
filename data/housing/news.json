@@ -1,5 +1,149 @@
 [
  {
+  "id": "h-20261216-columbus-discovers-air-rights-in-ohio-market-zonin",
+  "d": "2026-12-16",
+  "title": "Columbus discovers air rights in Ohio market zoning overhaul",
+  "body": "New rules start Jan. 13, with no parking minimums in mixed-use districts and extra height for affordable housing",
+  "topics": [
+   "policy"
+  ],
+  "states": [
+   "OH"
+  ],
+  "src": {
+   "t": "HousingWire",
+   "u": "https://www.housingwire.com/articles/columbus-ohio-zoning-overhaul/",
+   "q": "news"
+  }
+ },
+ {
+  "id": "h-20261216-matic-s-home-insurance-outlook-shows-premium-growt",
+  "d": "2026-12-16",
+  "title": "Matic’s home insurance outlook shows premium growth slowing in 2027",
+  "body": "Only 5 states had double-digit increases in 2026, down from 17 states in 2025, led by Nevada at 13.6%",
+  "topics": [
+   "policy"
+  ],
+  "states": [
+   "NV"
+  ],
+  "src": {
+   "t": "HousingWire",
+   "u": "https://www.housingwire.com/articles/2027-home-insurance-outlook/",
+   "q": "news"
+  }
+ },
+ {
+  "id": "h-20261216-builder-confidence-drop-flashes-a-wider-u-s-econom",
+  "d": "2026-12-16",
+  "title": "Builder confidence drop flashes a wider U.S. economy warning",
+  "body": "Homebuilder confidence in December reached a nearly 15-year low, its lowest point since April 2012",
+  "topics": [
+   "construction"
+  ],
+  "states": [],
+  "src": {
+   "t": "HousingWire",
+   "u": "https://www.housingwire.com/articles/nahb-homebuilder-confidence-december/",
+   "q": "news"
+  }
+ },
+ {
+  "id": "h-20261216-ad-mortgage-survey-shows-originators-are-bullish-o",
+  "d": "2026-12-16",
+  "title": "AD Mortgage survey shows originators are bullish on 2027 business expectations",
+  "body": "Survey of 600 pros finds 70.6% expect 2027 origination volume to rise",
+  "topics": [],
+  "states": [],
+  "src": {
+   "t": "HousingWire",
+   "u": "https://www.housingwire.com/articles/ad-mortgage-sentiment-index/",
+   "q": "news"
+  }
+ },
+ {
+  "id": "h-20261216-refi-and-heloc-demand-is-being-reshaped-as-locked-",
+  "d": "2026-12-16",
+  "title": "Refi and HELOC demand is being reshaped as locked-in home equity reaches record levels",
+  "body": "High-cost markets like San Jose and San Francisco lead in trapped equity per property, with much of it considered ‘extremely’ locked in",
+  "topics": [],
+  "states": [
+   "CA"
+  ],
+  "src": {
+   "t": "HousingWire",
+   "u": "https://www.housingwire.com/articles/locked-in-home-equity-hits-record-12-6-trillion-q3-2026/",
+   "q": "news"
+  }
+ },
+ {
+  "id": "h-20261216-2027-pressures-homebuilders-to-modernize-while-cut",
+  "d": "2026-12-16",
+  "title": "2027 pressures homebuilders to modernize while cutting costs",
+  "body": "TraceAir names Cyndie Roche to enterprise strategy as builders try to cut variance across land development and construction",
+  "topics": [
+   "construction"
+  ],
+  "states": [],
+  "src": {
+   "t": "HousingWire",
+   "u": "https://www.housingwire.com/articles/homebuilders-2027-cost-tech/",
+   "q": "news"
+  }
+ },
+ {
+  "id": "h-20261216-three-independents-form-partnering-worldwide-to-wi",
+  "d": "2026-12-16",
+  "title": "Three independents form Partnering Worldwide to widen listing reach",
+  "body": "The marketing alliance aims to boost cross-market referrals in New York, SoCal, New England, and Florida",
+  "topics": [
+   "inventory"
+  ],
+  "states": [
+   "FL",
+   "NY",
+   "PA"
+  ],
+  "src": {
+   "t": "HousingWire",
+   "u": "https://www.housingwire.com/articles/partnering-worldwide-brokerage-alliance/",
+   "q": "news"
+  }
+ },
+ {
+  "id": "h-20261216-7-things-i-m-done-doing-as-a-landlord-in-2027-the-",
+  "d": "2026-12-16",
+  "title": "7 Things I’m Done Doing as a Landlord in 2027 (The First One Cost Me $2,460)",
+  "body": "A self-managing Houston landlord ranks the 7 habits getting cut in 2027, from guessing at rent to taking Venmo, and the Avail tools replacing each one.",
+  "topics": [
+   "rents"
+  ],
+  "states": [
+   "TX"
+  ],
+  "src": {
+   "t": "BiggerPockets",
+   "u": "https://www.biggerpockets.com/blog/landlord-mistakes-to-quit",
+   "q": "news"
+  }
+ },
+ {
+  "id": "h-20261216-does-a-duplex-beat-a-single-family-rental-in-2027",
+  "d": "2026-12-16",
+  "title": "Does a Duplex Beat a Single-Family Rental in 2027?",
+  "body": "You’ve set aside your down payment. What do you invest in: Single-family or multifamily? Single-family properties have more stable tenants, less maintenance, and more inventory on the market. Multifamilies get [ ]",
+  "topics": [
+   "rents",
+   "inventory"
+  ],
+  "states": [],
+  "src": {
+   "t": "BiggerPockets",
+   "u": "https://www.biggerpockets.com/blog/real-estate-1370",
+   "q": "news"
+  }
+ },
+ {
   "id": "h-20261215-the-contradiction-tax-why-ai-alone-cannot-fix-mort",
   "d": "2026-12-15",
   "title": "The Contradiction Tax: Why AI alone cannot fix mortgage lending",
@@ -7387,143 +7531,6 @@
   "src": {
    "t": "BiggerPockets",
    "u": "https://www.biggerpockets.com/blog/property-winterization-for-landlords",
-   "q": "news"
-  }
- },
- {
-  "id": "h-20261007-the-ai-tools-that-save-real-estate-investors-time-",
-  "d": "2026-10-07",
-  "title": "The AI Tools That Save Real Estate Investors Time and Money (Weekly!)",
-  "body": "Still using AI like a fancy search engine? Then you’re leaving hours of your week, and a lot of money, on the table. Using the right AI tools in your [ ]",
-  "topics": [
-   "investing"
-  ],
-  "states": [],
-  "src": {
-   "t": "BiggerPockets",
-   "u": "https://www.biggerpockets.com/blog/rookie-780",
-   "q": "news"
-  }
- },
- {
-  "id": "h-20261007-scott-galloway-stop-being-an-earner-start-being-an",
-  "d": "2026-10-07",
-  "title": "Scott Galloway: Stop Being an Earner, Start Being an Owner",
-  "body": "Get a good corporate job, save some money, and start investing ASAP. If you’re going to buy a house, do it here. That’s Scott Galloway’s advice, or, as you may [ ]",
-  "topics": [
-   "investing"
-  ],
-  "states": [],
-  "src": {
-   "t": "BiggerPockets",
-   "u": "https://www.biggerpockets.com/blog/real-estate-1340",
-   "q": "news"
-  }
- },
- {
-  "id": "h-20261006-america-doesn-t-have-a-housing-shortage-it-s-somet",
-  "d": "2026-10-06",
-  "title": "America Doesn’t Have a Housing “Shortage” (It’s Something Much Worse)",
-  "body": "For years, we’ve been told that the United States is short millions of homes, and that building more units is the key to solving the affordable housing crisis. But a [ ]",
-  "topics": [],
-  "states": [],
-  "src": {
-   "t": "BiggerPockets",
-   "u": "https://www.biggerpockets.com/blog/on-the-market-466",
-   "q": "news"
-  }
- },
- {
-  "id": "h-20261005-from-accidental-landlord-to-40-apartment-units-whi",
-  "d": "2026-10-05",
-  "title": "From Accidental Landlord to 40+ Apartment Units (While Working Full-Time)",
-  "body": "Buying rentals one house at a time works, but what happens when you do the math and realize it’ll take 20 years to change your life? That’s the exact wall [ ]",
-  "topics": [
-   "rents"
-  ],
-  "states": [],
-  "src": {
-   "t": "BiggerPockets",
-   "u": "https://www.biggerpockets.com/blog/rookie-779",
-   "q": "news"
-  }
- },
- {
-  "id": "h-20261005-you-don-t-need-dozens-of-rentals-to-reach-financia",
-  "d": "2026-10-05",
-  "title": "You Don’t Need Dozens of Rentals to Reach Financial Freedom (He Tried It)",
-  "body": "You don’t need to buy dozens of rental properties to have financial freedom. And if you ask today’s guest, less is usually more. For over a decade, John Crutchfield was [ ]",
-  "topics": [
-   "rents"
-  ],
-  "states": [],
-  "src": {
-   "t": "BiggerPockets",
-   "u": "https://www.biggerpockets.com/blog/real-estate-1339",
-   "q": "news"
-  }
- },
- {
-  "id": "h-20261002-higher-rates-sapped-mortgage-demand-surprising-no-",
-  "d": "2026-10-02",
-  "title": "Higher Rates Sapped Mortgage Demand, Surprising No One",
-  "body": "Mortgage demand shocked no one by declining last week as mortgage rates climbed to their highest level in nearly three years. The Mortgage Bankers Association (MBA) reported a 6% drop in total mortgage application volume for the week ending September 25.",
-  "topics": [
-   "rates"
-  ],
-  "states": [],
-  "src": {
-   "t": "Mortgage News Daily",
-   "u": "https://www.mortgagenewsdaily.com/news/10022026-mortgage-applications-mba",
-   "q": "news"
-  }
- },
- {
-  "id": "h-20261002-home-prices-keep-climbing-just-not-everywhere",
-  "d": "2026-10-02",
-  "title": "Home Prices Keep Climbing, Just Not Everywhere",
-  "body": "Home prices picked up a little more speed in July, as both FHFA and the S&P Cotality Case-Shiller Home Price Indices showed stronger annual appreciation than in their previous readings.",
-  "topics": [
-   "prices"
-  ],
-  "states": [],
-  "src": {
-   "t": "Mortgage News Daily",
-   "u": "https://www.mortgagenewsdaily.com/news/10022026-case-shiller-fhfa-home-prices-prices-apprecia",
-   "q": "news"
-  }
- },
- {
-  "id": "h-20261002-7-real-estate-tax-benefits-to-supercharge-your-ren",
-  "d": "2026-10-02",
-  "title": "7 Real Estate Tax Benefits to Supercharge Your Rental Returns in 2027",
-  "body": "We’re always talking about cash flow, appreciation, and loan paydown, but tax benefits are some of the most understated and overlooked advantages of real estate investing. Do you want to [ ]",
-  "topics": [
-   "prices",
-   "rents",
-   "investing",
-   "policy"
-  ],
-  "states": [],
-  "src": {
-   "t": "BiggerPockets",
-   "u": "https://www.biggerpockets.com/blog/real-estate-1338",
-   "q": "news"
-  }
- },
- {
-  "id": "h-20261002-how-much-should-a-house-hack-make-in-2027-rookie-r",
-  "d": "2026-10-02",
-  "title": "How Much Should a House Hack Make in 2027? (Rookie Reply)",
-  "body": "Can the numbers on your house hack still work when your tenant’s rent doesn’t come close to covering the mortgage? And if it won’t cash flow, how much should a [ ]",
-  "topics": [
-   "rents",
-   "investing"
-  ],
-  "states": [],
-  "src": {
-   "t": "BiggerPockets",
-   "u": "https://www.biggerpockets.com/blog/rookie-778",
    "q": "news"
   }
  }

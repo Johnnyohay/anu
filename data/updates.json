@@ -67,6 +67,895 @@
     ]
   },
   {
+    "id": "u-20261216-leidos-secures-95m-army-contract-for-mobile-alps-s",
+    "d": "2026-12-16",
+    "title": "Leidos Secures $95M Army Contract for Mobile ALPS Surveillance Prototypes",
+    "body": "Leidos will develop passive sensing for 360-degree airborne threat surveillance on a faster-deploying platform for defense forces.",
+    "why": "",
+    "sectors": [
+      "sensing",
+      "primes",
+      "policy"
+    ],
+    "type": "Contract",
+    "companies": [],
+    "src": {
+      "t": "GovConWire",
+      "u": "https://www.govconwire.com/articles/leidos-95m-army-alps-mobile-surveillance-contract",
+      "q": "news"
+    },
+    "addedAt": "2026-12-16T21:59:21.561Z",
+    "orgs": [
+      "Leidos"
+    ]
+  },
+  {
+    "id": "u-20261216-army-taps-lockheed-martin-to-serve-as-deployment-m",
+    "d": "2026-12-16",
+    "title": "Army taps Lockheed Martin to serve as ‘deployment manager’ for Next Generation Command and Control capabilities",
+    "body": "The Army has awarded Lockheed Martin a deal worth up to $90 million to serve as the deployment manager for Next Generation Command and Control technologies, the service announced Wednesday.",
+    "why": "",
+    "sectors": [
+      "ai",
+      "primes",
+      "policy"
+    ],
+    "type": "",
+    "companies": [
+      "Lockheed Martin"
+    ],
+    "src": {
+      "t": "DefenseScoop",
+      "u": "https://defensescoop.com/2026/12/16/army-contract-lockheed-martin-ngc2-deployment-manager/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-16T21:59:21.561Z",
+    "orgs": [
+      "Army",
+      "Lockheed Martin"
+    ]
+  },
+  {
+    "id": "u-20261216-ae-industrial-raises-330m-for-venture-fund-iii-und",
+    "d": "2026-12-16",
+    "title": "AE Industrial Raises $330M for Venture Fund III Under DOW-SBA Critical Tech Initiative",
+    "body": "AE Ventures Fund III, one of the first SBICCT-licensed funds, will back early-stage national security and critical technology firms.",
+    "why": "",
+    "sectors": [
+      "capital"
+    ],
+    "type": "Funding",
+    "companies": [
+      "AE Ventures Fund III"
+    ],
+    "src": {
+      "t": "GovConWire",
+      "u": "https://www.govconwire.com/articles/ae-industrial-330m-venture-fund-iii-sbicct-dow-sba",
+      "q": "news"
+    },
+    "addedAt": "2026-12-16T21:59:21.561Z",
+    "orgs": [
+      "AE Ventures Fund III"
+    ]
+  },
+  {
+    "id": "u-20261216-lockheed-and-three-rivals-win-contracts-after-dron",
+    "d": "2026-12-16",
+    "title": "Lockheed and three rivals win contracts after drone laser tests",
+    "body": "Four companies have each received a $1 million U.S. Department of War contract after bringing high-energy lasers to the Utah desert and firing them at drones in a live competition designed to move the weapons into military service faster.",
+    "why": "",
+    "sectors": [
+      "cuas",
+      "air",
+      "primes"
+    ],
+    "type": "Contract",
+    "companies": [],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/lockheed-and-three-rivals-win-contracts-after-drone-laser-tests/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-16T21:59:21.561Z",
+    "orgs": [
+      "Lockheed",
+      "U.S. Department of War"
+    ]
+  },
+  {
+    "id": "u-20261216-general-atomics-to-spend-around-600-million-to-res",
+    "d": "2026-12-16",
+    "title": "General Atomics to spend around $600 million to resume Reaper drone production",
+    "body": "U.S. defense firm General Atomics is taking steps to resume its MQ-9 Reaper drone production line in San Diego with an estimated expenditure of about $600 million, according to a document seen by Reuters.",
+    "why": "General Atomics has $600 million on MQ-9. A rival has to unseat that incumbent to win the next lot.",
+    "sectors": [
+      "air",
+      "mfg"
+    ],
+    "type": "",
+    "companies": [
+      "General Atomics"
+    ],
+    "src": {
+      "t": "Defense News",
+      "u": "https://www.defensenews.com/industry/techwatch/2026/12/16/general-atomics-to-spend-around-600-million-to-resume-reaper-drone-production/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-16T21:59:21.561Z",
+    "orgs": [
+      "General Atomics",
+      "Reuters"
+    ]
+  },
+  {
+    "id": "u-20261216-ursa-major-s-bid-for-a-3-million-hypersonic-missil",
+    "d": "2026-12-16",
+    "title": "Ursa Major’s Bid For A $3 Million Hypersonic Missile Gets Another Flight Test",
+    "body": "HAVOC, a lower-cost hypersonic missile from Ursa Major, got to stretch its legs again earlier this month. On December 8th, HAVOC launched from NASA's Wallops Island test facility on Virginia's coast. The test was paid for entirely by Ursa Major.",
+    "why": "",
+    "sectors": [
+      "strike"
+    ],
+    "type": "",
+    "companies": [
+      "Ursa Major"
+    ],
+    "src": {
+      "t": "The War Zone",
+      "u": "https://www.twz.com/land/ursa-majors-bid-for-a-3-million-hypersonic-missile-gets-another-flight-test",
+      "q": "news"
+    },
+    "addedAt": "2026-12-16T21:59:21.561Z",
+    "orgs": [
+      "Ursa Major",
+      "NASA"
+    ]
+  },
+  {
+    "id": "u-20261216-public-interest-groups-call-on-incoming-congress-t",
+    "d": "2026-12-16",
+    "title": "Public interest groups call on incoming Congress to overturn SpaceX orbital data center approval",
+    "body": "Public interest groups have called on the incoming U.S. Congress to overturn SpaceX's approval to deploy one million orbital data centers, which the FCC granted weeks after Democrats won control of both chambers.",
+    "why": "",
+    "sectors": [
+      "space",
+      "policy"
+    ],
+    "type": "Policy & budget",
+    "companies": [
+      "SpaceX"
+    ],
+    "src": {
+      "t": "SpaceNews",
+      "u": "https://spacenews.com/public-interest-groups-call-on-incoming-congress-to-overturn-spacex-orbital-data-center-approval/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-16T21:59:21.561Z",
+    "orgs": [
+      "Congress",
+      "SpaceX",
+      "FCC"
+    ]
+  },
+  {
+    "id": "u-20261216-advanced-cooling-technologies-acquires-two-firms-e",
+    "d": "2026-12-16",
+    "title": "Advanced Cooling Technologies acquires two firms, eyes more deals",
+    "body": "ATLANTA – Heat management company Advanced Cooling Technologies has acquired two component suppliers, positioning it to compete as a prime for turnkey systems that prevent spacecraft from overheating.",
+    "why": "",
+    "sectors": [
+      "capital"
+    ],
+    "type": "M&A & IPO",
+    "companies": [
+      "Advanced Cooling Technologies"
+    ],
+    "src": {
+      "t": "SpaceNews",
+      "u": "https://spacenews.com/advanced-cooling-technologies-acquires-two-firms-eyes-more-deals/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-16T21:59:21.561Z",
+    "orgs": [
+      "Advanced Cooling Technologies",
+      "ATLANTA"
+    ]
+  },
+  {
+    "id": "u-20261216-how-congress-is-tackling-the-right-to-repair-issue",
+    "d": "2026-12-16",
+    "title": "How Congress is tackling the ‘right to repair’ issue",
+    "body": "New language in the annual defense policy bill would give defense contractors greater control over their intellectual property.",
+    "why": "",
+    "sectors": [
+      "policy"
+    ],
+    "type": "Policy & budget",
+    "companies": [],
+    "src": {
+      "t": "Breaking Defense",
+      "u": "https://breakingdefense.com/2026/12/how-congress-is-tackling-the-right-to-repair-issue/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-16T21:59:21.561Z",
+    "orgs": [
+      "Congress"
+    ]
+  },
+  {
+    "id": "u-20261216-new-sentinel-icbm-costs-rise-again-in-newest-estim",
+    "d": "2026-12-16",
+    "title": "New Sentinel ICBM costs rise again in newest estimate, up to $185 billion",
+    "body": "Officials are aiming for a lower bound cost of $155 billion, reasoning that the multi-decade effort could present some opportunities for cost savings.",
+    "why": "",
+    "sectors": [
+      "strike"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Breaking Defense",
+      "u": "https://breakingdefense.com/2026/12/new-us-icbm-costs-rise-again-in-newest-estimate-up-to-185-billion/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-16T21:59:21.561Z",
+    "orgs": [
+      "Sentinel"
+    ]
+  },
+  {
+    "id": "u-20261216-hegseth-s-elite-8-to-expand-pentagon-drone-dominan",
+    "d": "2026-12-16",
+    "title": "Hegseth’s ‘Elite 8’ to expand Pentagon ‘Drone Dominance’ program",
+    "body": "Defense Secretary Pete Hegseth announced Tuesday at the Project Agincourt Industry Day in Reston, Virginia, that the Pentagon's Drone Dominance program will expand beyond small attack drones to eight categories he dubbed the Elite 8, according to the…",
+    "why": "",
+    "sectors": [
+      "policy",
+      "air"
+    ],
+    "type": "Policy & budget",
+    "companies": [],
+    "src": {
+      "t": "Defense News",
+      "u": "https://www.defensenews.com/unmanned/2026/12/16/hegseths-elite-8-to-expand-pentagon-drone-dominance-program/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-16T21:59:21.561Z",
+    "orgs": [
+      "Pentagon"
+    ]
+  },
+  {
+    "id": "u-20261216-french-lawmakers-call-to-end-tank-program-with-ger",
+    "d": "2026-12-16",
+    "title": "French lawmakers call to end tank program with Germany, push for domestic tank",
+    "body": "PARIS — French lawmakers in a report to the National Assembly's defense committee called for the government to officially end a program with Germany to develop a future ground combat system, and instead channel funds into developing a home-grown tank with a…",
+    "why": "",
+    "sectors": [
+      "ground",
+      "policy",
+      "global"
+    ],
+    "type": "Policy & budget",
+    "companies": [],
+    "src": {
+      "t": "Defense News",
+      "u": "https://www.defensenews.com/global/europe/2026/12/16/french-lawmakers-call-to-end-tank-program-with-germany-push-for-domestic-tank/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-16T21:59:21.561Z",
+    "orgs": [
+      "National Assembly"
+    ]
+  },
+  {
+    "id": "u-20261216-ge-aerospace-to-invest-nearly-350-million-to-boost",
+    "d": "2026-12-16",
+    "title": "GE Aerospace to invest nearly $350 million to boost US military engine production",
+    "body": "Jet engine maker GE Aerospace said on Tuesday it would invest nearly $350 million to build and equip a new manufacturing facility in southwest Ohio to support advanced engine production for the U.S. military.",
+    "why": "",
+    "sectors": [
+      "mfg"
+    ],
+    "type": "",
+    "companies": [
+      "GE Aerospace"
+    ],
+    "src": {
+      "t": "Defense News",
+      "u": "https://www.defensenews.com/industry/techwatch/2026/12/16/ge-aerospace-to-invest-nearly-350-million-to-boost-us-military-engine-production/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-16T21:59:21.561Z",
+    "orgs": [
+      "GE Aerospace"
+    ]
+  },
+  {
+    "id": "u-20261216-kearsarge-amphibious-ready-group-26th-meu-complete",
+    "d": "2026-12-16",
+    "title": "Kearsarge Amphibious Ready Group, 26th MEU Complete 10-day Integration Training",
+    "body": "U.S. Marines with Maritime Raid Force, 26th Marine Expeditionary Unit, depart Wasp-class amphibious assault ship USS Kearsarge (LHD-3) during visit, board, search and seizure training as part of Amphibious Squadron / MEU integration (PMINT) training off the…",
+    "why": "",
+    "sectors": [
+      "sea"
+    ],
+    "type": "",
+    "companies": [
+      "Amphibious Ready Group",
+      "Maritime Raid Force"
+    ],
+    "src": {
+      "t": "USNI News",
+      "u": "https://news.usni.org/2026/12/16/kearsarge-amphibious-ready-group-26th-meu-complete-10-day-integration-training",
+      "q": "news"
+    },
+    "addedAt": "2026-12-16T21:59:21.561Z",
+    "orgs": [
+      "Amphibious Ready Group",
+      "U.S.",
+      "Maritime Raid Force"
+    ]
+  },
+  {
+    "id": "u-20261216-joint-commercial-operations-cell-eyes-space-guild-",
+    "d": "2026-12-16",
+    "title": "Joint Commercial Operations cell eyes ‘space guild’ to ease orbital analyst shortage",
+    "body": "WASHINGTON — The Space Force is considering the establishment of a space guild to develop a cadre of orbital analysts to help address manpower challenges at the Joint Commercial Operations cell.",
+    "why": "",
+    "sectors": [
+      "space"
+    ],
+    "type": "",
+    "companies": [
+      "Joint Commercial Operations"
+    ],
+    "src": {
+      "t": "SpaceNews",
+      "u": "https://spacenews.com/joint-commercial-operations-eyes-space-guild-to-ease-orbital-analyst-shortage/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-16T21:59:21.561Z",
+    "orgs": [
+      "Joint Commercial Operations",
+      "WASHINGTON",
+      "Space Force"
+    ]
+  },
+  {
+    "id": "u-20261216-seagate-space-and-leap-partner-to-expand-offshore-",
+    "d": "2026-12-16",
+    "title": "Seagate Space and LEAP Partner to Expand Offshore Launch Capabilities",
+    "body": "PETERSBURG, FL – December 16, 2026 – Seagate Space Corporation and LEAP have signed a Memorandum of Understanding (MoU) to advance offshore launch capabilities, expanding the geographic reach and operational [ ].",
+    "why": "",
+    "sectors": [
+      "space"
+    ],
+    "type": "",
+    "companies": [
+      "Seagate Space Corporation"
+    ],
+    "src": {
+      "t": "SpaceNews",
+      "u": "https://spacenews.com/seagate-space-and-leap-partner-to-expand-offshore-launch-capabilities/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-16T21:59:21.561Z",
+    "orgs": [
+      "LEAP",
+      "Seagate Space Corporation"
+    ]
+  },
+  {
+    "id": "u-20261216-rocket-lab-to-close-iridium-deal-after-fcc-approva",
+    "d": "2026-12-16",
+    "title": "Rocket Lab to Close Iridium Deal After FCC Approval",
+    "body": "Rocket Lab will operate Iridium's 66-satellite constellation through its RL Space business line.",
+    "why": "",
+    "sectors": [
+      "space"
+    ],
+    "type": "",
+    "companies": [
+      "Rocket Lab",
+      "RL Space"
+    ],
+    "src": {
+      "t": "GovConWire",
+      "u": "https://www.govconwire.com/articles/fcc-approves-rocket-lab-iridium-acquisition",
+      "q": "news"
+    },
+    "addedAt": "2026-12-16T21:59:21.561Z",
+    "orgs": [
+      "Rocket Lab",
+      "FCC",
+      "Iridium",
+      "RL Space"
+    ]
+  },
+  {
+    "id": "u-20261216-nuclear-threats-justify-further-investment-in-the-",
+    "d": "2026-12-16",
+    "title": "Nuclear threats justify further investment in the Sentinel ICBM",
+    "body": "It is vital the Air Force keep Sentinel on track, argue two scholars from the Mitchell Institute.",
+    "why": "",
+    "sectors": [
+      "strike",
+      "air"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Breaking Defense",
+      "u": "https://breakingdefense.com/2026/12/nuclear-threats-justify-further-investment-in-the-sentinel-icbm/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-16T21:59:21.561Z",
+    "orgs": [
+      "Air Force",
+      "Sentinel",
+      "Mitchell Institute"
+    ]
+  },
+  {
+    "id": "u-20261216-us-army-sends-crewless-cargo-ship-on-90-day-logist",
+    "d": "2026-12-16",
+    "title": "US Army sends crewless cargo ship on 90-day logistics trial",
+    "body": "On Tuesday, the Army sent a cargo ship out to sea without a single crew member on board. Launched from Charleston, South Carolina, the ship will begin a 90-day trial, sailing between the continental United States and Caribbean and Central American ports.",
+    "why": "",
+    "sectors": [
+      "sea",
+      "policy"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defense News",
+      "u": "https://www.defensenews.com/industry/techwatch/2026/12/16/army-sends-crewless-cargo-ship-on-90-day-logistics-trial/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-16T21:59:21.561Z",
+    "orgs": [
+      "US Army"
+    ]
+  },
+  {
+    "id": "u-20261216-air-force-gives-sobering-details-on-sentinel-icbm-",
+    "d": "2026-12-16",
+    "title": "Air Force Gives Sobering Details On Sentinel ICBM Program’s Dramatically Ballooning Cost",
+    "body": "The U.S. Air Force has finished restructuring its plans for the LGM-35A Sentinel intercontinental ballistic missile (ICBM), a process that took roughly two years.",
+    "why": "",
+    "sectors": [
+      "strike",
+      "air"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "The War Zone",
+      "u": "https://www.twz.com/nuclear/air-force-gives-sobering-details-on-sentinel-icbm-programs-dramatically-ballooning-cost",
+      "q": "news"
+    },
+    "addedAt": "2026-12-16T21:59:21.561Z",
+    "orgs": [
+      "U.S. Air Force"
+    ]
+  },
+  {
+    "id": "u-20261216-sentinel-icbm-costs-rise-as-air-force-restructures",
+    "d": "2026-12-16",
+    "title": "Sentinel ICBM Costs Rise as Air Force Restructures Program",
+    "body": "The Air Force now expects its next-generation intercontinental ballistic missile, the LGM-35A Sentinel, to cost anywhere from $155 billion to $185 billion following a major restructuring of the program.",
+    "why": "The Air Force has $155B on LGM-35A. A rival has to unseat that incumbent to win the next lot.",
+    "sectors": [
+      "strike",
+      "air"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Air & Space Forces",
+      "u": "https://www.airandspaceforces.com/sentinel-icbm-cost-up-air-force-program-restructure/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-16T21:59:21.561Z",
+    "orgs": [
+      "Sentinel",
+      "Air Force"
+    ]
+  },
+  {
+    "id": "u-20261216-the-space-industry-s-next-giant-leap-starts-at-pur",
+    "d": "2026-12-16",
+    "title": "The Space Industry’s Next Giant Leap Starts at Purdue",
+    "body": "For generations, Purdue University has helped educate and train the professionals at the heart of America's space program.",
+    "why": "",
+    "sectors": [
+      "space"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "SpaceNews",
+      "u": "https://spacenews.com/the-space-industrys-next-giant-leap-starts-at-purdue/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-16T21:59:21.561Z",
+    "orgs": [
+      "Space Industry",
+      "Purdue University"
+    ]
+  },
+  {
+    "id": "u-20261216-india-flies-new-zorawar-light-tank-to-the-himalaya",
+    "d": "2026-12-16",
+    "title": "India flies new Zorawar light tank to the Himalayas in C-17",
+    "body": "India has flown its new Zorawar light tank into the Himalayas aboard a C-17 transport plane, delivering the 25-tonne (27.5-ton) vehicle to an airfield 3,239 meters (10,628 feet) above sea level in a region that borders China.",
+    "why": "",
+    "sectors": [
+      "ground",
+      "global"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/india-flies-new-zorawar-light-tank-to-the-himalayas-in-c-17/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-16T21:59:21.561Z",
+    "orgs": []
+  },
+  {
+    "id": "u-20261216-pentagon-picks-four-companies-to-build-reusable-bo",
+    "d": "2026-12-16",
+    "title": "Pentagon picks four companies to build reusable bomber drones",
+    "body": "The Pentagon has picked four companies, two of them joint ventures with Ukrainian partners, as winners of a competition to supply the U.S.",
+    "why": "",
+    "sectors": [
+      "air",
+      "policy"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/pentagon-picks-four-companies-to-build-reusable-bomber-drones/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-16T21:59:21.561Z",
+    "orgs": [
+      "Pentagon"
+    ]
+  },
+  {
+    "id": "u-20261216-new-zealand-navy-tests-high-speed-drone-boat-for-i",
+    "d": "2026-12-16",
+    "title": "New Zealand navy tests high-speed drone boat for interception",
+    "body": "The Royal New Zealand Navy has been testing a locally built drone boat that can race across the water at up to 90 km/h (56 mph), as it looks at using fast uncrewed vessels to watch the sea and intercept other boats.",
+    "why": "",
+    "sectors": [
+      "air",
+      "sea"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/new-zealand-navy-tests-high-speed-drone-boat-for-interception/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-16T21:59:21.561Z",
+    "orgs": [
+      "Royal New Zealand Navy"
+    ]
+  },
+  {
+    "id": "u-20261216-norway-gets-danish-made-rq-35-heidrun-spy-drones",
+    "d": "2026-12-16",
+    "title": "Norway gets Danish-made RQ-35 Heidrun spy drones",
+    "body": "The Norwegian Army has received 24 Danish-made RQ-35 Heidrun reconnaissance drones, a type that has been flying over the war in Ukraine since 2022, just 82 days after the purchase was ordered, Norway's defense procurement agency said on Wednesday.",
+    "why": "",
+    "sectors": [
+      "air",
+      "sensing",
+      "global"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/norway-gets-danish-made-rq-35-heidrun-spy-drones/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-16T21:59:21.561Z",
+    "orgs": [
+      "Army"
+    ]
+  },
+  {
+    "id": "u-20261216-indian-firm-unveils-system-to-defend-bases-from-dr",
+    "d": "2026-12-16",
+    "title": "Indian firm unveils system to defend bases from drone swarms",
+    "body": "Indian defense company MKU has shown a new counter-drone system that it says can track up to 100 targets at once and stop them by jamming their signals, feeding them false navigation data, shooting at them or sending up interceptor drones.",
+    "why": "",
+    "sectors": [
+      "air",
+      "cuas",
+      "ew"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/indian-firm-unveils-system-to-defend-bases-from-drone-swarms/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-16T21:59:21.561Z",
+    "orgs": [
+      "MKU"
+    ]
+  },
+  {
+    "id": "u-20261216-u-s-army-begins-first-resupply-mission-with-an-aut",
+    "d": "2026-12-16",
+    "title": "U.S. Army begins first resupply mission with an autonomous cargo ship",
+    "body": "The U.S. Army has sent a 55-meter (180-foot) autonomous cargo ship from Charleston, South Carolina, on a 90-day mission to resupply American forces in Central America and the Caribbean, its first operational use of such a vessel to support troops across a…",
+    "why": "An autonomous cargo aircraft is moving from a first flight toward serial production. The open question is which service pays for unmanned logistics airlift once more than one airframe exists.",
+    "sectors": [
+      "sea",
+      "policy"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/u-s-army-begins-first-resupply-mission-with-an-autonomous-cargo-ship/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-16T21:59:21.561Z",
+    "orgs": [
+      "U.S. Army"
+    ]
+  },
+  {
+    "id": "u-20261216-u-s-army-asks-industry-for-a-common-lasso-drone-co",
+    "d": "2026-12-16",
+    "title": "U.S. Army asks industry for a common LASSO drone controller",
+    "body": "The U.S. Army is looking for a single controller that soldiers could use to operate loitering munitions built by different manufacturers, opening a new area of competition within its LASSO strike drone program.",
+    "why": "",
+    "sectors": [
+      "air",
+      "strike",
+      "policy"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/u-s-army-asks-industry-for-a-common-lasso-drone-controller/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-16T21:59:21.561Z",
+    "orgs": [
+      "U.S. Army"
+    ]
+  },
+  {
+    "id": "u-20261216-spanish-company-pledges-50-million-euros-for-proto",
+    "d": "2026-12-16",
+    "title": "Spanish company pledges 50 million euros for prototype LEO broadband satellites",
+    "body": "ATLANTA – Arquimea, a Spanish science and technology company, is funding the development of two prototype satellites for a broadband constellation that could ultimately number 288.",
+    "why": "",
+    "sectors": [
+      "space"
+    ],
+    "type": "Tech milestone",
+    "companies": [],
+    "src": {
+      "t": "SpaceNews",
+      "u": "https://spacenews.com/spanish-company-pledges-50-million-euros-for-prototype-leo-broadband-satellites/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-16T21:59:21.561Z",
+    "orgs": [
+      "ATLANTA",
+      "Arquimea"
+    ]
+  },
+  {
+    "id": "u-20261216-pentagon-sees-decade-long-slip-in-aircraft-readine",
+    "d": "2026-12-16",
+    "title": "Pentagon sees decade-long slip in aircraft readiness rates: GAO",
+    "body": "The new watchdog report shows the Air Force experienced the most acute drop, but even for services with positive numbers, maintenance and supply issues persisted.",
+    "why": "",
+    "sectors": [
+      "air",
+      "policy"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Breaking Defense",
+      "u": "https://breakingdefense.com/2026/12/pentagon-sees-decade-long-slip-in-aircraft-readiness-rates-gao/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-16T21:59:21.561Z",
+    "orgs": [
+      "Pentagon",
+      "Air Force"
+    ]
+  },
+  {
+    "id": "u-20261216-erdogan-says-turkey-in-talks-with-indonesia-russia",
+    "d": "2026-12-16",
+    "title": "Erdogan says Turkey in talks with Indonesia, Russia over offloading S-400",
+    "body": "ANKARA — President Tayyip Erdogan said Turkey has held talks with both Indonesia and Russia over S-400 missile defenses that it had purchased from Moscow, but which it now wants to offload in order to resolve a long-running dispute with Washington.",
+    "why": "",
+    "sectors": [
+      "strike",
+      "adversary"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defense News",
+      "u": "https://www.defensenews.com/pentagon/2026/12/16/erdogan-says-turkey-in-talks-with-indonesia-russia-over-offloading-s-400/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-16T21:59:21.561Z",
+    "orgs": [
+      "Erdogan",
+      "ANKARA"
+    ]
+  },
+  {
+    "id": "u-20261216-zelenskyy-says-he-would-be-willing-to-step-down-if",
+    "d": "2026-12-16",
+    "title": "Zelenskyy says he would be willing to step down if Russia ends the war",
+    "body": "KYIV — Ukrainian President Volodymyr Zelenskyy said on Tuesday he would be willing to step down and not seek re-election if it would end the war with Russia, but he accused Kremlin leader Vladimir Putin of raising crazy questions about his legitimacy just…",
+    "why": "",
+    "sectors": [
+      "adversary"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defense News",
+      "u": "https://www.defensenews.com/global/europe/2026/12/16/zelenskyy-says-he-would-be-willing-to-step-down-if-russia-ends-the-war/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-16T21:59:21.561Z",
+    "orgs": [
+      "KYIV"
+    ]
+  },
+  {
+    "id": "u-20261216-oil-tankers-face-new-threat-in-northern-persian-gu",
+    "d": "2026-12-16",
+    "title": "Oil Tankers Face New Threat In Northern Persian Gulf",
+    "body": "Iran struck a crude oil tanker deep in the northern Persian Gulf, far from the Strait of Hormuz, as drones also hit tankers loading at Iraq's Basrah oil port.",
+    "why": "",
+    "sectors": [
+      "air"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "The War Zone",
+      "u": "https://www.twz.com/news-features/oil-tankers-face-new-threat-in-northern-persian-gulf",
+      "q": "news"
+    },
+    "addedAt": "2026-12-16T21:59:21.561Z",
+    "orgs": []
+  },
+  {
+    "id": "u-20261216-oiler-usns-henry-j-kaiser-receives-presidential-un",
+    "d": "2026-12-16",
+    "title": "Oiler USNS Henry J. Kaiser Receives Presidential Unit Citation for Middle East Deployment",
+    "body": "Arleigh Burke-class guided-missile destroyer USS Delbert D. Black (DDG-119) sails alongside fleet replenishment oiler USNS Henry J. Kaiser (T-AO 187) during a replenishment-at-sea, April 10, 2026. US Navy photo.",
+    "why": "",
+    "sectors": [
+      "sea"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "USNI News",
+      "u": "https://news.usni.org/2026/12/16/oiler-usns-henry-j-kaiser-receives-presidential-unit-citation-for-middle-east-deployment",
+      "q": "news"
+    },
+    "addedAt": "2026-12-16T21:59:21.561Z",
+    "orgs": [
+      "US Navy"
+    ]
+  },
+  {
+    "id": "u-20261216-mvpcu-the-game-changing-centralized-power-conditio",
+    "d": "2026-12-16",
+    "title": "MVPCU: The Game-Changing Centralized Power Conditioning Unit",
+    "body": "Designed to support the full spectrum of satellite platforms from lower-cost, highly adaptable SmallGEO satellites to large-scale BigGEO telecommunications platforms, multi-orbit constellations, and complex scientific observatories the MVPCU establishes a [ ].",
+    "why": "",
+    "sectors": [
+      "space"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "SpaceNews",
+      "u": "https://spacenews.com/mvpcu-the-game-changing-centralized-power-conditioning-unit/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-16T21:59:21.561Z",
+    "orgs": [
+      "MVPCU",
+      "SmallGEO"
+    ]
+  },
+  {
+    "id": "u-20261216-preparations-begin-for-next-starliner-test-flight",
+    "d": "2026-12-16",
+    "title": "Preparations begin for next Starliner test flight",
+    "body": "Preparations are underway for the next test flight of Boeing's CST-100 Starliner commercial crew vehicle, one that will send the spacecraft to the International Space Station without astronauts on board.",
+    "why": "",
+    "sectors": [
+      "space"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "SpaceNews",
+      "u": "https://spacenews.com/preparations-begin-for-next-starliner-test-flight/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-16T21:59:21.561Z",
+    "orgs": [
+      "Boeing"
+    ]
+  },
+  {
+    "id": "u-20261216-reusable-rockets-highlighted-at-china-s-zhuhai-air",
+    "d": "2026-12-16",
+    "title": "Reusable rockets highlighted at China’s Zhuhai Airshow, Beijing writes rules for reflight",
+    "body": "HELSINKI — Reusable rockets were prominently displayed at China's biggest aerospace exhibition, while China's space agency released a framework for standardizing booster recovery and reuse.",
+    "why": "",
+    "sectors": [
+      "adversary",
+      "space"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "SpaceNews",
+      "u": "https://spacenews.com/reusable-rockets-highlighted-at-chinas-zhuhai-airshow-beijing-writes-rules-for-reflight/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-16T21:59:21.561Z",
+    "orgs": []
+  },
+  {
+    "id": "u-20261216-rheinmetall-tests-uncrewed-supply-vehicle-for-u-s-",
+    "d": "2026-12-16",
+    "title": "Rheinmetall tests uncrewed supply vehicle for U.S. Army",
+    "body": "American Rheinmetall says its driverless MUSKOX supply vehicle has completed a successful evaluation for the U.S. Army, which is looking for ways to get ammunition, food and other essentials to frontline troops without putting a driver at risk.",
+    "why": "",
+    "sectors": [
+      "policy"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/rheinmetall-tests-uncrewed-supply-vehicle-for-u-s-army/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-16T21:59:21.561Z",
+    "orgs": [
+      "Rheinmetall",
+      "U.S. Army"
+    ]
+  },
+  {
     "id": "u-20261215-four-european-nations-order-patriot-interceptors-w",
     "d": "2026-12-15",
     "title": "Four European nations order Patriot interceptors worth $2.6 billion made in Bavaria",
@@ -1463,6 +2352,45 @@
       "Gulfstream",
       "Air Force"
     ]
+  },
+  {
+    "id": "u-20261215-hegseth-hosts-south-korean-counterpart-at-pentagon",
+    "d": "2026-12-15",
+    "title": "Hegseth Hosts South Korean Counterpart at Pentagon",
+    "body": "Secretary of War Pete Hegseth hosted Kang Shin-Chul, South Korea's minister of national defense, during a bilateral engagement at the Pentagon.",
+    "why": "",
+    "sectors": [
+      "policy",
+      "global"
+    ],
+    "type": "Policy & budget",
+    "companies": [],
+    "src": {
+      "t": "U.S. Department of War",
+      "u": "https://www.war.gov/News/News-Stories/Article/Article/4679661/hegseth-hosts-south-korean-counterpart-at-pentagon/",
+      "q": "primary"
+    },
+    "addedAt": "2026-12-16T21:59:21.561Z",
+    "orgs": []
+  },
+  {
+    "id": "u-20261215-hegseth-says-u-s-must-stay-ahead-in-emerging-milit",
+    "d": "2026-12-15",
+    "title": "Hegseth Says U.S. Must Stay Ahead in Emerging Military Technology",
+    "body": "Nations that lag in autonomy, robotics and super intelligence will continue to lag, and those that are ahead can make strides much faster, Secretary of War Pete Hegseth said at the Project Agincourt Industry Day.",
+    "why": "",
+    "sectors": [
+      "policy"
+    ],
+    "type": "Policy & budget",
+    "companies": [],
+    "src": {
+      "t": "U.S. Department of War",
+      "u": "https://www.war.gov/News/News-Stories/Article/Article/4678067/hegseth-says-us-must-stay-ahead-in-emerging-military-technology/",
+      "q": "primary"
+    },
+    "addedAt": "2026-12-16T21:59:21.561Z",
+    "orgs": []
   },
   {
     "id": "u-20261214-blue-flag-exercise-marks-50-years-of-command-and-c",
