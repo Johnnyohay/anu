@@ -1,5 +1,66 @@
 [
  {
+  "id": "h-20261217-va-figured-this-out-years-ago-cash-flow-keeps-fami",
+  "d": "2026-12-17",
+  "title": "VA figured this out years ago: Cash flow keeps families in their homes",
+  "body": "MBA sees 30-year rates above 7% through 2027, while serious delinquency rose to 1.60% in Q3 2026",
+  "topics": [
+   "rates",
+   "investing"
+  ],
+  "states": [],
+  "src": {
+   "t": "HousingWire",
+   "u": "https://www.housingwire.com/articles/va-residual-income-cash-flow/",
+   "q": "news"
+  }
+ },
+ {
+  "id": "h-20261217-november-2026-luxury-housing-report-more-for-your-",
+  "d": "2026-12-17",
+  "title": "November 2026 Luxury Housing Report: More for Your Money",
+  "body": "The national luxury threshold fell to $1,178,407 in November, the lowest entry point since December 2021 and the 32nd straight month of annual declines.",
+  "topics": [],
+  "states": [],
+  "src": {
+   "t": "Realtor.com Research",
+   "u": "https://www.realtor.com/research/november-2026-luxury/",
+   "q": "research"
+  }
+ },
+ {
+  "id": "h-20261217-weekly-housing-trends-u-s-market-update-week-endin",
+  "d": "2026-12-17",
+  "title": "Weekly Housing Trends: U.S. Market Update (Week Ending Dec. 12, 2026)",
+  "body": "Get the latest U.S. housing market trends, including inventory shifts, listing activity, prices, and buyer-seller dynamics, with fresh weekly data and insights.",
+  "topics": [
+   "inventory",
+   "sales"
+  ],
+  "states": [],
+  "src": {
+   "t": "Realtor.com Research",
+   "u": "https://www.realtor.com/research/weekly-housing-trends-view-data-week-december-12-2026/",
+   "q": "research"
+  }
+ },
+ {
+  "id": "h-20261217-the-fed-was-right-to-raise-rates",
+  "d": "2026-12-17",
+  "title": "The Fed Was Right to Raise Rates.",
+  "body": "The Fed rate hike was the right decision. I know that’s not what most real estate investors want to hear. Every time I go on social media, I see someone [ ]",
+  "topics": [
+   "rates",
+   "investing"
+  ],
+  "states": [],
+  "src": {
+   "t": "BiggerPockets",
+   "u": "https://www.biggerpockets.com/blog/on-the-market-487",
+   "q": "news"
+  }
+ },
+ {
   "id": "h-20261216-columbus-discovers-air-rights-in-ohio-market-zonin",
   "d": "2026-12-16",
   "title": "Columbus discovers air rights in Ohio market zoning overhaul",
@@ -7467,70 +7528,6 @@
   "src": {
    "t": "BiggerPockets",
    "u": "https://www.biggerpockets.com/blog/rookie-781",
-   "q": "news"
-  }
- },
- {
-  "id": "h-20261008-mortgage-rates-jump-for-seventh-straight-week-to-7",
-  "d": "2026-10-08",
-  "title": "Mortgage Rates Jump For Seventh Straight Week to 7.40%; Highest Rate in 35 Months",
-  "body": "The Freddie Mac 30-year fixed-rate mortgage rose for the seventh consecutive week, up 12 basis points to 7.40%. Rates are now a full 110 basis points higher than they were last year at this time, which was 6.30%.",
-  "topics": [
-   "rates",
-   "policy"
-  ],
-  "states": [],
-  "src": {
-   "t": "Realtor.com Research",
-   "u": "https://www.realtor.com/research/freddie-mac-mortgage-rates-october-8-2026/",
-   "q": "research"
-  }
- },
- {
-  "id": "h-20261008-where-starter-homes-still-exist-a-metro-by-metro-l",
-  "d": "2026-10-08",
-  "title": "Where Starter Homes Still Exist: A Metro-by-Metro Look",
-  "body": "The worst of the starter home crunch appears to be behind us, but the damage runs deep. There are roughly 300,000 fewer affordable listings on the market today than before the pandemic.",
-  "topics": [
-   "inventory"
-  ],
-  "states": [],
-  "src": {
-   "t": "Realtor.com Research",
-   "u": "https://www.realtor.com/research/starter-home-metros-october-2026/",
-   "q": "research"
-  }
- },
- {
-  "id": "h-20261007-comparing-short-term-rental-insurance-5-questions-",
-  "d": "2026-10-07",
-  "title": "Comparing Short-Term Rental Insurance? 5 Questions That Reveal What You’re Actually Looking At",
-  "body": "A screwdriver, a hammer, a saw, and a wrench come from the same toolbox but are for different jobs. You wouldn’t grab one at random and expect it to do [ ]",
-  "topics": [
-   "rents",
-   "investing",
-   "policy"
-  ],
-  "states": [],
-  "src": {
-   "t": "BiggerPockets",
-   "u": "https://www.biggerpockets.com/blog/how-to-compare-short-term-rental-insurance",
-   "q": "news"
-  }
- },
- {
-  "id": "h-20261007-property-winterization-for-landlords-how-to-keep-a",
-  "d": "2026-10-07",
-  "title": "Property Winterization for Landlords: How to Keep a Frozen Pipe From Becoming a Denied Claim",
-  "body": "Right now, frozen pipes probably aren’t on your radar. But your insurance company is already thinking about them. Cold snaps don’t follow your calendar. One hard freeze on a night [ ]",
-  "topics": [
-   "rents",
-   "policy"
-  ],
-  "states": [],
-  "src": {
-   "t": "BiggerPockets",
-   "u": "https://www.biggerpockets.com/blog/property-winterization-for-landlords",
    "q": "news"
   }
  }

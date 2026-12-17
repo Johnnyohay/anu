@@ -1,5 +1,596 @@
 [
   {
+    "id": "u-20261217-5-companies-win-spots-on-2-1b-army-d3i-ii-domain-2",
+    "d": "2026-12-17",
+    "title": "5 Companies Win Spots on $2.1B Army D3I II Domain 2 Vehicle",
+    "body": "Photon Aflux, Intrepid, Signature Data Solutions, Koda Technologies and PeopleTec won spots. The Army received 18 bids.",
+    "why": "",
+    "sectors": [
+      "policy"
+    ],
+    "type": "Contract",
+    "companies": [
+      "Photon Aflux",
+      "Signature Data Solutions",
+      "Technologies"
+    ],
+    "src": {
+      "t": "GovConWire",
+      "u": "https://www.govconwire.com/articles/army-d3i-ii-domain-2-contract-awards-info-integration-data-exploitation",
+      "q": "news"
+    },
+    "addedAt": "2026-12-17T14:00:50.208Z",
+    "orgs": [
+      "Army",
+      "Photon Aflux",
+      "Intrepid",
+      "Signature Data Solutions",
+      "Technologies",
+      "PeopleTec"
+    ]
+  },
+  {
+    "id": "u-20261217-gentex-wins-146-million-u-s-military-helmet-deal",
+    "d": "2026-12-17",
+    "title": "Gentex wins $146 million U.S. military helmet deal",
+    "body": "Gentex Corporation has won a U.S. military contract worth an estimated $145.8 million to supply helmet systems and components to the U.S. Army, U.S. Air Force and U.S. Navy over the next five years, the U.S. Department of War announced on December 16.",
+    "why": "",
+    "sectors": [
+      "air"
+    ],
+    "type": "Contract",
+    "companies": [
+      "Gentex Corporation"
+    ],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/gentex-wins-146-million-u-s-military-helmet-deal/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-17T14:00:50.208Z",
+    "orgs": [
+      "Gentex Corporation",
+      "S. Army",
+      "U.S. Air Force",
+      "U.S. Navy",
+      "U.S. Department of War"
+    ]
+  },
+  {
+    "id": "u-20261217-germany-signs-4-9-billion-deal-for-israeli-extra-m",
+    "d": "2026-12-17",
+    "title": "Germany signs $4.9 billion deal for Israeli EXTRA missiles",
+    "body": "Germany has signed contracts worth about $4.9 billion for Israeli-designed missiles that can hit targets up to 150 km (93 miles) away, along with a production line to build them on German soil.",
+    "why": "",
+    "sectors": [
+      "strike",
+      "global",
+      "mfg"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/germany-signs-4-9-billion-deal-for-israeli-extra-missiles/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-17T14:00:50.208Z",
+    "orgs": []
+  },
+  {
+    "id": "u-20261217-mda-space-revises-canadarm3-contract-to-focus-on-l",
+    "d": "2026-12-17",
+    "title": "MDA Space revises Canadarm3 contract to focus on lunar surface applications",
+    "body": "MDA Space has revised its contract with the Canadian Space Agency to develop the Canadarm3 system, adapting technology intended for the Gateway for use on the lunar surface.",
+    "why": "",
+    "sectors": [
+      "space"
+    ],
+    "type": "Contract",
+    "companies": [
+      "MDA Space"
+    ],
+    "src": {
+      "t": "SpaceNews",
+      "u": "https://spacenews.com/mda-space-revises-canadarm3-contract-to-focus-on-lunar-surface-applications/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-17T14:00:50.208Z",
+    "orgs": [
+      "MDA Space",
+      "Canadian Space Agency"
+    ]
+  },
+  {
+    "id": "u-20261217-pentagon-seeks-elite-engineers-for-new-weapons-dev",
+    "d": "2026-12-17",
+    "title": "Pentagon seeks ‘elite engineers’ for new weapons development group",
+    "body": "The Defense Department is trying to recruit elite engineers to serve in its newly formed Hybrid Advanced Weapons and Kill-Chains Development Group, according to an announcement published this month.",
+    "why": "",
+    "sectors": [
+      "policy"
+    ],
+    "type": "",
+    "companies": [
+      "Hybrid Advanced Weapons",
+      "Kill-Chains Development Group"
+    ],
+    "src": {
+      "t": "Defense News",
+      "u": "https://www.defensenews.com/industry/techwatch/2026/12/17/pentagon-seeks-elite-engineers-for-new-weapons-development-group/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-17T14:00:50.208Z",
+    "orgs": [
+      "Pentagon",
+      "Defense Department",
+      "Hybrid Advanced Weapons",
+      "Kill-Chains Development Group"
+    ]
+  },
+  {
+    "id": "u-20261217-senators-prepared-to-work-through-weekend-as-ndaa-",
+    "d": "2026-12-17",
+    "title": "Senators prepared to work through weekend as NDAA remains unresolved",
+    "body": "Senators have been told to prepare to stay in Washington through the weekend to pass the National Defense Authorization Act, a defense bill approved every year to fund the U.S. military.",
+    "why": "",
+    "sectors": [
+      "policy"
+    ],
+    "type": "Policy & budget",
+    "companies": [],
+    "src": {
+      "t": "Defense News",
+      "u": "https://www.defensenews.com/pentagon/2026/12/16/senators-prepared-to-work-through-weekend-as-ndaa-remains-unresolved/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-17T14:00:50.208Z",
+    "orgs": [
+      "NDAA"
+    ]
+  },
+  {
+    "id": "u-20261217-york-space-bets-on-military-robots-to-boost-satell",
+    "d": "2026-12-17",
+    "title": "York Space bets on military robots to boost satellite demand",
+    "body": "The satellite manufacturer is testing technology for unmanned fleets as it works to convince investors it can expand beyond spacecraft.",
+    "why": "",
+    "sectors": [
+      "space",
+      "mfg"
+    ],
+    "type": "",
+    "companies": [
+      "York Space"
+    ],
+    "src": {
+      "t": "SpaceNews",
+      "u": "https://spacenews.com/york-space-bets-on-military-robots-to-boost-satellite-demand/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-17T14:00:50.208Z",
+    "orgs": [
+      "York Space"
+    ]
+  },
+  {
+    "id": "u-20261217-bae-systems-named-prime-on-156m-nawcad-wolf-ic2-is",
+    "d": "2026-12-17",
+    "title": "BAE Systems Named Prime on $156M NAWCAD WOLF IC2 IS Kitting Program",
+    "body": "The work covers engineering, fabrication, installation and fielding of C5ISR communications and intelligence kits.",
+    "why": "",
+    "sectors": [
+      "primes"
+    ],
+    "type": "",
+    "companies": [
+      "BAE Systems Named Prime"
+    ],
+    "src": {
+      "t": "GovConWire",
+      "u": "https://www.govconwire.com/articles/bae-systems-nawcad-wolf-ic2is-kitting-contract",
+      "q": "news"
+    },
+    "addedAt": "2026-12-17T14:00:50.208Z",
+    "orgs": [
+      "BAE Systems Named Prime"
+    ]
+  },
+  {
+    "id": "u-20261217-ambitious-vtol-fighter-drone-project-moves-to-grou",
+    "d": "2026-12-17",
+    "title": "Ambitious VTOL ‘fighter’ drone project moves to ground tests",
+    "body": "Shield AI's ambitious plan to build a tail-sitting combat drone that takes off straight up like a rocket has reached ground testing at a small airport in Kansas, where engineers are preparing to hang the aircraft from a crane before letting it fly on its own.",
+    "why": "",
+    "sectors": [
+      "air",
+      "ai"
+    ],
+    "type": "",
+    "companies": [
+      "Shield AI"
+    ],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/ambitious-vtol-fighter-drone-project-moves-to-ground-tests/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-17T14:00:50.208Z",
+    "orgs": [
+      "Shield AI"
+    ]
+  },
+  {
+    "id": "u-20261217-russia-s-refusal-to-register-military-satellites-r",
+    "d": "2026-12-17",
+    "title": "Russia’s refusal to register military satellites raises concerns over space law",
+    "body": "Moscow's move looks to be a deliberate policy decision to violate the UN Registration Convention, which it has abided by consistently for the past 60 years, according to experts.",
+    "why": "",
+    "sectors": [
+      "space",
+      "adversary"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Breaking Defense",
+      "u": "https://breakingdefense.com/2026/12/russias-refusal-to-register-military-satellites-raises-concerns-over-space-law/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-17T14:00:50.208Z",
+    "orgs": []
+  },
+  {
+    "id": "u-20261217-germany-goes-on-year-end-20-billion-military-shopp",
+    "d": "2026-12-17",
+    "title": "Germany goes on year-end €20 billion military shopping spree: new Taurus missile and more Leopard tanks",
+    "body": "VIENNA — German lawmakers approved €20.7 billion ($22.16 billion) in defense procurement projects on Wednesday, rounding out a year of significant purchases by the Berlin government.",
+    "why": "",
+    "sectors": [
+      "strike",
+      "global",
+      "policy"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defense News",
+      "u": "https://www.defensenews.com/global/europe/2026/12/17/germany-goes-on-year-end-e20-billion-military-shopping-spree-new-taurus-missile-and-more-leopard-tanks/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-17T14:00:50.208Z",
+    "orgs": []
+  },
+  {
+    "id": "u-20261217-space-force-aiming-to-maximize-launch-faces-near-t",
+    "d": "2026-12-17",
+    "title": "Space Force, Aiming to Maximize Launch, Faces Near Term ‘Crunch’",
+    "body": "This is the first in a two-part series on the future of launch for the Space Force.",
+    "why": "",
+    "sectors": [
+      "space"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Air & Space Forces",
+      "u": "https://www.airandspaceforces.com/space-force-launch-near-term-crunch/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-17T14:00:50.208Z",
+    "orgs": [
+      "Space Force"
+    ]
+  },
+  {
+    "id": "u-20261217-cognition-to-acquire-security-research-firm-zellic",
+    "d": "2026-12-17",
+    "title": "Cognition to Acquire Security Research Firm Zellic, Autonomous Security System V12",
+    "body": "The deal adds an AI agent that audits mission-critical software and has uncovered flaws in Signal, Telegram and the Linux kernel.",
+    "why": "",
+    "sectors": [
+      "ai"
+    ],
+    "type": "M&A & IPO",
+    "companies": [],
+    "src": {
+      "t": "GovConWire",
+      "u": "https://www.govconwire.com/articles/cognition-to-acquire-zellic-v12-security-research-devin",
+      "q": "news"
+    },
+    "addedAt": "2026-12-17T14:00:50.208Z",
+    "orgs": [
+      "Signal",
+      "Telegram"
+    ]
+  },
+  {
+    "id": "u-20261217-former-army-materiel-command-chief-chris-mohan-joi",
+    "d": "2026-12-17",
+    "title": "Former Army Materiel Command Chief Chris Mohan Joins Air as Strategic Adviser",
+    "body": "Air, formerly Govini, has tapped the retired Army sustainment chief to guide its AI-native architecture Enterprise Readiness.",
+    "why": "",
+    "sectors": [
+      "policy"
+    ],
+    "type": "",
+    "companies": [
+      "Govini"
+    ],
+    "src": {
+      "t": "GovConWire",
+      "u": "https://www.govconwire.com/articles/chris-mohan-air-appointment-strategic-adviser",
+      "q": "news"
+    },
+    "addedAt": "2026-12-17T14:00:50.208Z",
+    "orgs": [
+      "Army Materiel Command",
+      "Air",
+      "Enterprise Readiness"
+    ]
+  },
+  {
+    "id": "u-20261217-securityscorecard-s-michael-centrella-on-continuou",
+    "d": "2026-12-17",
+    "title": "SecurityScorecard’s Michael Centrella on Continuous Visibility Into Supply Chain Cyber Risk",
+    "body": "SecurityScorecard Head of Public Policy Michael Centrella said agencies must confirm vendor fixes as AI speeds vulnerability discovery.",
+    "why": "",
+    "sectors": [
+      "cyber",
+      "mfg",
+      "ai"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "GovConWire",
+      "u": "https://www.govconwire.com/articles/securityscorecard-michael-centrella-supply-chain-visibility",
+      "q": "news"
+    },
+    "addedAt": "2026-12-17T14:00:50.208Z",
+    "orgs": [
+      "SecurityScorecard"
+    ]
+  },
+  {
+    "id": "u-20261217-army-s-new-munitions-tracker-uses-ai-to-forecast-u",
+    "d": "2026-12-17",
+    "title": "Army’s new munitions tracker uses AI to forecast usage, solve problems",
+    "body": "In the age of AI, it's not enough for the Army to just keep track of how many munitions it has and how many it's using downrange and in training.",
+    "why": "",
+    "sectors": [
+      "strike",
+      "ai",
+      "policy"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defense One",
+      "u": "https://www.defenseone.com/technology/2026/12/armys-new-munitions-tracker-uses-ai-forecast-usage-solve-problems/417852/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-17T14:00:50.208Z",
+    "orgs": [
+      "Army"
+    ]
+  },
+  {
+    "id": "u-20261217-the-estimated-cost-of-the-sentinel-icbm-program-ha",
+    "d": "2026-12-17",
+    "title": "The estimated cost of the Sentinel ICBM program has doubled",
+    "body": "The Sentinel intercontinental ballistic missile program could cost $185 billion over the coming decades, Pentagon officials said Wednesday, more than double what the Air Force had expected to spend in 2020.",
+    "why": "",
+    "sectors": [
+      "strike",
+      "air"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defense One",
+      "u": "https://www.defenseone.com/defense-systems/2026/12/sentinel-icbm-cost-doubled/417851/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-17T14:00:50.208Z",
+    "orgs": [
+      "Sentinel",
+      "Pentagon",
+      "Air Force"
+    ]
+  },
+  {
+    "id": "u-20261217-poland-builds-new-combat-vehicles-faster-than-plan",
+    "d": "2026-12-17",
+    "title": "Poland builds new combat vehicles faster than planned",
+    "body": "Poland's army is getting 18 new Borsuk infantry fighting vehicles that weren't due until 2027, after the factory that builds them got ahead of its own production schedule.",
+    "why": "",
+    "sectors": [
+      "global",
+      "ground",
+      "mfg"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/poland-builds-new-combat-vehicles-faster-than-planned/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-17T14:00:50.208Z",
+    "orgs": []
+  },
+  {
+    "id": "u-20261217-lithuania-s-army-receives-first-locally-built-grou",
+    "d": "2026-12-17",
+    "title": "Lithuania’s army receives first locally built ground drones",
+    "body": "Lithuania has handed its troops their first locally built ground drones, remotely operated vehicles that can bring supplies to soldiers and carry the wounded away from danger, the country's armed forces said on Thursday.",
+    "why": "",
+    "sectors": [
+      "air",
+      "policy"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/lithuanias-army-receives-first-locally-built-ground-drones/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-17T14:00:50.208Z",
+    "orgs": []
+  },
+  {
+    "id": "u-20261217-from-the-iran-war-to-the-mecca-pact-the-middle-eas",
+    "d": "2026-12-17",
+    "title": "From the Iran war to the Mecca Pact: The Middle East’s year of strategic realignment",
+    "body": "In a special year-end edition of the Middle East Defense Digest, Breaking Defense's Agnes Helou looks back at the biggest regional defense developments of 2026 and what to watch in 2027.",
+    "why": "",
+    "sectors": [
+      "adversary"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Breaking Defense",
+      "u": "https://breakingdefense.com/2026/12/from-the-iran-war-to-the-mecca-pact-the-middle-easts-year-of-strategic-realignment/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-17T14:00:50.208Z",
+    "orgs": [
+      "Middle",
+      "Defense Digest",
+      "Breaking Defense"
+    ]
+  },
+  {
+    "id": "u-20261217-sen-thom-tillis-says-he-expects-defense-bill-debat",
+    "d": "2026-12-17",
+    "title": "Sen. Thom Tillis says he expects defense bill debate ‘through the weekend’",
+    "body": "Veteran Sen. Thom Tillis, R-N.C., said lawmakers will extend their session to talk through major bills, including the National Defense Authorization Act.",
+    "why": "",
+    "sectors": [
+      "policy"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defense News",
+      "u": "https://www.defensenews.com/video/2026/12/16/sen-thom-tillis-says-he-expects-defense-bill-debate-through-the-weekend/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-17T14:00:50.208Z",
+    "orgs": []
+  },
+  {
+    "id": "u-20261217-reach-of-army-mv-75-cheyenne-ii-tiltrotors-could-b",
+    "d": "2026-12-17",
+    "title": "Reach Of Army MV-75 Cheyenne II Tiltrotors Could Be Boosted With Portable Oxygen Generators",
+    "body": "The U.S. Army is exploring options for roll-on/roll-off systems to provide oxygen to MV-75 Cheyenne II tiltrotor crews. The service is interested in this capability specifically to expand options for MV-75 self-deployment during future operations.",
+    "why": "",
+    "sectors": [
+      "policy"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "The War Zone",
+      "u": "https://www.twz.com/air/reach-of-army-mv-75-cheyenne-ii-tiltrotors-could-be-boosted-with-portable-oxygen-generators",
+      "q": "news"
+    },
+    "addedAt": "2026-12-17T14:00:50.208Z",
+    "orgs": [
+      "Reach",
+      "U.S. Army"
+    ]
+  },
+  {
+    "id": "u-20261217-defense-business-brief-1-1-with-the-army-s-chief-w",
+    "d": "2026-12-17",
+    "title": "Defense Business Brief: 1:1 with the Army’s chief weapons buyer",
+    "body": "I recently sat down with Brent Ingraham, the Army's acquisition executive, to talk about ongoing reform efforts, including foreign military sales .",
+    "why": "",
+    "sectors": [
+      "policy"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defense One",
+      "u": "https://www.defenseone.com/business/2026/12/defense-business-brief-11-armys-chief-weapons-buyer/417855/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-17T14:00:50.208Z",
+    "orgs": [
+      "Army"
+    ]
+  },
+  {
+    "id": "u-20261217-argentina-s-army-receives-its-first-two-black-hawk",
+    "d": "2026-12-17",
+    "title": "Argentina’s army receives its first two Black Hawk helicopters",
+    "body": "The first two Black Hawk helicopters for Argentina's army arrived in the country early Thursday in the cargo hold of an Antonov An-124, one of the largest transport planes in the world.",
+    "why": "",
+    "sectors": [
+      "policy"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/argentinas-army-receives-its-first-two-black-hawk-helicopters/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-17T14:00:50.208Z",
+    "orgs": []
+  },
+  {
+    "id": "u-20261217-finland-buys-israeli-atmos-truck-mounted-howitzers",
+    "d": "2026-12-17",
+    "title": "Finland buys Israeli ATMOS truck-mounted howitzers",
+    "body": "Finland will replace the fixed gun turrets that guard its coastline with truck-mounted howitzers from Israel, the country's Ministry of Defence announced Thursday.",
+    "why": "",
+    "sectors": [
+      "global"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/finland-buys-israeli-atmos-truck-mounted-howitzers/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-17T14:00:50.208Z",
+    "orgs": [
+      "Ministry of Defence"
+    ]
+  },
+  {
+    "id": "u-20261217-u-s-army-spy-jet-makes-long-patrol-over-the-black-",
+    "d": "2026-12-17",
+    "title": "U.S. Army spy jet makes long patrol over the Black Sea",
+    "body": "A U.S. Army spy jet that looks like an ordinary business aircraft crossed almost the full length of the Black Sea on Thursday, the same morning a large NATO surveillance drone was tracked over its southern waters, flight data showed.",
+    "why": "",
+    "sectors": [
+      "air",
+      "sensing",
+      "policy",
+      "global"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/u-s-army-spy-jet-makes-long-patrol-over-the-black-sea/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-17T14:00:50.208Z",
+    "orgs": [
+      "U.S. Army",
+      "NATO"
+    ]
+  },
+  {
     "id": "u-20261216-hegseth-announces-sweeping-expansion-of-pentagon-s",
     "d": "2026-12-16",
     "title": "Hegseth Announces Sweeping Expansion of Pentagon’s Drone Dominance Effort",
@@ -953,6 +1544,154 @@
     "orgs": [
       "Rheinmetall",
       "U.S. Army"
+    ]
+  },
+  {
+    "id": "u-20261216-k2-space-picks-general-atomics-laser-terminals-for",
+    "d": "2026-12-16",
+    "title": "K2 Space picks General Atomics laser terminals for U.S. Space Force experiment",
+    "body": "The Space Force is seeking a common communications standard to link satellites built by different manufacturers and operating in different orbits.",
+    "why": "",
+    "sectors": [
+      "space",
+      "cuas"
+    ],
+    "type": "",
+    "companies": [
+      "General Atomics",
+      "K2 Space"
+    ],
+    "src": {
+      "t": "SpaceNews",
+      "u": "https://spacenews.com/k2-space-picks-general-atomics-laser-terminals-for-u-s-space-force-experiment/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-17T14:00:50.208Z",
+    "orgs": [
+      "K2 Space",
+      "General Atomics",
+      "U.S",
+      "Space Force"
+    ]
+  },
+  {
+    "id": "u-20261216-white-sands-missile-launch-inspires-the-next-gener",
+    "d": "2026-12-16",
+    "title": "White Sands Missile Launch Inspires the Next Generation of STEM Leaders",
+    "body": "More than 300 students from local schools gathered at White Sands Missile Range, N.M., to watch a NASA sounding rocket launch, part of a mission that helps calibrate the extreme ultraviolet instruments aboard several spacecraft.",
+    "why": "",
+    "sectors": [
+      "strike",
+      "space"
+    ],
+    "type": "",
+    "companies": [
+      "White Sands Missile Launch"
+    ],
+    "src": {
+      "t": "U.S. Department of War",
+      "u": "https://www.war.gov/News/News-Stories/Article/Article/4679848/white-sands-missile-launch-inspires-the-next-generation-of-stem-leaders/",
+      "q": "primary"
+    },
+    "addedAt": "2026-12-17T14:00:50.208Z",
+    "orgs": [
+      "White Sands Missile Launch",
+      "NASA"
+    ]
+  },
+  {
+    "id": "u-20261216-esa-members-to-meet-to-discuss-european-space-gove",
+    "d": "2026-12-16",
+    "title": "ESA members to meet to discuss European space governance",
+    "body": "Three of Europe's largest space powers are calling for a meeting to address European space governance, including relations between the European Space Agency and the European Commission.",
+    "why": "",
+    "sectors": [
+      "global",
+      "space"
+    ],
+    "type": "",
+    "companies": [
+      "European Commission"
+    ],
+    "src": {
+      "t": "SpaceNews",
+      "u": "https://spacenews.com/esa-members-to-meet-to-discuss-european-space-governance/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-17T14:00:50.208Z",
+    "orgs": [
+      "ESA",
+      "European Space Agency",
+      "European Commission"
+    ]
+  },
+  {
+    "id": "u-20261216-army-launches-first-theater-resupply-autonomous-su",
+    "d": "2026-12-16",
+    "title": "Army Launches First Theater Resupply Autonomous Surface Vessel",
+    "body": "The Army launched the first operational use of an autonomous surface vessel, pairing autonomous navigation with maritime cargo transport for theater resupply, during a 90-day maritime sustainment mission.",
+    "why": "",
+    "sectors": [
+      "sea",
+      "policy"
+    ],
+    "type": "",
+    "companies": [
+      "First Theater"
+    ],
+    "src": {
+      "t": "U.S. Department of War",
+      "u": "https://www.war.gov/News/News-Stories/Article/Article/4679676/army-launches-first-theater-resupply-autonomous-surface-vessel/",
+      "q": "primary"
+    },
+    "addedAt": "2026-12-17T14:00:50.208Z",
+    "orgs": [
+      "Army",
+      "First Theater"
+    ]
+  },
+  {
+    "id": "u-20261216-restructured-sentinel-program-yields-185b-expected",
+    "d": "2026-12-16",
+    "title": "Restructured Sentinel program yields $185B expected cost, Minuteman extension",
+    "body": "The Air Force will kick initial capability for the Sentinel program down the road as a recent restructuring puts the expected cost at more than double the original predicted price tag and extends the shelf life of the program it will replace.",
+    "why": "",
+    "sectors": [
+      "air"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "DefenseScoop",
+      "u": "https://defensescoop.com/2026/12/16/restructured-sentinel-program-expected-cost-minuteman-extension/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-17T14:00:50.208Z",
+    "orgs": [
+      "Sentinel",
+      "Air Force"
+    ]
+  },
+  {
+    "id": "u-20261216-house-passes-nasa-authorization-act",
+    "d": "2026-12-16",
+    "title": "House passes NASA authorization act",
+    "body": "The House overwhelmingly approved a NASA authorization act that would formally back NASA's lunar base plans and extend operations of the International Space Station for two years.",
+    "why": "",
+    "sectors": [
+      "space"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "SpaceNews",
+      "u": "https://spacenews.com/house-passes-nasa-authorization-act/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-17T14:00:50.208Z",
+    "orgs": [
+      "House",
+      "NASA"
     ]
   },
   {
