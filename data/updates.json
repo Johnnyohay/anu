@@ -591,6 +591,651 @@
     ]
   },
   {
+    "id": "u-20261217-former-tutor-s-startup-builds-laser-weapon-to-kill",
+    "d": "2026-12-17",
+    "title": "Former tutor’s startup builds laser weapon to kill drones",
+    "body": "An Indian startup says its new laser weapon shot down a drone within seconds during a test, after unveiling the 51-kilowatt system at a company event this month.",
+    "why": "",
+    "sectors": [
+      "cuas",
+      "air"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/former-tutors-startup-builds-laser-weapon-to-kill-drones/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-17T18:47:02.827Z",
+    "orgs": []
+  },
+  {
+    "id": "u-20261217-vertical-raises-15-million-to-scale-ai-for-deeptec",
+    "d": "2026-12-17",
+    "title": "Vertical raises $15 million to scale AI for deeptech engineering",
+    "body": "ATLANTA – Vertical, a startup creating engineering AI tools for space and other deeptech sectors, has raised $15 million from a team of investors that includes Founders Fund and Creandum.",
+    "why": "",
+    "sectors": [
+      "ai",
+      "capital",
+      "space"
+    ],
+    "type": "Funding",
+    "companies": [
+      "Scale AI",
+      "Founders Fund"
+    ],
+    "src": {
+      "t": "SpaceNews",
+      "u": "https://spacenews.com/vertical-raises-15-million-to-scale-ai-for-deeptech-engineering/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-17T18:47:02.827Z",
+    "orgs": [
+      "ATLANTA",
+      "Founders Fund"
+    ]
+  },
+  {
+    "id": "u-20261217-germany-to-put-patriot-systems-on-new-trucks-for-1",
+    "d": "2026-12-17",
+    "title": "Germany to put Patriot systems on new trucks for $1.9B",
+    "body": "Raytheon has won a $1.9 billion contract to produce truck-mounted Patriot air defense fire units for Germany, the company announced Thursday in Berlin.",
+    "why": "",
+    "sectors": [
+      "missiledef",
+      "global",
+      "primes"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/germany-to-put-patriot-systems-on-new-trucks-for-1-9b/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-17T18:47:02.827Z",
+    "orgs": [
+      "Raytheon"
+    ]
+  },
+  {
+    "id": "u-20261217-former-airbus-u-s-satellite-business-debuts-as-rep",
+    "d": "2026-12-17",
+    "title": "Former Airbus U.S. satellite business debuts as Republic Space",
+    "body": "Cerberus completes acquisition, taps defense industry veterans to lead Republic Space.",
+    "why": "",
+    "sectors": [
+      "space"
+    ],
+    "type": "",
+    "companies": [
+      "Airbus U.S",
+      "Republic Space"
+    ],
+    "src": {
+      "t": "SpaceNews",
+      "u": "https://spacenews.com/former-airbus-u-s-satellite-business-debuts-as-republic-space/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-17T18:47:02.827Z",
+    "orgs": [
+      "Airbus U.S",
+      "Republic Space"
+    ]
+  },
+  {
+    "id": "u-20261217-congress-leaves-a-long-defense-to-do-list-heading-",
+    "d": "2026-12-17",
+    "title": "Congress leaves a long defense to-do list heading into 2027",
+    "body": "Despite reaching a deal on a government funding stopgap, lawmakers have struggled to move the ball forward on other defense priorities.",
+    "why": "",
+    "sectors": [
+      "policy"
+    ],
+    "type": "Policy & budget",
+    "companies": [],
+    "src": {
+      "t": "Breaking Defense",
+      "u": "https://breakingdefense.com/2026/12/congress-leaves-a-long-defense-to-do-list-heading-into-2027/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-17T18:47:02.827Z",
+    "orgs": [
+      "Congress"
+    ]
+  },
+  {
+    "id": "u-20261217-outgoing-hasc-cyber-chair-talks-cybercom-cyber-rul",
+    "d": "2026-12-17",
+    "title": "Outgoing HASC Cyber chair talks CYBERCOM, cyber rules of engagement and more",
+    "body": "Outgoing HASC Cyber chair talks CYBERCOM, cyber rules of engagement and more.",
+    "why": "",
+    "sectors": [
+      "cyber"
+    ],
+    "type": "",
+    "companies": [
+      "HASC Cyber"
+    ],
+    "src": {
+      "t": "Breaking Defense",
+      "u": "https://breakingdefense.com/2026/12/outgoing-hasc-cyber-chair-talks-cybercom-cyber-rules-of-engagement-and-more/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-17T18:47:02.827Z",
+    "orgs": [
+      "HASC Cyber"
+    ]
+  },
+  {
+    "id": "u-20261217-israel-s-elbit-germany-s-diehl-to-set-up-missile-s",
+    "d": "2026-12-17",
+    "title": "Israel’s Elbit, Germany’s Diehl to set up missile shop as part of $5 billion deal",
+    "body": "The arrangement amounts to one of the largest defense export deals in Israel's history, the Israeli Defense Ministry said.",
+    "why": "",
+    "sectors": [
+      "strike",
+      "global"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Breaking Defense",
+      "u": "https://breakingdefense.com/2026/12/israels-elbit-germanys-diehl-to-set-up-missile-shop-as-part-of-5-billion-deal/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-17T18:47:02.827Z",
+    "orgs": [
+      "Elbit",
+      "Israeli Defense Ministry"
+    ]
+  },
+  {
+    "id": "u-20261217-eu-defense-r-d-fund-to-cover-railgun-lasers-and-dr",
+    "d": "2026-12-17",
+    "title": "EU defense R D fund to cover railgun, lasers and drone swarms in 2027",
+    "body": "PARIS — The European Union's flagship defense research and development fund plans to allocate €1 billion (US$1.1 billion) in 2027 for projects that include an electromagnetic railgun, high-power laser weapons and tracking technology to counter hypersonic…",
+    "why": "",
+    "sectors": [
+      "cuas",
+      "air",
+      "strike",
+      "global"
+    ],
+    "type": "",
+    "companies": [
+      "European Union"
+    ],
+    "src": {
+      "t": "Defense News",
+      "u": "https://www.defensenews.com/global/europe/2026/12/17/eu-defense-rd-fund-to-cover-railgun-lasers-and-drone-swarms-in-2027/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-17T18:47:02.827Z",
+    "orgs": [
+      "European Union"
+    ]
+  },
+  {
+    "id": "u-20261217-congress-passes-sweeping-veterans-benefits-bill",
+    "d": "2026-12-17",
+    "title": "Congress passes sweeping veterans benefits bill",
+    "body": "The House passed the Major Richard Star Take Care of America's Veterans Act with a vote of 372-51, clearing the measure for President Trump's signature.",
+    "why": "",
+    "sectors": [
+      "policy"
+    ],
+    "type": "Policy & budget",
+    "companies": [],
+    "src": {
+      "t": "Defense News",
+      "u": "https://www.defensenews.com/video/2026/12/17/congress-passes-sweeping-veterans-benefits-bill/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-17T18:47:02.827Z",
+    "orgs": [
+      "Congress",
+      "House"
+    ]
+  },
+  {
+    "id": "u-20261217-lockheed-martin-eyes-larger-more-challenging-targe",
+    "d": "2026-12-17",
+    "title": "Lockheed Martin Eyes Larger, More Challenging Targets For Laser Weapons",
+    "body": "Lockheed Martin is expanding its portfolio of bleeding-edge laser weapon projects, with a strong focus on air defense and force protection .",
+    "why": "",
+    "sectors": [
+      "cuas",
+      "missiledef",
+      "primes"
+    ],
+    "type": "",
+    "companies": [
+      "Lockheed Martin"
+    ],
+    "src": {
+      "t": "The War Zone",
+      "u": "https://www.twz.com/sponsored-content/lockheed-martin-eyes-larger-more-challenging-targets-for-laser-weapons",
+      "q": "news"
+    },
+    "addedAt": "2026-12-17T18:47:02.827Z",
+    "orgs": [
+      "Lockheed Martin"
+    ]
+  },
+  {
+    "id": "u-20261217-ukraine-unveils-2-500-smart-gun-sight-allowing-tro",
+    "d": "2026-12-17",
+    "title": "Ukraine Unveils $2,500 Smart Gun Sight Allowing Troops To Shoot Around Corners",
+    "body": "For troops fighting in close-quarters combat, not knowing where an enemy might be hiding – just through a doorway, around a corner, or over a high barrier – can be deadly. Ukraine on Wednesday unveiled a new system for reducing that risk.",
+    "why": "",
+    "sectors": [
+      "global"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "The War Zone",
+      "u": "https://www.twz.com/land/ukraine-unveils-2500-smart-gun-sight-allowing-troops-to-shoot-around-corners",
+      "q": "news"
+    },
+    "addedAt": "2026-12-17T18:47:02.827Z",
+    "orgs": []
+  },
+  {
+    "id": "u-20261217-spirit-electronics-aligns-with-forwardedge-asic-to",
+    "d": "2026-12-17",
+    "title": "Spirit Electronics Aligns with ForwardEdge ASIC to Strengthen Its Domestic Semiconductor Ecosystem",
+    "body": "PHOENIX, AZ, 17 December 2026 — Spirit Electronics, a vertically integrated electronics design and manufacturing solutions provider, today announced a strategic collaboration with ForwardEdge ASIC to further expand its domestic [ ].",
+    "why": "",
+    "sectors": [
+      "mfg"
+    ],
+    "type": "",
+    "companies": [
+      "Spirit Electronics",
+      "ForwardEdge ASIC"
+    ],
+    "src": {
+      "t": "SpaceNews",
+      "u": "https://spacenews.com/spirit-electronics-aligns-with-forwardedge-asic-to-strengthen-its-domestic-semiconductor-ecosystem/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-17T18:47:02.827Z",
+    "orgs": [
+      "Spirit Electronics",
+      "ForwardEdge ASIC",
+      "Semiconductor"
+    ]
+  },
+  {
+    "id": "u-20261217-the-second-sputnik-moment-china-s-space-intercepto",
+    "d": "2026-12-17",
+    "title": "The second Sputnik moment: China’s space interceptor test and the case for Golden Dome",
+    "body": "While we have been debating whether Golden Dome will start another arms race, Beijing has moved space-based missile defense from theoretical concept to orbital reality and is well past the laboratory stage.",
+    "why": "",
+    "sectors": [
+      "missiledef",
+      "space",
+      "strike",
+      "adversary"
+    ],
+    "type": "",
+    "companies": [
+      "Golden Dome"
+    ],
+    "src": {
+      "t": "SpaceNews",
+      "u": "https://spacenews.com/the-second-sputnik-moment-chinas-space-interceptor-test-and-the-case-for-golden-dome/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-17T18:47:02.827Z",
+    "orgs": [
+      "Golden Dome"
+    ]
+  },
+  {
+    "id": "u-20261217-lockheed-tests-eyes-of-new-long-range-patriot-miss",
+    "d": "2026-12-17",
+    "title": "Lockheed tests ‘eyes’ of new long-range Patriot missile",
+    "body": "Lockheed Martin has tested the guidance seeker for PAC-3 Edge, a new Patriot interceptor being developed for the U.S. Army to stop faster and more maneuverable missiles, the company announced Thursday.",
+    "why": "",
+    "sectors": [
+      "missiledef",
+      "strike",
+      "primes"
+    ],
+    "type": "",
+    "companies": [
+      "Lockheed Martin"
+    ],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/lockheed-tests-eyes-of-new-long-range-patriot-missile/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-17T18:47:02.827Z",
+    "orgs": [
+      "Lockheed Martin",
+      "U.S. Army"
+    ]
+  },
+  {
+    "id": "u-20261217-france-orders-new-scalp-cruise-missile-without-bri",
+    "d": "2026-12-17",
+    "title": "France orders new SCALP cruise missile without Britain",
+    "body": "France has ordered a new version of the cruise missile that Ukraine has used to hit targets deep behind Russian lines, and it is doing so without Britain, the partner that helped create the weapon.",
+    "why": "",
+    "sectors": [
+      "strike",
+      "global"
+    ],
+    "type": "Contract",
+    "companies": [],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/france-orders-new-scalp-cruise-missile-without-britain/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-17T18:47:02.827Z",
+    "orgs": []
+  },
+  {
+    "id": "u-20261217-dow-seeks-acquisition-reform-to-provide-industrial",
+    "d": "2026-12-17",
+    "title": "DOW Seeks Acquisition Reform to Provide Industrial Base Stability",
+    "body": "Multiyear funding and consistent demand signals are required for Defense contractors to serve the nations military needs efficiently, War Department officials said.",
+    "why": "",
+    "sectors": [
+      "policy",
+      "mfg"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "U.S. Department of War",
+      "u": "https://www.war.gov/News/News-Stories/Article/Article/4680789/dow-seeks-acquisition-reform-to-provide-industrial-base-stability/",
+      "q": "primary"
+    },
+    "addedAt": "2026-12-17T18:47:02.827Z",
+    "orgs": [
+      "War Department"
+    ]
+  },
+  {
+    "id": "u-20261217-rocket-lab-wraps-up-iridium-buy-solidifying-vertic",
+    "d": "2026-12-17",
+    "title": "Rocket Lab wraps up Iridium buy, solidifying vertical integration push",
+    "body": "Rocket Lab's acquisition gives the launch provider control of Iridium's 66-satellite constellation and valuable L-band spectrum rights as it expands its role in national security space missions.",
+    "why": "",
+    "sectors": [
+      "space"
+    ],
+    "type": "",
+    "companies": [
+      "Rocket Lab"
+    ],
+    "src": {
+      "t": "Breaking Defense",
+      "u": "https://breakingdefense.com/2026/12/rocket-lab-wraps-up-iridium-buy-solidifying-vertical-integration-push/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-17T18:47:02.827Z",
+    "orgs": [
+      "Rocket Lab",
+      "Iridium"
+    ]
+  },
+  {
+    "id": "u-20261217-sempulse-prototyping-ai-triage-device-following-di",
+    "d": "2026-12-17",
+    "title": "Sempulse prototyping AI triage device following DIU, Army prize challenge",
+    "body": "Medical manufacturing company Sempulse will advance its artificial intelligence-powered casualty triage prototype under a new award as the Army scouts predictive tools to help treat troops in remote areas where communications cut out.",
+    "why": "",
+    "sectors": [
+      "ai",
+      "mfg",
+      "policy"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "DefenseScoop",
+      "u": "https://defensescoop.com/2026/12/17/ai-medical-triage-device-sempulse-army-diu/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-17T18:47:02.827Z",
+    "orgs": [
+      "Sempulse",
+      "Army"
+    ]
+  },
+  {
+    "id": "u-20261217-marine-corps-issues-recruiting-notice-for-troops-i",
+    "d": "2026-12-17",
+    "title": "Marine Corps issues recruiting notice for troops interested in becoming warrant officers for C2 interface control",
+    "body": "The Marine Corps is trying to recruit troops to serve as warrant officers to help the service manage command-and-control interfaces for complex technical kill webs, according to a recent announcement.",
+    "why": "",
+    "sectors": [
+      "ai"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "DefenseScoop",
+      "u": "https://defensescoop.com/2026/12/17/marine-corps-recruiting-warrant-officers-c2-interface-control/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-17T18:47:02.827Z",
+    "orgs": [
+      "Marine Corps"
+    ]
+  },
+  {
+    "id": "u-20261217-first-squadron-to-shoot-down-japanese-plane-in-wwi",
+    "d": "2026-12-17",
+    "title": "First squadron to shoot down Japanese plane in WWII resurrected for F-35 training",
+    "body": "The 47th Fighter Squadron, whose legacy was born out of the skies of Pearl Harbor on Dec. 7, 1941, is once again taking flight.",
+    "why": "",
+    "sectors": [
+      "air"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defense News",
+      "u": "https://www.defensenews.com/air/2026/12/17/first-squadron-to-shoot-down-japanese-plane-in-wwii-resurrected-for-f-35-training/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-17T18:47:02.827Z",
+    "orgs": []
+  },
+  {
+    "id": "u-20261217-leonardo-teams-with-babcock-to-propose-m-346-jet-t",
+    "d": "2026-12-17",
+    "title": "Leonardo teams with Babcock to propose M-346 jet trainer for Britain",
+    "body": "ROME — Italy's Leonardo has teamed with U.K. firm Babcock to offer its M-346 jet trainer to the Royal Air Force as a replacement for the RAF's ageing fleet of Hawk trainers.",
+    "why": "",
+    "sectors": [
+      "global",
+      "air"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defense News",
+      "u": "https://www.defensenews.com/global/europe/2026/12/17/leonardo-teams-with-babcock-to-propose-m-346-jet-trainer-for-britain/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-17T18:47:02.827Z",
+    "orgs": [
+      "Leonardo",
+      "ROME",
+      "Babcock",
+      "Royal Air Force",
+      "RAF"
+    ]
+  },
+  {
+    "id": "u-20261217-using-space-to-fix-the-weather-forecast-with-rei-g",
+    "d": "2026-12-17",
+    "title": "Using space to fix the weather forecast with Rei Goffer",
+    "body": "In this episode, SpaceNews' Jason Rainbow interviews Rei Goffer, co-founder and chief strategy officer at the space-enabled weather forecasting company Tomorrow.io. They talk about AI's role in forecasting chaotic weather [ ].",
+    "why": "",
+    "sectors": [
+      "space",
+      "ai"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "SpaceNews",
+      "u": "https://spacenews.com/using-space-to-fix-the-weather-forecast-with-rei-goffer/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-17T18:47:02.827Z",
+    "orgs": [
+      "SpaceNews",
+      "Tomorrow"
+    ]
+  },
+  {
+    "id": "u-20261217-rocket-lab-closes-iridium-deal-months-ahead-of-sch",
+    "d": "2026-12-17",
+    "title": "Rocket Lab closes Iridium deal months ahead of schedule",
+    "body": "Iridium will retain its name as Rocket Lab prepares to expand satellite navigation services and develop a new generation of communications satellites.",
+    "why": "",
+    "sectors": [
+      "space"
+    ],
+    "type": "",
+    "companies": [
+      "Rocket Lab"
+    ],
+    "src": {
+      "t": "SpaceNews",
+      "u": "https://spacenews.com/rocket-lab-closes-iridium-deal-months-ahead-of-schedule/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-17T18:47:02.827Z",
+    "orgs": [
+      "Rocket Lab",
+      "Iridium"
+    ]
+  },
+  {
+    "id": "u-20261217-u-s-startup-to-build-ukraine-s-vampire-drone-for-p",
+    "d": "2026-12-17",
+    "title": "U.S. startup to build Ukraine’s Vampire drone for Pentagon",
+    "body": "A heavy Ukrainian drone that Russian troops nicknamed Baba Yaga, after the night-flying witch of Slavic folklore, is on its way to the U.S. military.",
+    "why": "",
+    "sectors": [
+      "air",
+      "global",
+      "policy"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/u-s-startup-to-build-ukraines-vampire-drone-for-pentagon/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-17T18:47:02.827Z",
+    "orgs": [
+      "Pentagon"
+    ]
+  },
+  {
+    "id": "u-20261217-us-house-rejects-defense-policy-bill-raising-conce",
+    "d": "2026-12-17",
+    "title": "US House rejects defense policy bill, raising concern it may fail for the first time",
+    "body": "U.S. lawmakers scrambled on Wednesday to find a way to pass a $1.15 trillion defense policy bill after opposition by Democrats and conservative Republicans stalled it in the House of Representatives.",
+    "why": "",
+    "sectors": [
+      "policy"
+    ],
+    "type": "Tech milestone",
+    "companies": [],
+    "src": {
+      "t": "Defense News",
+      "u": "https://www.defensenews.com/news/pentagon-congress/2026/12/17/us-house-rejects-defense-policy-bill-raising-concern-it-may-fail-for-the-first-time/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-17T18:47:02.827Z",
+    "orgs": [
+      "US House",
+      "House of Representatives"
+    ]
+  },
+  {
+    "id": "u-20261217-77-of-us-military-aircraft-types-have-flunked-miss",
+    "d": "2026-12-17",
+    "title": "77% of US military aircraft types have flunked mission-readiness goal, GAO finds",
+    "body": "More than 77% of U.S. military aircraft models have never met readiness goals over the past decade, according to a new report from the Government Accountability Office.",
+    "why": "",
+    "sectors": [
+      "air"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defense News",
+      "u": "https://www.defensenews.com/pentagon/2026/12/17/77-of-us-military-aircraft-types-have-flunked-mission-readiness-goal-gao-finds/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-17T18:47:02.827Z",
+    "orgs": [
+      "GAO",
+      "Government Accountability Office"
+    ]
+  },
+  {
+    "id": "u-20261217-marad-excludes-tankers-built-repaired-in-countries",
+    "d": "2026-12-17",
+    "title": "MARAD Excludes Tankers Built, Repaired in Countries Under Arms Embargoes From Its Programs",
+    "body": "Tankers built or repaired in countries under an arms embargo will no longer be eligible for use by the U.S. Transportation Command in times of armed conflict or national emergencies, the Maritime Administration announced on Monday.",
+    "why": "",
+    "sectors": [
+      "sea"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "USNI News",
+      "u": "https://news.usni.org/2026/12/17/marad-excludes-tankers-built-repaired-in-countries-under-arms-embargoes-from-its-programs",
+      "q": "news"
+    },
+    "addedAt": "2026-12-17T18:47:02.827Z",
+    "orgs": [
+      "U.S. Transportation Command",
+      "Maritime Administration"
+    ]
+  },
+  {
+    "id": "u-20261217-u-s-army-is-changing-the-shape-of-its-combat-helme",
+    "d": "2026-12-17",
+    "title": "U.S. Army is changing the shape of its combat helmet",
+    "body": "The U.S. Army has chosen a new high-cut helmet for its soldiers, a design that is trimmed away around the ears to leave room for headsets and other equipment, the service announced Thursday.",
+    "why": "",
+    "sectors": [
+      "policy"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/u-s-army-is-changing-the-shape-of-its-combat-helmet/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-17T18:47:02.827Z",
+    "orgs": [
+      "U.S. Army"
+    ]
+  },
+  {
     "id": "u-20261216-hegseth-announces-sweeping-expansion-of-pentagon-s",
     "d": "2026-12-16",
     "title": "Hegseth Announces Sweeping Expansion of Pentagon’s Drone Dominance Effort",
