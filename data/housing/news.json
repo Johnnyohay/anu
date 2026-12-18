@@ -1,5 +1,82 @@
 [
  {
+  "id": "h-20261218-biggest-stories-of-2026-mls-and-realtor-associatio",
+  "d": "2026-12-18",
+  "title": "Biggest stories of 2026: MLS and Realtor association relationships continue to evolve",
+  "body": "Canopy MLS named a standalone CEO as other markets shift to shared ownership models",
+  "topics": [],
+  "states": [],
+  "src": {
+   "t": "HousingWire",
+   "u": "https://www.housingwire.com/articles/realtor-associations-mls-consolidation/",
+   "q": "news"
+  }
+ },
+ {
+  "id": "h-20261218-california-tax-break-bill-returns-as-florida-pays-",
+  "d": "2026-12-18",
+  "title": "California tax break bill returns as Florida pays for its own",
+  "body": "Florida counties cite billions in long-run revenue losses, while California debates exempting home-sale gains for 55-plus owners",
+  "topics": [
+   "policy"
+  ],
+  "states": [
+   "CA",
+   "FL"
+  ],
+  "src": {
+   "t": "HousingWire",
+   "u": "https://www.housingwire.com/articles/california-tax-break-bill-returns-as-florida-pays-for-its-own/",
+   "q": "news"
+  }
+ },
+ {
+  "id": "h-20261218-what-renovation-really-costs-on-rust-belt-housing",
+  "d": "2026-12-18",
+  "title": "What renovation really costs on Rust Belt housing",
+  "body": "Contractors say systems, lead rules and sewer laterals drive budgets; finishes are often only about 1/3 of total cost",
+  "topics": [],
+  "states": [],
+  "src": {
+   "t": "HousingWire",
+   "u": "https://www.housingwire.com/articles/rust-belt-renovation-costs/",
+   "q": "news"
+  }
+ },
+ {
+  "id": "h-20261218-home-prices-finally-catch-up-to-reality-dec-2026-h",
+  "d": "2026-12-18",
+  "title": "Home Prices Finally Catch Up to Reality Dec. 2026 Housing Market Update",
+  "body": "The Federal Reserve just raised rates, the median home price in the U.S. just went negative, and buyers are walking away in droves. The essential ingredients for a housing market [ ]",
+  "topics": [
+   "rates",
+   "prices",
+   "sales"
+  ],
+  "states": [],
+  "src": {
+   "t": "BiggerPockets",
+   "u": "https://www.biggerpockets.com/blog/real-estate-1371",
+   "q": "news"
+  }
+ },
+ {
+  "id": "h-20261218-live-in-it-now-rent-it-later-a-rookie-s-first-rent",
+  "d": "2026-12-18",
+  "title": "Live in It Now, Rent It Later? A Rookie’s First-Rental Plan (Rookie Reply)",
+  "body": "Not every deal that feels safe is the right fit for your goals. Before you buy, it pays to stress-test the assumptions behind future rent growth, tax savings, and bargain [ ]",
+  "topics": [
+   "rents",
+   "policy"
+  ],
+  "states": [],
+  "src": {
+   "t": "BiggerPockets",
+   "u": "https://www.biggerpockets.com/blog/rookie-811",
+   "q": "news"
+  }
+ },
+ {
   "id": "h-20261217-va-figured-this-out-years-ago-cash-flow-keeps-fami",
   "d": "2026-12-17",
   "title": "VA figured this out years ago: Cash flow keeps families in their homes",
@@ -185,6 +262,39 @@
   }
  },
  {
+  "id": "h-20261217-new-york-city-may-crack-down-on-edited-listing-pho",
+  "d": "2026-12-17",
+  "title": "New York City may crack down on edited listing photos",
+  "body": "The proposed rule sets a Jan. 8, 2027 public hearing and could take effect after a 30-day comment period",
+  "topics": [
+   "inventory"
+  ],
+  "states": [
+   "NY",
+   "PA"
+  ],
+  "src": {
+   "t": "HousingWire",
+   "u": "https://www.housingwire.com/articles/nyc-ai-disclosure-listing-photos/",
+   "q": "news"
+  }
+ },
+ {
+  "id": "h-20261217-is-housing-in-a-recession-the-answer-is-far-more-n",
+  "d": "2026-12-17",
+  "title": "Is Housing in a Recession? The Answer Is Far More Nuanced",
+  "body": "Is housing in a recession? Not by the usual definition. Home sales are near multi-decade lows, but nominal prices are holding because a nationwide housing shortage and record homeowner equity mean few owners are forced to sell.",
+  "topics": [
+   "sales"
+  ],
+  "states": [],
+  "src": {
+   "t": "Realtor.com Research",
+   "u": "https://www.realtor.com/research/is-housing-in-a-recession-2026/",
+   "q": "research"
+  }
+ },
+ {
   "id": "h-20261216-columbus-discovers-air-rights-in-ohio-market-zonin",
   "d": "2026-12-16",
   "title": "Columbus discovers air rights in Ohio market zoning overhaul",
@@ -325,6 +435,22 @@
   "src": {
    "t": "BiggerPockets",
    "u": "https://www.biggerpockets.com/blog/real-estate-1370",
+   "q": "news"
+  }
+ },
+ {
+  "id": "h-20261216-6-steps-to-get-your-first-rental-renovation-done-a",
+  "d": "2026-12-16",
+  "title": "6 Steps to Get Your First Rental Renovation Done and Ready for Tenants",
+  "body": "Got your first rental renovation coming up? A contractor quote is a great start, but the investors who finish on budget have a plan before renovation day begins! Welcome back [ ]",
+  "topics": [
+   "rents",
+   "investing"
+  ],
+  "states": [],
+  "src": {
+   "t": "BiggerPockets",
+   "u": "https://www.biggerpockets.com/blog/rookie-810",
    "q": "news"
   }
  },
@@ -7408,126 +7534,6 @@
   "src": {
    "t": "Realtor.com Research",
    "u": "https://www.realtor.com/research/september-2026-rent/",
-   "q": "research"
-  }
- },
- {
-  "id": "h-20261015-a-housing-market-recovery-is-further-away-than-we-",
-  "d": "2026-10-15",
-  "title": "A Housing Market “Recovery” Is Further Away Than We Thought",
-  "body": "The housing market isn’t going back to “normal” anytime soon. In fact, it could take significantly longer than many of us thought. Rates are around 7.5%, median home prices hover [ ]",
-  "topics": [
-   "rates",
-   "prices"
-  ],
-  "states": [],
-  "src": {
-   "t": "BiggerPockets",
-   "u": "https://www.biggerpockets.com/blog/on-the-market-469",
-   "q": "news"
-  }
- },
- {
-  "id": "h-20261015-beazer-homes-stockholders-approve-2-2b-sale-to-dre",
-  "d": "2026-10-15",
-  "title": "Beazer Homes stockholders approve $2.2B sale to Dream Finders",
-  "body": "The all-cash deal is now expected to close on October 20",
-  "topics": [],
-  "states": [],
-  "src": {
-   "t": "HousingWire",
-   "u": "https://www.housingwire.com/articles/beazer-homes-dream-finders-approval/",
-   "q": "news"
-  }
- },
- {
-  "id": "h-20261015-surging-jobsite-raids-put-370-000-new-home-complet",
-  "d": "2026-10-15",
-  "title": "Surging jobsite raids put 370,000 new home completions at risk",
-  "body": "Census data show 256,000 homes under construction and 114,000 not started, as builders push for year end completions",
-  "topics": [
-   "construction"
-  ],
-  "states": [],
-  "src": {
-   "t": "HousingWire",
-   "u": "https://www.housingwire.com/articles/immigration-enforcement-home-pipeline-risk/",
-   "q": "news"
-  }
- },
- {
-  "id": "h-20261014-september-2026-cpi-inflation-hits-3-7-in-a-tough-p",
-  "d": "2026-10-14",
-  "title": "September 2026 CPI: Inflation Hits 3.7% in a Tough Print for Housing",
-  "body": "September’s consumer price index came in hotter than forecasters expected, and core ticked back up to 2.6%. Here’s what it means for the Fed, consumers, and the housing market.",
-  "topics": [
-   "rates"
-  ],
-  "states": [],
-  "src": {
-   "t": "Realtor.com Research",
-   "u": "https://www.realtor.com/research/cpi-inflation-september-2026/",
-   "q": "research"
-  }
- },
- {
-  "id": "h-20261014-september-2026-luxury-housing-report-where-luxury-",
-  "d": "2026-10-14",
-  "title": "September 2026 Luxury Housing Report: Where Luxury Homes Get Top-Rated Elementary Schools",
-  "body": "Luxury entry prices fell to $1.199 million in September, the 30th straight month of annual decline. This month’s special angle looks at where luxury homes are assigned to top-rated elementary schools, led by Naples-Marco Island at 9.3 out of 10.",
-  "topics": [],
-  "states": [
-   "FL"
-  ],
-  "src": {
-   "t": "Realtor.com Research",
-   "u": "https://www.realtor.com/research/september-2026-luxury/",
-   "q": "research"
-  }
- },
- {
-  "id": "h-20261014-long-term-rentals-everything-you-need-to-know-befo",
-  "d": "2026-10-14",
-  "title": "Long-Term Rentals: Everything You Need to Know Before You Self-Manage",
-  "body": "Thinking about investing in long-term rentals? Finding the property is only half the battle. Getting it rent-ready, landing great tenants, and keeping everything running smoothly is where successful landlords get [ ]",
-  "topics": [
-   "rents",
-   "investing"
-  ],
-  "states": [],
-  "src": {
-   "t": "BiggerPockets",
-   "u": "https://www.biggerpockets.com/blog/rookie-783",
-   "q": "news"
-  }
- },
- {
-  "id": "h-20261014-from-a-55k-rental-to-biggerpockets-ceo-and-financi",
-  "d": "2026-10-14",
-  "title": "From a $55K Rental to BiggerPockets CEO and Financial Freedom",
-  "body": "16 years ago, Eric Augustyn had the same fear that keeps many of us up at night: What if I get fired? He had just survived the 2008 financial crash, [ ]",
-  "topics": [
-   "rents"
-  ],
-  "states": [],
-  "src": {
-   "t": "BiggerPockets",
-   "u": "https://www.biggerpockets.com/blog/real-estate-1343",
-   "q": "news"
-  }
- },
- {
-  "id": "h-20261013-existing-home-sales-point-to-a-slow-market-despite",
-  "d": "2026-10-13",
-  "title": "Existing Home Sales Point to a Slow Market Despite Uptick",
-  "body": "Existing home sales ran at a 3.99M pace in September, 2.2% behind the September 2025 pace (4.08M) but up 1.5% from their August pace of 3.93M which was revised down from the initially reported tally (3.98M).",
-  "topics": [
-   "sales"
-  ],
-  "states": [],
-  "src": {
-   "t": "Realtor.com Research",
-   "u": "https://www.realtor.com/research/existing-home-sales-september-2026/",
    "q": "research"
   }
  }

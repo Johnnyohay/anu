@@ -1,5 +1,431 @@
 [
   {
+    "id": "u-20261218-fincantieri-marine-group-awarded-4-landing-ship-me",
+    "d": "2026-12-18",
+    "title": "Fincantieri Marine Group Awarded 4 Landing Ship Mediums in $1.2B Deal",
+    "body": "Fincantieri Marine Group will build four McClung-class Landing Ship Mediums as part of a $1.2 billion deal with vessel construction manager TOTE Services, both companies announced on Friday morning.",
+    "why": "",
+    "sectors": [
+      "sea"
+    ],
+    "type": "Contract",
+    "companies": [],
+    "src": {
+      "t": "USNI News",
+      "u": "https://news.usni.org/2026/12/18/fincantieri-marine-group-awarded-4-landing-ship-mediums-in-1-2b-deal",
+      "q": "news"
+    },
+    "addedAt": "2026-12-18T14:00:45.425Z",
+    "orgs": [
+      "Fincantieri Marine Group"
+    ]
+  },
+  {
+    "id": "u-20261218-dzyne-to-supply-army-counter-uas-capabilities-unde",
+    "d": "2026-12-18",
+    "title": "DZYNE to Supply Army Counter-UAS Capabilities Under $500M Contract",
+    "body": "DZYNE's first order under the potential $500 million Army IDIQ covers Dronebuster handheld systems for Western Hemisphere Command.",
+    "why": "",
+    "sectors": [
+      "cuas",
+      "policy"
+    ],
+    "type": "Contract",
+    "companies": [],
+    "src": {
+      "t": "GovConWire",
+      "u": "https://www.govconwire.com/articles/dzyne-technologies-army-counter-uas-idiq-jiatf-401",
+      "q": "news"
+    },
+    "addedAt": "2026-12-18T14:00:45.425Z",
+    "orgs": [
+      "Army",
+      "Western Hemisphere Command"
+    ]
+  },
+  {
+    "id": "u-20261218-u-s-army-hands-dronebuster-maker-dzyne-500m-counte",
+    "d": "2026-12-18",
+    "title": "U.S. Army hands Dronebuster maker DZYNE $500M counter-drone deal",
+    "body": "The U.S. Army has given DZYNE Technologies a counter-drone contract with a ceiling of $500 million, opening a three-year channel through which the service can buy the company's commercial systems for finding, tracking and defeating hostile drones, the U.S.",
+    "why": "",
+    "sectors": [
+      "cuas",
+      "air",
+      "policy"
+    ],
+    "type": "",
+    "companies": [
+      "DZYNE Technologies"
+    ],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/u-s-army-hands-dronebuster-maker-dzyne-500m-counter-drone-deal/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-18T14:00:45.425Z",
+    "orgs": [
+      "U.S. Army",
+      "DZYNE Technologies"
+    ]
+  },
+  {
+    "id": "u-20261218-germany-orders-new-highly-mobile-patriot-launchers",
+    "d": "2026-12-18",
+    "title": "Germany Orders New Highly Mobile Patriot Launchers Informed By Ukrainian ‘SAMbush’ Tactics",
+    "body": "Raytheon has received a contract worth nearly $2 billion to supply new upgraded truck-based Patriot surface-to-air missile systems to Germany. The company says the improvements leverage lessons learned from the ongoing conflict in Ukraine.",
+    "why": "",
+    "sectors": [
+      "missiledef",
+      "global",
+      "strike",
+      "primes"
+    ],
+    "type": "Contract",
+    "companies": [],
+    "src": {
+      "t": "The War Zone",
+      "u": "https://www.twz.com/land/germany-orders-new-highly-mobile-patriot-launchers-informed-by-ukrainian-sambush-tactics",
+      "q": "news"
+    },
+    "addedAt": "2026-12-18T14:00:45.425Z",
+    "orgs": [
+      "Tactics",
+      "Raytheon"
+    ]
+  },
+  {
+    "id": "u-20261218-godspeed-capital-raises-1-4b-for-fund-iv",
+    "d": "2026-12-18",
+    "title": "Godspeed Capital Raises $1.4B for Fund IV",
+    "body": "Godspeed Capital will use its fourth fund to back defense and government companies owned by their founders and management teams.",
+    "why": "",
+    "sectors": [
+      "capital"
+    ],
+    "type": "Funding",
+    "companies": [
+      "Godspeed Capital"
+    ],
+    "src": {
+      "t": "GovConWire",
+      "u": "https://www.govconwire.com/articles/godspeed-capital-1-4b-fund-iv-hard-cap-defense-government",
+      "q": "news"
+    },
+    "addedAt": "2026-12-18T14:00:45.425Z",
+    "orgs": [
+      "Godspeed Capital"
+    ]
+  },
+  {
+    "id": "u-20261218-u-s-air-force-to-replace-1980s-pilot-helmet-in-83-",
+    "d": "2026-12-18",
+    "title": "U.S. Air Force to replace 1980s pilot helmet in $83.4M deal",
+    "body": "The U.S. Air Force's next helmet for fighter pilots and other fixed-wing aircrew, which is due to replace a design from the 1980s under a contract worth up to $83.4 million, started as a project a team of acquisition officials picked minutes before a meeting…",
+    "why": "",
+    "sectors": [
+      "air"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/u-s-air-force-to-replace-1980s-pilot-helmet-in-83-4m-deal/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-18T14:00:45.425Z",
+    "orgs": [
+      "U.S. Air Force"
+    ]
+  },
+  {
+    "id": "u-20261218-british-drone-boat-maker-to-invest-50m-in-new-flor",
+    "d": "2026-12-18",
+    "title": "British drone boat maker to invest $50M in new Florida plant",
+    "body": "British drone boat maker Kraken Technology Group has opened its first factory in the United States, a 65-acre waterfront site in Flagler Beach, Florida, where it plans to build uncrewed surface vessels for American defense and commercial customers and to hire…",
+    "why": "",
+    "sectors": [
+      "air",
+      "sea",
+      "mfg"
+    ],
+    "type": "",
+    "companies": [
+      "Kraken Technology Group"
+    ],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/british-drone-boat-maker-to-invest-50m-in-new-florida-plant/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-18T14:00:45.425Z",
+    "orgs": [
+      "Kraken Technology Group"
+    ]
+  },
+  {
+    "id": "u-20261218-another-ndaa-vote-fails-policy-bill-may-slip-to-ne",
+    "d": "2026-12-18",
+    "title": "Another NDAA Vote Fails, Policy Bill May Slip to Next Congress",
+    "body": "Congress appears increasingly unlikely to pass a key defense policy bill by the end of the year, which would delay military construction projects and pay raises and bonuses for troops.",
+    "why": "",
+    "sectors": [
+      "policy"
+    ],
+    "type": "Policy & budget",
+    "companies": [],
+    "src": {
+      "t": "Air & Space Forces",
+      "u": "https://www.airandspaceforces.com/ndaa-vote-fails-congress-policy-bill-2027/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-18T14:00:45.425Z",
+    "orgs": [
+      "Next",
+      "Congress"
+    ]
+  },
+  {
+    "id": "u-20261218-canada-buys-840-locally-made-fpv-drones-for-5-2m",
+    "d": "2026-12-18",
+    "title": "Canada buys 840 locally made FPV drones for $5.2M",
+    "body": "Canada will buy 840 Canadian-made first-person-view drones from a small New Brunswick company so its soldiers can test them in the field, Defence Minister David McGuinty announced on Thursday, in an order worth C$7.6 million (about $5.4 million).",
+    "why": "",
+    "sectors": [
+      "air"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/canada-buys-840-locally-made-fpv-drones-for-5-2m/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-18T14:00:45.425Z",
+    "orgs": []
+  },
+  {
+    "id": "u-20261218-south-korea-bets-big-on-unmanned-weaponry-in-stand",
+    "d": "2026-12-18",
+    "title": "South Korea bets big on unmanned weaponry in standoff with the North",
+    "body": "SEOUL — Faced by a belligerent neighbor to its north, one whose military outnumbers it by nearly three to one, South Korea is putting its trust in unmanned technology and systems to maintain an edge over Pyongyang.",
+    "why": "",
+    "sectors": [
+      "global"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defense News",
+      "u": "https://www.defensenews.com/global/asia-pacific/2026/12/18/south-korea-bets-big-on-unmanned-weaponry-in-standoff-with-the-north/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-18T14:00:45.425Z",
+    "orgs": []
+  },
+  {
+    "id": "u-20261218-after-serbian-explosives-plant-blast-europe-rushes",
+    "d": "2026-12-18",
+    "title": "After Serbian explosives plant blast, Europe rushes to expand TNT production",
+    "body": "WARSAW, Poland — Authorities in Poland are tightening security at Europe's only major production facility of trinitrotoluene (TNT) in the country, following a deadly blast at a Serbian plant this month.",
+    "why": "",
+    "sectors": [
+      "global"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defense News",
+      "u": "https://www.defensenews.com/global/europe/2026/12/18/after-serbian-explosives-plant-blast-europe-rushes-to-expand-tnt-production/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-18T14:00:45.425Z",
+    "orgs": []
+  },
+  {
+    "id": "u-20261218-rocket-lab-closes-iridium-purchase",
+    "d": "2026-12-18",
+    "title": "Rocket Lab Closes Iridium Purchase",
+    "body": "Rocket Lab plans to build a next-generation Iridium constellation in-house, with up to 20 times more beams per satellite expected.",
+    "why": "",
+    "sectors": [
+      "space"
+    ],
+    "type": "",
+    "companies": [
+      "Rocket Lab"
+    ],
+    "src": {
+      "t": "GovConWire",
+      "u": "https://www.govconwire.com/articles/rocket-lab-iridium-acquisition-closes-l-band-leo-network",
+      "q": "news"
+    },
+    "addedAt": "2026-12-18T14:00:45.425Z",
+    "orgs": [
+      "Rocket Lab"
+    ]
+  },
+  {
+    "id": "u-20261218-former-lanteris-chief-chris-johnson-named-t2s-solu",
+    "d": "2026-12-18",
+    "title": "Former Lanteris Chief Chris Johnson Named T2S Solutions President",
+    "body": "The Madison Dearborn-backed firm tapped the Boeing and Maxar veteran to lead its next growth phase across space and defense markets.",
+    "why": "",
+    "sectors": [
+      "space"
+    ],
+    "type": "",
+    "companies": [
+      "T2S Solutions"
+    ],
+    "src": {
+      "t": "GovConWire",
+      "u": "https://www.govconwire.com/articles/t2s-chris-johnson-president-lanteris",
+      "q": "news"
+    },
+    "addedAt": "2026-12-18T14:00:45.425Z",
+    "orgs": [
+      "Lanteris",
+      "T2S Solutions",
+      "Boeing",
+      "Maxar"
+    ]
+  },
+  {
+    "id": "u-20261218-u-s-navy-s-new-ship-buyer-vows-to-shock-the-system",
+    "d": "2026-12-18",
+    "title": "U.S. Navy’s new ship buyer vows to ‘shock the system’",
+    "body": "The U.S. Navy's new chief buyer of surface warships told shipyard workers he plans to shock the system as he visited three of the country's largest naval yards in his first weeks on the job, the Navy said in a release. Rear Adm.",
+    "why": "",
+    "sectors": [
+      "sea"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/u-s-navys-new-ship-buyer-vows-to-shock-the-system/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-18T14:00:45.425Z",
+    "orgs": [
+      "U.S. Navy"
+    ]
+  },
+  {
+    "id": "u-20261218-albania-signs-deal-to-buy-its-first-himars-rocket-",
+    "d": "2026-12-18",
+    "title": "Albania signs deal to buy its first HIMARS rocket launchers",
+    "body": "Albania has signed a deal with the United States to buy HIMARS truck-mounted rocket launchers, giving one of NATO's smallest militaries its first long-range precision artillery, the U.S. Embassy in Tirana announced on Thursday. U.S.",
+    "why": "",
+    "sectors": [
+      "strike",
+      "global"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/albania-signs-deal-to-buy-its-first-himars-rocket-launchers/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-18T14:00:45.425Z",
+    "orgs": [
+      "NATO"
+    ]
+  },
+  {
+    "id": "u-20261218-jackal-factory-lined-up-to-build-british-army-s-pa",
+    "d": "2026-12-18",
+    "title": "Jackal factory lined up to build British Army’s Patria 6 6",
+    "body": "British defense company Babcock International plans to build Patria 6 6 armored vehicles for the British Army at Devonport Royal Dockyard in Plymouth, the same site where it built hundreds of Jackal patrol vehicles for the war in Afghanistan, the company said…",
+    "why": "",
+    "sectors": [
+      "mfg",
+      "ground",
+      "policy"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/jackal-factory-lined-up-to-build-british-armys-patria-6x6/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-18T14:00:45.425Z",
+    "orgs": [
+      "Jackal",
+      "British Army",
+      "Babcock International"
+    ]
+  },
+  {
+    "id": "u-20261218-russia-gets-more-su-30sm2-fighter-jets-from-siberi",
+    "d": "2026-12-18",
+    "title": "Russia gets more Su-30SM2 fighter jets from Siberian factory",
+    "body": "Russia's air force has received a new batch of Su-30SM2 fighter jets, and the state defense conglomerate Rostec says the upgraded planes have already proven themselves against one of Ukraine's most troublesome weapons, the uncrewed drone boat.",
+    "why": "",
+    "sectors": [
+      "air",
+      "mfg",
+      "adversary",
+      "global"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/russia-gets-more-su-30sm2-fighter-jets-from-siberian-factory/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-18T14:00:45.425Z",
+    "orgs": [
+      "Rostec"
+    ]
+  },
+  {
+    "id": "u-20261218-israel-s-secretive-rocket-test-leaves-trail-seen-f",
+    "d": "2026-12-18",
+    "title": "Israel’s secretive rocket test leaves trail seen from Cyprus",
+    "body": "Israel test-fired a rocket from a base in central Israel early Friday, leaving a bright smoke trail across the morning sky that residents spotted from the coast to the Judean foothills, but the country's Defense Ministry did not say what kind of weapon it was…",
+    "why": "",
+    "sectors": [
+      "global"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/israels-secretive-rocket-test-leaves-trail-seen-from-cyprus/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-18T14:00:45.425Z",
+    "orgs": [
+      "Defense Ministry"
+    ]
+  },
+  {
+    "id": "u-20261218-tanks-fall-down-russia-s-shopping-list-defense-min",
+    "d": "2026-12-18",
+    "title": "Tanks fall down Russia’s shopping list, defense minister confirms",
+    "body": "Russia cut its purchases of some armored vehicles, artillery systems and ammunition this year, saving about 1.5 trillion rubles (roughly $18 billion), Defense Minister Andrei Belousov said at a year-end meeting of his ministry's top leadership.",
+    "why": "",
+    "sectors": [
+      "strike",
+      "adversary",
+      "ground"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/tanks-fall-down-russias-shopping-list-defense-minister-confirms/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-18T14:00:45.425Z",
+    "orgs": []
+  },
+  {
     "id": "u-20261217-5-companies-win-spots-on-2-1b-army-d3i-ii-domain-2",
     "d": "2026-12-17",
     "title": "5 Companies Win Spots on $2.1B Army D3I II Domain 2 Vehicle",
@@ -1234,6 +1660,305 @@
     "orgs": [
       "U.S. Army"
     ]
+  },
+  {
+    "id": "u-20261217-europe-selects-mbda-led-consortium-to-advance-hype",
+    "d": "2026-12-17",
+    "title": "Europe selects MBDA-led consortium to advance hypersonic interceptor program",
+    "body": "The HYDIS offer centres on Aquila, a hypersonic interceptor that MBDA will manufacture, which the company says is also able to stop ballistic missiles reaching 3,500 kilometers.",
+    "why": "",
+    "sectors": [
+      "strike",
+      "global",
+      "missiledef"
+    ],
+    "type": "Contract",
+    "companies": [],
+    "src": {
+      "t": "Breaking Defense",
+      "u": "https://breakingdefense.com/2026/12/europe-selects-mbda-led-consortium-to-advance-hypersonic-interceptor-program/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-18T14:00:45.425Z",
+    "orgs": [
+      "MBDA"
+    ]
+  },
+  {
+    "id": "u-20261217-senator-says-army-chief-s-nomination-held-due-to-l",
+    "d": "2026-12-17",
+    "title": "Senator says Army chief’s nomination held due to lack of confidence in Hegseth",
+    "body": "Sen. Thom Tillis, R-N.C., said the rejected nomination of Gen. Christopher LaNeve for Army chief of staff amounts to a vote of no confidence in Defense Secretary Pete Hegseth.",
+    "why": "",
+    "sectors": [
+      "policy"
+    ],
+    "type": "Policy & budget",
+    "companies": [],
+    "src": {
+      "t": "Defense News",
+      "u": "https://www.defensenews.com/video/2026/12/17/senator-says-army-chiefs-nomination-held-due-to-lack-of-confidence-in-hegseth/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-18T14:00:45.425Z",
+    "orgs": [
+      "Army"
+    ]
+  },
+  {
+    "id": "u-20261217-plan-s-new-carrier-air-wing-puts-on-show-for-beiji",
+    "d": "2026-12-17",
+    "title": "PLAN’s New Carrier Air Wing Puts on Show for Beijing",
+    "body": "A People's Liberation Army Navy Aviation J-35 Blue Shark, KJ-600 Nezha and J-15T Flying Shark train in a joint flight ahead of China Air Show 2026. PLAN photo.",
+    "why": "",
+    "sectors": [
+      "sea",
+      "adversary"
+    ],
+    "type": "",
+    "companies": [
+      "Carrier Air"
+    ],
+    "src": {
+      "t": "USNI News",
+      "u": "https://news.usni.org/2026/12/17/plans-new-carrier-air-wing-puts-on-show-for-beijing",
+      "q": "news"
+    },
+    "addedAt": "2026-12-18T14:00:45.425Z",
+    "orgs": [
+      "PLAN",
+      "Carrier Air",
+      "People's Liberation Army Navy Aviation"
+    ]
+  },
+  {
+    "id": "u-20261217-gop-senator-slams-kushner-witkoff-for-refusing-to-",
+    "d": "2026-12-17",
+    "title": "GOP senator slams Kushner, Witkoff for refusing to say Russia invaded Ukraine",
+    "body": "Senator Thom Tillis slammed the specially designated envoys attempting to broker peace between Russia and Ukraine for declining to say Russia illegally invaded Ukraine, adding that he believed the next Congress has a real opportunity to defeat Putin.",
+    "why": "",
+    "sectors": [
+      "global",
+      "adversary",
+      "policy"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defense News",
+      "u": "https://www.defensenews.com/news/pentagon-congress/2026/12/17/gop-senator-slams-kushner-witkoff-for-refusing-to-say-russia-invaded-ukraine/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-18T14:00:45.425Z",
+    "orgs": [
+      "GOP",
+      "Congress"
+    ]
+  },
+  {
+    "id": "u-20261217-lost-drones-not-sea-mines-now-black-sea-s-most-com",
+    "d": "2026-12-17",
+    "title": "Lost Drones, Not Sea Mines, Now Black Sea’s Most Common Unexploded Ordnance Threat",
+    "body": "Downed and drifting air and sea drones have replaced sea mines as the most common unexploded ordnance (UXO) threat in the Black Sea, making up 73% of related events this year compared to just 6% in 2022, according to a new report .",
+    "why": "",
+    "sectors": [
+      "air"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "The War Zone",
+      "u": "https://www.twz.com/news-features/downed-drones-not-sea-mines-now-black-seas-most-common-unexploded-ordnance-threat",
+      "q": "news"
+    },
+    "addedAt": "2026-12-18T14:00:45.425Z",
+    "orgs": []
+  },
+  {
+    "id": "u-20261217-ea-18g-growler-now-armed-with-aim-9x-sidewinder-sp",
+    "d": "2026-12-17",
+    "title": "EA-18G Growler Now Armed With AIM-9X Sidewinder Spotted Wearing Drone Kill Mark",
+    "body": "The U.S. Navy has shared an interesting picture of an EA-18G Growler electronic warfare jet armed with an AIM-9X Sidewinder and sporting a drone kill mark.",
+    "why": "",
+    "sectors": [
+      "air",
+      "ew"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "The War Zone",
+      "u": "https://www.twz.com/air/ea-18g-growler-now-armed-with-aim-9x-sidewinder-spotted-wearing-drone-kill-mark",
+      "q": "news"
+    },
+    "addedAt": "2026-12-18T14:00:45.425Z",
+    "orgs": [
+      "U.S. Navy"
+    ]
+  },
+  {
+    "id": "u-20261217-former-air-force-secretary-others-sue-to-regain-se",
+    "d": "2026-12-17",
+    "title": "Former Air Force Secretary, Others Sue to Regain Security Clearances",
+    "body": "Former Air Force Secretary Frank Kendall and 10 other plaintiffs have filed a federal lawsuit against President Donald Trump's administration, seeking to regain security clearances they say were improperly revoked, in a case with major implications for how…",
+    "why": "",
+    "sectors": [
+      "air"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Air & Space Forces",
+      "u": "https://www.airandspaceforces.com/former-air-force-secretary-lawsuit-trump-security-clearances/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-18T14:00:45.425Z",
+    "orgs": [
+      "Air Force"
+    ]
+  },
+  {
+    "id": "u-20261217-meink-space-force-will-consider-inland-locations-f",
+    "d": "2026-12-17",
+    "title": "Meink: Space Force Will Consider Inland Locations for 3rd Launch Site",
+    "body": "This is the second in a two-part series on the future of launch for the Space Force. Read Part 1, on the near-term crunch, here.",
+    "why": "",
+    "sectors": [
+      "space"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Air & Space Forces",
+      "u": "https://www.airandspaceforces.com/meink-space-force-inland-locations-3rd-launch-site/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-18T14:00:45.425Z",
+    "orgs": [
+      "Space Force"
+    ]
+  },
+  {
+    "id": "u-20261217-amphib-uss-arlington-in-hii-newport-news-dry-dock-",
+    "d": "2026-12-17",
+    "title": "Amphib USS Arlington in HII Newport News Dry Dock for Unplanned Repair",
+    "body": "After steaming up the Delaware River as part of the Parade of Ships, USS Arlington (LPD-24) tied up at the Navy Yard in Philadelphia and offered public tours. Bryan Dickerson photo.",
+    "why": "",
+    "sectors": [
+      "sea"
+    ],
+    "type": "",
+    "companies": [
+      "USS Arlington"
+    ],
+    "src": {
+      "t": "USNI News",
+      "u": "https://news.usni.org/2026/12/17/amphib-uss-arlington-in-hii-newport-news-dry-dock-for-unplanned-repair",
+      "q": "news"
+    },
+    "addedAt": "2026-12-18T14:00:45.425Z",
+    "orgs": [
+      "USS Arlington"
+    ]
+  },
+  {
+    "id": "u-20261217-defense-firms-can-use-chinese-ai-for-now-but-new-r",
+    "d": "2026-12-17",
+    "title": "Defense firms can use Chinese AI for now, but new rules may loom ahead",
+    "body": "As more research reveals that at least some Chinese AI models can insert vulnerabilities in the code they generate for certain users, concern is growing in Washington about the use of such tools by defense contractors, infrastructure providers, and other key…",
+    "why": "",
+    "sectors": [
+      "ai",
+      "adversary"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defense One",
+      "u": "https://www.defenseone.com/business/2026/12/defense-firms-can-use-chinese-ai-now-new-rules-may-loom-ahead/417870/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-18T14:00:45.425Z",
+    "orgs": []
+  },
+  {
+    "id": "u-20261217-u-s-japanese-maintainers-team-up-from-roll-call-to",
+    "d": "2026-12-17",
+    "title": "U.S., Japanese Maintainers Team Up From Roll Call to Recovery",
+    "body": "U.S. and Japanese troops participated in flightline operations at Misawa Air Base, Japan, to share maintenance practices and strengthen bilateral interoperability.",
+    "why": "",
+    "sectors": [
+      "global"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "U.S. Department of War",
+      "u": "https://www.war.gov/News/News-Stories/Article/Article/4680951/us-japanese-maintainers-team-up-from-roll-call-to-recovery/",
+      "q": "primary"
+    },
+    "addedAt": "2026-12-18T14:00:45.425Z",
+    "orgs": []
+  },
+  {
+    "id": "u-20261217-inside-a-deceptive-global-ai-powered-russian-recru",
+    "d": "2026-12-17",
+    "title": "Inside a deceptive, global, AI-powered Russian recruiting campaign",
+    "body": "A deceptive effort to recruit foreign fighters for Russia's war on Ukraine used AI and other online tools to sow disinformation despite social-media companies' efforts to shut them down.",
+    "why": "",
+    "sectors": [
+      "adversary",
+      "ai",
+      "global"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defense One",
+      "u": "https://www.defenseone.com/threats/2026/12/inside-deceptive-global-ai-powered-russian-recruiting-campaign/417874/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-18T14:00:45.425Z",
+    "orgs": []
+  },
+  {
+    "id": "u-20261217-powering-america-s-drone-dominance-starts-with-dom",
+    "d": "2026-12-17",
+    "title": "Powering America’s drone dominance starts with domestic battery manufacturing",
+    "body": "[Sponsored] Building reliable supply chains is critical to meeting increasing demand for battery capacity.",
+    "why": "",
+    "sectors": [
+      "air",
+      "mfg"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Breaking Defense",
+      "u": "https://breakingdefense.com/2026/12/powering-americas-drone-dominance-starts-with-domestic-battery-manufacturing/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-18T14:00:45.425Z",
+    "orgs": []
+  },
+  {
+    "id": "u-20261217-from-taurus-to-leopards-germany-splashes-22-billio",
+    "d": "2026-12-17",
+    "title": "From Taurus to Leopards: Germany splashes $22 billion on major defense programs",
+    "body": "This year alone, Berlin logged a total of 93 major weapons projects, valued at an estimated $65 billion.",
+    "why": "",
+    "sectors": [
+      "global"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Breaking Defense",
+      "u": "https://breakingdefense.com/2026/12/from-taurus-to-leopards-germany-splashes-22-billion-on-major-defense-programs/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-18T14:00:45.425Z",
+    "orgs": []
   },
   {
     "id": "u-20261216-hegseth-announces-sweeping-expansion-of-pentagon-s",
