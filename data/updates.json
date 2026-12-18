@@ -426,6 +426,251 @@
     "orgs": []
   },
   {
+    "id": "u-20261218-u-s-military-adding-to-counter-drone-arsenal-via-5",
+    "d": "2026-12-18",
+    "title": "U.S. military adding to counter-drone arsenal via $500M contract award to DZYNE",
+    "body": "The Pentagon awarded a new contract valued at half a billion dollars amid a broader push to beef up its stable of counter-drone weapons, the Defense Department announced Thursday evening.",
+    "why": "",
+    "sectors": [
+      "cuas"
+    ],
+    "type": "Contract",
+    "companies": [],
+    "src": {
+      "t": "DefenseScoop",
+      "u": "https://defensescoop.com/2026/12/18/army-500m-contract-dzyne-counter-uas-dronebuster/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-18T18:32:57.151Z",
+    "orgs": [
+      "DZYNE",
+      "Pentagon",
+      "Defense Department"
+    ]
+  },
+  {
+    "id": "u-20261218-rtx-awards-subcontract-to-gm-for-tomahawk-missile-",
+    "d": "2026-12-18",
+    "title": "RTX awards subcontract to GM for Tomahawk missile components",
+    "body": "Defense contractor RTX said on Friday it awarded General Motors' defense unit a subcontract to build components for Tomahawk missiles.",
+    "why": "",
+    "sectors": [
+      "strike",
+      "primes"
+    ],
+    "type": "Contract",
+    "companies": [
+      "RTX",
+      "General Motors"
+    ],
+    "src": {
+      "t": "Defense News",
+      "u": "https://www.defensenews.com/industry/techwatch/2026/12/18/rtx-awards-subcontract-to-gm-for-tomahawk-missile-components/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-18T18:32:57.151Z",
+    "orgs": [
+      "RTX",
+      "General Motors"
+    ]
+  },
+  {
+    "id": "u-20261218-gm-defense-to-make-tomahawk-missile-parts-in-new-d",
+    "d": "2026-12-18",
+    "title": "GM Defense to make Tomahawk missile parts in new deal with Raytheon",
+    "body": "GM Defense will produce precision-engineered components essential to Tomahawk's long-range strike capabilities, Raytheon's parent company RTX stated in a news release.",
+    "why": "",
+    "sectors": [
+      "strike",
+      "primes"
+    ],
+    "type": "",
+    "companies": [
+      "RTX"
+    ],
+    "src": {
+      "t": "Breaking Defense",
+      "u": "https://breakingdefense.com/2026/12/gm-defense-to-make-tomahawk-missile-parts-in-new-deal-with-raytheon/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-18T18:32:57.151Z",
+    "orgs": [
+      "GM Defense",
+      "Raytheon",
+      "RTX"
+    ]
+  },
+  {
+    "id": "u-20261218-finland-s-navy-picks-israeli-atmos-artillery-to-re",
+    "d": "2026-12-18",
+    "title": "Finland’s Navy picks Israeli ATMOS artillery to replace fixed coastal guns",
+    "body": "Finland's Navy picks Israeli ATMOS artillery to replace fixed coastal guns.",
+    "why": "",
+    "sectors": [
+      "strike",
+      "sea"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Breaking Defense",
+      "u": "https://breakingdefense.com/2026/12/finlands-navy-picks-israeli-atmos-artillery-to-replace-fixed-coastal-guns/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-18T18:32:57.151Z",
+    "orgs": [
+      "Navy"
+    ]
+  },
+  {
+    "id": "u-20261218-tote-services-taps-fincantieri-as-lead-shipyard-fo",
+    "d": "2026-12-18",
+    "title": "TOTE Services taps Fincantieri as lead shipyard for LSM program",
+    "body": "Fincantieri will oversee finalization of the ship's production design in the coming months, and construction is expected to get underway next spring.",
+    "why": "",
+    "sectors": [
+      "sea"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Breaking Defense",
+      "u": "https://breakingdefense.com/2026/12/tote-services-taps-fincantieri-as-lead-shipyard-for-lsm-program/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-18T18:32:57.151Z",
+    "orgs": [
+      "TOTE Services",
+      "LSM"
+    ]
+  },
+  {
+    "id": "u-20261218-ukraine-unveils-rifle-sight-that-lets-soldiers-see",
+    "d": "2026-12-18",
+    "title": "Ukraine unveils rifle sight that lets soldiers see around corners",
+    "body": "A weapons project backed by Ukraine's Ministry of Defense unveiled a new smart sighting system this week that allows an operator to peer around a corner without fully exposing his body.",
+    "why": "",
+    "sectors": [
+      "global"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defense News",
+      "u": "https://www.defensenews.com/industry/techwatch/2026/12/18/ukraine-unveils-rifle-sight-that-lets-soldiers-see-around-corners/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-18T18:32:57.151Z",
+    "orgs": [
+      "Ministry of Defense"
+    ]
+  },
+  {
+    "id": "u-20261218-president-is-dead-wrong-for-supporting-putin-in-uk",
+    "d": "2026-12-18",
+    "title": "President is ‘dead wrong’ for supporting Putin in Ukraine negotiations: senator",
+    "body": "Outgoing Sen. Thom Tillis, R-N.C., upbraids President Trump for offering Russian President Vladimir Putin anything but 'disdain' for the invasion of Ukraine.",
+    "why": "",
+    "sectors": [
+      "global"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defense News",
+      "u": "https://www.defensenews.com/video/2026/12/18/president-is-dead-wrong-for-supporting-putin-in-ukraine-negotiations-senator/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-18T18:32:57.151Z",
+    "orgs": []
+  },
+  {
+    "id": "u-20261218-fincantieri-tapped-to-build-spy-ships-for-italy-la",
+    "d": "2026-12-18",
+    "title": "Fincantieri tapped to build spy ships for Italy, landing vessels for the US Navy",
+    "body": "ROME — Italian shipyard Fincantieri and defense firm Leonardo will team to design and build up to two new spy ships for the Italian navy in a deal worth an estimated €1.1 billion ($1.2 billion).",
+    "why": "",
+    "sectors": [
+      "sea"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defense News",
+      "u": "https://www.defensenews.com/global/europe/2026/12/18/fincantieri-tapped-to-build-spy-ships-for-italy-landing-vessels-for-the-us-navy/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-18T18:32:57.151Z",
+    "orgs": [
+      "Fincantieri",
+      "US Navy",
+      "ROME",
+      "Leonardo"
+    ]
+  },
+  {
+    "id": "u-20261218-ukraine-makes-another-run-at-dropping-russia-s-ker",
+    "d": "2026-12-18",
+    "title": "Ukraine Makes Another Run At Dropping Russia’s Kerch Bridge Rail Span",
+    "body": "Ukraine launched a new attack on the Kerch Bridge . The Friday morning strike briefly halted rail traffic across the key span linking occupied Crimea and Russia, according to Russian authorities.",
+    "why": "",
+    "sectors": [
+      "global",
+      "adversary"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "The War Zone",
+      "u": "https://www.twz.com/news-features/ukraine-makes-another-run-at-dropping-russias-kerch-bridge-rail-span",
+      "q": "news"
+    },
+    "addedAt": "2026-12-18T18:32:57.151Z",
+    "orgs": []
+  },
+  {
+    "id": "u-20261218-the-pentagon-s-acquisition-overhaul-is-stalling-am",
+    "d": "2026-12-18",
+    "title": "The Pentagon’s acquisition overhaul is stalling. America’s allies can help.",
+    "body": "The Defense Department should build on the AUKUS framework and extend it to other allies, tapping into the technological strengths of its partners, writes the author of this oped.",
+    "why": "",
+    "sectors": [
+      "policy",
+      "global"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Breaking Defense",
+      "u": "https://breakingdefense.com/2026/12/the-pentagons-acquisition-overhaul-is-stalling-americas-allies-can-help/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-18T18:32:57.151Z",
+    "orgs": [
+      "Pentagon",
+      "Defense Department"
+    ]
+  },
+  {
+    "id": "u-20261218-from-colombia-s-cocaine-dulling-gasoline-experimen",
+    "d": "2026-12-18",
+    "title": "From Colombia’s cocaine-dulling gasoline experiment to ITAR-free weapons: 2026 in review",
+    "body": "US defense and foreign policy officials had a busy year while also dealing with some more under-the-radar topics, like new weapons testing along the border with Mexico and questions about the drone demand signal.",
+    "why": "",
+    "sectors": [
+      "air"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Breaking Defense",
+      "u": "https://breakingdefense.com/2026/12/from-colombias-cocaine-dulling-gasoline-experiment-to-itar-free-weapons-2026-in-review/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-18T18:32:57.151Z",
+    "orgs": []
+  },
+  {
     "id": "u-20261217-5-companies-win-spots-on-2-1b-army-d3i-ii-domain-2",
     "d": "2026-12-17",
     "title": "5 Companies Win Spots on $2.1B Army D3I II Domain 2 Vehicle",

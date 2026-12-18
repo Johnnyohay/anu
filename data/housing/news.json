@@ -77,6 +77,86 @@
   }
  },
  {
+  "id": "h-20261218-residential-construction-slumps-across-the-board-i",
+  "d": "2026-12-18",
+  "title": "Residential Construction Slumps Across the Board in November",
+  "body": "The recent cold snap in the housing market has hit Residential Construction, with November housing starts, building permits, and completions all declining.",
+  "topics": [
+   "construction"
+  ],
+  "states": [],
+  "src": {
+   "t": "Mortgage News Daily",
+   "u": "https://www.mortgagenewsdaily.com/news/12182026-new-residential-construction",
+   "q": "news"
+  }
+ },
+ {
+  "id": "h-20261218-builder-confidence-falls-to-lowest-level-since-201",
+  "d": "2026-12-18",
+  "title": "Builder Confidence Falls to Lowest Level Since 2012",
+  "body": "The housing market's deep freeze showed no signs of letting up in December, as high mortgage rates, rising construction costs and economic uncertainty continued to keep buyers on the sidelines.",
+  "topics": [
+   "rates",
+   "sales",
+   "construction"
+  ],
+  "states": [],
+  "src": {
+   "t": "Mortgage News Daily",
+   "u": "https://www.mortgagenewsdaily.com/news/12182026-nahb-builder-confidence-hmi",
+   "q": "news"
+  }
+ },
+ {
+  "id": "h-20261218-minimal-change-in-mortgage-application-activity",
+  "d": "2026-12-18",
+  "title": "Minimal Change in Mortgage Application Activity",
+  "body": "Mortgage applications technically retreated for a second straight week, even as mortgage rates moved slightly lower, but the change was minimal.",
+  "topics": [
+   "rates"
+  ],
+  "states": [],
+  "src": {
+   "t": "Mortgage News Daily",
+   "u": "https://www.mortgagenewsdaily.com/news/12182026-mba-mortgage-applications-purchase-refi-refin",
+   "q": "news"
+  }
+ },
+ {
+  "id": "h-20261218-how-to-become-a-real-estate-developer-without-movi",
+  "d": "2026-12-18",
+  "title": "How to Become a Real Estate Developer Without Moving to Memphis",
+  "body": "How to become a real estate developer from out of state: we ran the math on a Memphis build-to-rent deal with $33,740 in and a $430,000 appraisal.",
+  "topics": [
+   "rents"
+  ],
+  "states": [
+   "TN"
+  ],
+  "src": {
+   "t": "BiggerPockets",
+   "u": "https://www.biggerpockets.com/blog/how-to-become-a-real-estate-developer",
+   "q": "news"
+  }
+ },
+ {
+  "id": "h-20261218-deal-diary-how-conner-kinney-used-seller-financing",
+  "d": "2026-12-18",
+  "title": "Deal Diary: How Conner Kinney Used Seller Financing to Buy 68 Units by Age 23",
+  "body": "Conner Kinney bought his first duplex for $235,000 with $20,000 down and seller financing at 5%. Here's how he scaled to 68 rental units by age 23.",
+  "topics": [
+   "rents",
+   "sales"
+  ],
+  "states": [],
+  "src": {
+   "t": "BiggerPockets",
+   "u": "https://www.biggerpockets.com/blog/deal-diary-conner-kinney",
+   "q": "news"
+  }
+ },
+ {
   "id": "h-20261217-va-figured-this-out-years-ago-cash-flow-keeps-fami",
   "d": "2026-12-17",
   "title": "VA figured this out years ago: Cash flow keeps families in their homes",
@@ -7458,83 +7538,6 @@
    "t": "HousingWire",
    "u": "https://www.housingwire.com/articles/home-equity-investments-regulation/",
    "q": "news"
-  }
- },
- {
-  "id": "h-20261015-did-mortgage-rates-just-peak-or-is-this-some-bond-",
-  "d": "2026-10-15",
-  "title": "Did mortgage rates just peak or is this some bond market madness?",
-  "body": "In the last 48 hours, we got two very hot inflation reports, positive retail sales, rising oil prices and historically low jobless claims",
-  "topics": [
-   "rates"
-  ],
-  "states": [],
-  "src": {
-   "t": "HousingWire",
-   "u": "https://www.housingwire.com/articles/did-mortgage-rates-just-peak-or-is-this-some-bond-market-madness/",
-   "q": "news"
-  }
- },
- {
-  "id": "h-20261015-nrmla-asks-dc-council-to-expand-reverse-mortgage-f",
-  "d": "2026-10-15",
-  "title": "NRMLA asks DC Council to expand reverse mortgage fee exemption",
-  "body": "Trade group cites TILA and Regulation Z, says exemption should cover proprietary products available to borrowers under 62",
-  "topics": [
-   "policy"
-  ],
-  "states": [],
-  "src": {
-   "t": "HousingWire",
-   "u": "https://www.housingwire.com/articles/nrmla-dc-fee-exemption/",
-   "q": "news"
-  }
- },
- {
-  "id": "h-20261015-mortgage-rates-hold-steady-as-10-yr-treasury-yield",
-  "d": "2026-10-15",
-  "title": "Mortgage Rates Hold Steady as 10-yr Treasury Yields Stabilize",
-  "body": "The Freddie Mac 30-year mortgage rate held steady at 7.4% this week as the 10-year Treasury yield stabilized around 5.2%.",
-  "topics": [
-   "rates",
-   "policy"
-  ],
-  "states": [],
-  "src": {
-   "t": "Realtor.com Research",
-   "u": "https://www.realtor.com/research/freddie-mac-mortgage-rates-october-15-2026/",
-   "q": "research"
-  }
- },
- {
-  "id": "h-20261015-weekly-housing-trends-u-s-market-update-week-endin",
-  "d": "2026-10-15",
-  "title": "Weekly Housing Trends: U.S. Market Update (Week Ending Oct. 10, 2026)",
-  "body": "Get the latest U.S. housing market trends, including inventory shifts, listing activity, prices, and buyer-seller dynamics, with fresh weekly data and insights.",
-  "topics": [
-   "inventory",
-   "sales"
-  ],
-  "states": [],
-  "src": {
-   "t": "Realtor.com Research",
-   "u": "https://www.realtor.com/research/eekly-housing-trends-view-data-week-october-10-2026/",
-   "q": "research"
-  }
- },
- {
-  "id": "h-20261015-september-2026-rental-report-median-asking-rent-de",
-  "d": "2026-10-15",
-  "title": "September 2026 Rental Report: Median Asking Rent Declines at the Slowest Pace in 3 Years",
-  "body": "In September 2026, U.S. median rent recorded its 38th consecutive year-over-year decline.",
-  "topics": [
-   "rents"
-  ],
-  "states": [],
-  "src": {
-   "t": "Realtor.com Research",
-   "u": "https://www.realtor.com/research/september-2026-rent/",
-   "q": "research"
   }
  }
 ]
