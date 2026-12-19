@@ -1,13 +1,17 @@
 name: Daily brief
 
+# ANU runs on The Deployer engine (github.com/Johnnyohay/the-deployer): this repo holds only
+# what ANU follows (topic/), its own pages (site/) and its data (data/). The engine's v0 tag
+# is installed by the setup action below.
 on:
   schedule:
-    # 14:00 UTC = 9:00 New York time in winter (EST), 10:00 in summer (EDT).
+    # 14:00 UTC = 9:00 New York time in winter (EST), 10:00 in summer (EDT). GitHub often starts
+    # this hours late; the real trigger is the Mac's launchd job (scripts/trigger-daily.sh).
     - cron: "0 14 * * *"
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ["public/**", "data/**", "src/**", "app/**", "config/**"]
+    paths: ["topic/**", "site/**", "data/**"]
 
 permissions:
   contents: write
@@ -26,11 +30,13 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+
+      # The daily collect needs no AI. With a GROQ_API_KEY secret, the why-it-matters lines are
+      # rewritten by Groq's free tier; without one, they stay rule-based.
+      - uses: Johnnyohay/the-deployer/.github/actions/setup@v0
         with:
-          node-version: 22
-          cache: npm
-      - run: npm ci
+          groq-key: ${{ secrets.GROQ_API_KEY }}
+          ai: "false"
 
       # Hugging Face model weights (company tagging) download once, then come from this cache.
       - uses: actions/cache@v4
@@ -40,21 +46,21 @@ jobs:
 
       - name: Collect today's news and write the brief (free, no API key)
         if: github.event_name != 'push'
-        run: npm run collect
+        run: deployer collect
 
       # Housing and videos don't block the defense brief: if a source is down, yesterday's data stays.
       - name: Collect housing data and news (free, no API key)
         if: github.event_name != 'push'
         continue-on-error: true
-        run: npm run housing
+        run: deployer housing
 
-      - name: Collect videos from config/videos.yaml (free, no API key)
+      - name: Collect videos from topic/videos.yaml (free, no API key)
         if: github.event_name != 'push'
         continue-on-error: true
-        run: npm run videos
+        run: deployer videos
 
-      - name: Rebuild the JSON API
-        run: npm run build:api
+      - name: Rebuild the pages and the JSON API
+        run: deployer build-api
 
       - name: Commit new data
         if: github.event_name != 'push'
@@ -65,8 +71,8 @@ jobs:
           git diff --cached --quiet || git commit -m "Daily brief $(date -u +%F)"
           git push
 
-      - name: Build the in-browser ANU app into public/app
-        run: npm run build:pages
+      - name: Build the in-browser Ask app into public/app
+        run: deployer build-app
 
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3

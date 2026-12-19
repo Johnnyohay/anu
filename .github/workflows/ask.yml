@@ -1,7 +1,7 @@
 name: Ask ANU
 
 # Open an issue titled "Ask ANU: <question>" (the site's Ask button does this for you),
-# or comment on one to follow up. ANU answers in a comment within about a minute.
+# or comment on one to follow up. ANU answers in a comment.
 # Free: runs on GitHub Actions with Groq (add a free GROQ_API_KEY secret from console.groq.com)
 # or, without a key, a small model started inside the job (slower, a few minutes per answer).
 on:
@@ -23,32 +23,14 @@ jobs:
     if: >-
       startsWith(github.event.issue.title, 'Ask ANU:') &&
       github.actor == github.repository_owner &&
-      (github.event_name == 'issues' || !contains(github.event.comment.body, '<!-- anu-answer -->'))
+      (github.event_name == 'issues' || (!contains(github.event.comment.body, '<!-- ask-answer -->') && !contains(github.event.comment.body, '<!-- anu-answer -->')))
     runs-on: ubuntu-latest
     timeout-minutes: 45
-    env:
-      GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: Johnnyohay/the-deployer/.github/actions/setup@v0
         with:
-          node-version: 22
-          cache: npm
-      - run: npm ci
-      - uses: actions/cache@v4
-        if: env.GROQ_API_KEY == ''
-        with:
-          path: ~/.ollama/models
-          key: ollama-qwen3.5:4b
-      - name: Start a free model in the job (no Groq key set)
-        if: env.GROQ_API_KEY == ''
-        run: |
-          curl -fsSL https://ollama.com/install.sh | sh
-          sudo systemctl stop ollama 2>/dev/null || true   # run our own, with the cached model folder
-          (OLLAMA_MODELS=$HOME/.ollama/models ollama serve > /tmp/ollama.log 2>&1 &)
-          for _ in $(seq 1 30); do curl -s localhost:11434/api/tags >/dev/null && break; sleep 1; done
-          OLLAMA_MODELS=$HOME/.ollama/models ollama pull qwen3.5:4b
-          echo "OLLAMA_MODEL=qwen3.5:4b" >> "$GITHUB_ENV"
+          groq-key: ${{ secrets.GROQ_API_KEY }}
       - name: Collect the conversation so far
         env:
           GH_TOKEN: ${{ github.token }}
@@ -58,7 +40,7 @@ jobs:
         env:
           ISSUE_TITLE: ${{ github.event.issue.title }}
           ISSUE_BODY: ${{ github.event.issue.body }}
-        run: THREAD="$(cat thread.json)" npx tsx src/answer-issue.ts
+        run: THREAD="$(cat thread.json)" deployer answer-issue
       - name: Post the answer
         env:
           GH_TOKEN: ${{ github.token }}

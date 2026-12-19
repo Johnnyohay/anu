@@ -1,44 +1,18 @@
 {
   "name": "anu",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "private": true,
-  "description": "ANU: a personal helper for learning and following defense tech and the US housing market, with daily briefs, a static JSON API and a site.",
+  "description": "ANU: a personal helper for learning and following defense tech and the US housing market. Runs on The Deployer engine; this repo holds the topic pack, pages and data.",
   "type": "module",
   "scripts": {
-    "collect": "tsx src/collect.ts",
-    "daily:claude": "tsx src/daily.ts",
-    "build:api": "tsx src/build-api.ts",
-    "typecheck": "tsc --noEmit && tsc --noEmit -p app",
-    "test": "node --import tsx --test test/*.ts",
-    "kb": "tsx src/kb-cli.ts",
-    "ask": "tsx src/agent.ts",
-    "app": "vite build && tsx src/server.ts",
-    "app:dev": "tsx src/server.ts & vite",
-    "enrich": "tsx src/enrich.ts",
-    "build:pages": "VITE_STATIC=1 vite build --outDir ../public/app --emptyOutDir --base ./",
-    "housing": "tsx src/housing.ts",
-    "housing:coords": "tsx src/housing-coords.ts",
-    "videos": "tsx src/videos.ts"
-  },
-  "engines": {
-    "node": ">=22"
-  },
-  "dependencies": {
-    "@anthropic-ai/sdk": "^0.133.0",
-    "@huggingface/transformers": "^4.3.1",
-    "fast-xml-parser": "^5.11.2",
-    "react": "^19.3.0",
-    "react-dom": "^19.3.0",
-    "yaml": "^2.9.1",
-    "zod": "^4.6.7"
-  },
-  "devDependencies": {
-    "@types/node": "^26.6.5",
-    "@types/react": "^19.3.0",
-    "@types/react-dom": "^19.3.0",
-    "@vitejs/plugin-react": "^6.1.2",
-    "tsx": "^4.23.15",
-    "typescript": "^7.0.2",
-    "vite": "^8.3.4"
+    "collect": "npm --prefix ../the-deployer run deployer -- collect --pack \"$PWD\"",
+    "housing": "npm --prefix ../the-deployer run deployer -- housing --pack \"$PWD\"",
+    "videos": "npm --prefix ../the-deployer run deployer -- videos --pack \"$PWD\"",
+    "build:api": "npm --prefix ../the-deployer run deployer -- build-api --pack \"$PWD\"",
+    "build:pages": "npm --prefix ../the-deployer run deployer -- build-app --pack \"$PWD\"",
+    "ask": "npm --prefix ../the-deployer run deployer -- ask --pack \"$PWD\"",
+    "kb": "npm --prefix ../the-deployer run deployer -- kb --pack \"$PWD\"",
+    "daily:claude": "npm --prefix ../the-deployer run deployer -- daily-claude --pack \"$PWD\"",
+    "app": "npm --prefix ../the-deployer run app -- --pack \"$PWD\""
   }
 }

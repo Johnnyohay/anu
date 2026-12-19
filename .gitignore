@@ -5,3 +5,6 @@ app-dist/
 .hf-cache/
 public/app/
 logs/
+# Built by the engine (deployer build-api) from site/ and the engine's own pages.
+public/*.html
+public/desk.*
