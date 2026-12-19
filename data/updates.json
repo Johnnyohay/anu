@@ -1,5 +1,286 @@
 [
   {
+    "id": "u-20261219-l3harris-breaks-ground-on-1b-rocket-motor-campus-a",
+    "d": "2026-12-19",
+    "title": "L3Harris breaks ground on $1B rocket motor campus as defense bill stalls",
+    "body": "ORANGE COUNTY, Va. — L3Harris Technologies broke ground Friday on a more than $1 billion expansion of its solid rocket motor campus, a project the company says will triple manufacturing of critical defense munitions to meet the U.S. military's growing needs.",
+    "why": "",
+    "sectors": [
+      "strike",
+      "primes",
+      "mfg"
+    ],
+    "type": "",
+    "companies": [
+      "L3Harris"
+    ],
+    "src": {
+      "t": "Defense News",
+      "u": "https://www.defensenews.com/econ/2026/12/18/l3harris-breaks-ground-on-1b-rocket-motor-campus-as-defense-bill-stalls/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-19T14:08:47.335Z",
+    "orgs": [
+      "L3Harris Technologies"
+    ]
+  },
+  {
+    "id": "u-20261219-pentagon-s-promises-congress-inaction-have-arms-ma",
+    "d": "2026-12-19",
+    "title": "Pentagon’s promises, Congress' inaction have arms makers in limbo",
+    "body": "CULPEPER, Virginia — Eighty miles away from the Capitol, where lawmakers were at risk of fumbling a decades-long streak of passing the annual defense bills, seven shovels tossed dirt into the air at L3Harris's newest effort to turn out weapons faster.",
+    "why": "",
+    "sectors": [
+      "policy",
+      "primes"
+    ],
+    "type": "Policy & budget",
+    "companies": [
+      "L3Harris"
+    ],
+    "src": {
+      "t": "Defense One",
+      "u": "https://www.defenseone.com/policy/2026/12/lawmakers-pentagon-arms-makers-limbo/417911/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-19T14:08:47.335Z",
+    "orgs": [
+      "Pentagon",
+      "Congress"
+    ]
+  },
+  {
+    "id": "u-20261219-lithuanian-firm-keeps-testing-its-quiet-electric-a",
+    "d": "2026-12-19",
+    "title": "Lithuanian firm keeps testing its quiet electric attack drone",
+    "body": "A Lithuanian electric strike drone has flown 250 km (155 miles) in near-freezing, damp weather, its maker AMI WINGS said this week, in a test run at a temperature of +1°C (34°F) and 98% humidity, conditions that usually drain batteries and load wings with…",
+    "why": "",
+    "sectors": [
+      "air",
+      "energy"
+    ],
+    "type": "Conflict & allies",
+    "companies": [
+      "AMI WINGS"
+    ],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/lithuanian-firm-keeps-testing-its-quiet-electric-attack-drone/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-19T14:08:47.335Z",
+    "orgs": [
+      "AMI WINGS"
+    ]
+  },
+  {
+    "id": "u-20261219-u-s-paratroopers-train-on-starlink-linked-hybrid-d",
+    "d": "2026-12-19",
+    "title": "U.S. paratroopers train on Starlink-linked hybrid drone in Europe",
+    "body": "A U.S. drone maker says it is training American paratroopers in Europe to fly its long-endurance Skyfront Perimeter 8 drone in rain, snow, and ice, with the aircraft linked through Starlink satellite internet and Silvus Technologies military radios.",
+    "why": "",
+    "sectors": [
+      "air",
+      "global",
+      "space"
+    ],
+    "type": "",
+    "companies": [
+      "Silvus Technologies"
+    ],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/u-s-paratroopers-train-on-starlink-linked-hybrid-drone-in-europe/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-19T14:08:47.335Z",
+    "orgs": [
+      "Starlink",
+      "Silvus Technologies"
+    ]
+  },
+  {
+    "id": "u-20261219-anduril-founder-accuses-europe-of-holding-ukraine-",
+    "d": "2026-12-19",
+    "title": "Anduril founder accuses Europe of holding Ukraine back",
+    "body": "Anduril Industries founder Palmer Luckey has accused Europe of holding Ukraine back in its war with Russia, saying in a public exchange on Wednesday that Germany refuses to give Ukraine any weapons that could hit Moscow and that European governments want…",
+    "why": "",
+    "sectors": [
+      "global"
+    ],
+    "type": "",
+    "companies": [
+      "Anduril"
+    ],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/anduril-founder-accuses-europe-of-holding-ukraine-back/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-19T14:08:47.335Z",
+    "orgs": [
+      "Anduril Industries"
+    ]
+  },
+  {
+    "id": "u-20261219-u-s-navy-gets-new-attack-submarine-arkansas",
+    "d": "2026-12-19",
+    "title": "U.S. Navy gets new attack submarine Arkansas",
+    "body": "HII's Newport News Shipbuilding handed the Virginia-class attack submarine Arkansas (SSN 800) to the U.S. Navy on Thursday, keeping a promise to deliver the boat before the end of the year, the company announced on Dec. 18.",
+    "why": "",
+    "sectors": [
+      "sea"
+    ],
+    "type": "Conflict & allies",
+    "companies": [],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/u-s-navy-gets-new-attack-submarine-arkansas/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-19T14:08:47.335Z",
+    "orgs": [
+      "U.S. Navy",
+      "HII",
+      "Newport News Shipbuilding"
+    ]
+  },
+  {
+    "id": "u-20261219-cso-schiess-celebrates-space-force-s-7th-birthday-",
+    "d": "2026-12-19",
+    "title": "CSO Schiess Celebrates Space Force’s 7th Birthday with Big Plans for ’27",
+    "body": "Chief of Space Operations Gen. Douglas A. Schiess shared a birthday message with Guardians in advance of the Dec. 20 anniversary of the Space Force's founding, praising their efforts in 2026 and promising a lot to look forward to in 2027.",
+    "why": "",
+    "sectors": [
+      "space"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Air & Space Forces",
+      "u": "https://www.airandspaceforces.com/cso-schiess-space-force-7th-birthday-plans-2027/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-19T14:08:47.335Z",
+    "orgs": [
+      "Space Force",
+      "Guardians"
+    ]
+  },
+  {
+    "id": "u-20261219-amazon-leo-finishes-2026-launch-schedule-with-falc",
+    "d": "2026-12-19",
+    "title": "Amazon Leo finishes 2026 launch schedule with Falcon 9 mission",
+    "body": "ATLANTA – Amazon Leo's final launch of 2026 took place the morning of Dec. 19, expanding the broadband constellation to 456 satellites and capping a year pockmarked by rocket setbacks.",
+    "why": "",
+    "sectors": [
+      "space"
+    ],
+    "type": "",
+    "companies": [
+      "Amazon Leo"
+    ],
+    "src": {
+      "t": "SpaceNews",
+      "u": "https://spacenews.com/amazon-leo-finishes-2026-launch-schedule-with-falcon-9-mission/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-19T14:08:47.335Z",
+    "orgs": [
+      "Amazon Leo",
+      "ATLANTA"
+    ]
+  },
+  {
+    "id": "u-20261219-singapore-s-first-f-35b-stealth-jet-rolls-out-in-t",
+    "d": "2026-12-19",
+    "title": "Singapore’s first F-35B stealth jet rolls out in Texas",
+    "body": "Singapore's first F-35B stealth fighter has rolled out of Lockheed Martin's factory in Fort Worth, Texas, the Republic of Singapore Air Force announced, marking a step toward the city-state's first delivery of the jet, which is planned for the end of this…",
+    "why": "",
+    "sectors": [
+      "air",
+      "mfg",
+      "primes"
+    ],
+    "type": "",
+    "companies": [
+      "Lockheed Martin"
+    ],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/singapores-first-f-35b-stealth-jet-rolls-out-in-texas/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-19T14:08:47.335Z",
+    "orgs": [
+      "Lockheed Martin",
+      "Republic of Singapore Air Force"
+    ]
+  },
+  {
+    "id": "u-20261219-u-s-navy-s-first-flight-ii-amphib-passes-acceptanc",
+    "d": "2026-12-19",
+    "title": "U.S. Navy’s first Flight II amphib passes acceptance trials",
+    "body": "The first of a new generation of U.S. Navy amphibious ships, the future USS Harrisburg (LPD 30), has passed its acceptance trials in the Gulf of Mexico, clearing one of the last steps before the shipyard hands it over to the service, HII announced on Friday.",
+    "why": "",
+    "sectors": [
+      "sea"
+    ],
+    "type": "Tech milestone",
+    "companies": [],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/u-s-navys-first-flight-ii-amphib-passes-acceptance-trials/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-19T14:08:47.335Z",
+    "orgs": [
+      "U.S. Navy",
+      "HII"
+    ]
+  },
+  {
+    "id": "u-20261219-are-russian-logistical-movements-into-its-kalining",
+    "d": "2026-12-19",
+    "title": "Are Russian Logistical Movements Into Its Kaliningrad Exclave A Threat?",
+    "body": "Nestled between Lithuania and Poland and strategically located on the Baltic Sea, the Russian exclave of Kaliningrad has become the focus of growing concern in Europe .",
+    "why": "",
+    "sectors": [
+      "adversary",
+      "global"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "The War Zone",
+      "u": "https://www.twz.com/air/are-russian-logistical-movements-into-its-kaliningrad-exclave-a-threat",
+      "q": "news"
+    },
+    "addedAt": "2026-12-19T14:08:47.335Z",
+    "orgs": []
+  },
+  {
+    "id": "u-20261219-british-firm-arms-its-pedal-electric-quad-with-roc",
+    "d": "2026-12-19",
+    "title": "British firm arms its pedal-electric quad with rocket launcher",
+    "body": "A small British company that builds four-wheeled pedal-electric vehicles has shown one of them carrying a four-tube rocket launcher meant for shooting down drones, in images shared this week by MotiveXQ founder and chief executive Del DelaRonde.",
+    "why": "",
+    "sectors": [
+      "air"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/british-firm-arms-its-pedal-electric-quad-with-rocket-launcher/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-19T14:08:47.335Z",
+    "orgs": [
+      "MotiveXQ"
+    ]
+  },
+  {
     "id": "u-20261218-fincantieri-marine-group-awarded-4-landing-ship-me",
     "d": "2026-12-18",
     "title": "Fincantieri Marine Group Awarded 4 Landing Ship Mediums in $1.2B Deal",
@@ -668,6 +949,408 @@
       "q": "news"
     },
     "addedAt": "2026-12-18T18:32:57.151Z",
+    "orgs": []
+  },
+  {
+    "id": "u-20261218-germany-rtx-s-raytheon-ink-1-9-billion-deal-for-pa",
+    "d": "2026-12-18",
+    "title": "Germany, RTX’s Raytheon ink $1.9 billion deal for Patriot fire units",
+    "body": "Germany is making a strong bid to upgrade its mobile warfare capabilities with two heavy-hitting munitions contracts announced this week.",
+    "why": "",
+    "sectors": [
+      "missiledef",
+      "global",
+      "strike",
+      "primes"
+    ],
+    "type": "",
+    "companies": [
+      "RTX"
+    ],
+    "src": {
+      "t": "Defense News",
+      "u": "https://www.defensenews.com/industry/techwatch/2026/12/18/germany-rtxs-raytheon-ink-1-9-billion-deal-for-patriot-fire-units/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-19T14:08:47.335Z",
+    "orgs": [
+      "Raytheon"
+    ]
+  },
+  {
+    "id": "u-20261218-starlink-starshield-and-the-space-data-network-exp",
+    "d": "2026-12-18",
+    "title": "Starlink, Starshield and the Space Data Network, explained",
+    "body": "The Space Data Network Backbone, now nearing initial operational use, is intended to support U.S. military operations.",
+    "why": "",
+    "sectors": [
+      "space"
+    ],
+    "type": "",
+    "companies": [
+      "Starshield",
+      "Space Data Network"
+    ],
+    "src": {
+      "t": "SpaceNews",
+      "u": "https://spacenews.com/starlink-starshield-and-the-space-data-network-explained/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-19T14:08:47.335Z",
+    "orgs": [
+      "Starlink",
+      "Starshield",
+      "Space Data Network"
+    ]
+  },
+  {
+    "id": "u-20261218-german-bid-to-sell-the-u-s-navy-new-frigates-expan",
+    "d": "2026-12-18",
+    "title": "German Bid To Sell The U.S. Navy New Frigates Expands With Tampa Shipyard Plan",
+    "body": "German defense contractor Rheinmetall says it is prepared to establish a new shipyard in Florida to build GMF140 frigates if the U.S. Navy agrees to buy them.",
+    "why": "",
+    "sectors": [
+      "sea"
+    ],
+    "type": "",
+    "companies": [
+      "Tampa Shipyard Plan"
+    ],
+    "src": {
+      "t": "The War Zone",
+      "u": "https://www.twz.com/sea/german-bid-to-sell-the-u-s-navy-new-frigates-expands-with-tampa-shipyard-plan",
+      "q": "news"
+    },
+    "addedAt": "2026-12-19T14:08:47.335Z",
+    "orgs": [
+      "U.S. Navy",
+      "Tampa Shipyard Plan"
+    ]
+  },
+  {
+    "id": "u-20261218-u-s-army-deploys-saronic-marauder-usv-for-maritime",
+    "d": "2026-12-18",
+    "title": "U.S. Army Deploys Saronic Marauder USV for Maritime Logistics Test",
+    "body": "An Autonomous Surface Vessel sits moored during load operations at the Port of Charleston, South Carolina, Dec. 14, 2026. US Army photo.",
+    "why": "",
+    "sectors": [
+      "sea",
+      "policy"
+    ],
+    "type": "",
+    "companies": [
+      "Saronic"
+    ],
+    "src": {
+      "t": "USNI News",
+      "u": "https://news.usni.org/2026/12/18/u-s-army-deploys-saronic-marauder-usv-for-maritime-logistics-test",
+      "q": "news"
+    },
+    "addedAt": "2026-12-19T14:08:47.335Z",
+    "orgs": [
+      "U.S. Army",
+      "US Army"
+    ]
+  },
+  {
+    "id": "u-20261218-attack-boat-arkansas-delivers-to-navy-amphib-harri",
+    "d": "2026-12-18",
+    "title": "Attack Boat Arkansas Delivers to Navy, Amphib Harrisburg Completes Acceptance Trails",
+    "body": "Attack boat Arkansas underway for builder's trials in early December of 2026. HII photo.",
+    "why": "",
+    "sectors": [
+      "sea"
+    ],
+    "type": "Conflict & allies",
+    "companies": [
+      "Amphib Harrisburg"
+    ],
+    "src": {
+      "t": "USNI News",
+      "u": "https://news.usni.org/2026/12/18/attack-boat-arkansas-delivers-to-the-u-s-navy",
+      "q": "news"
+    },
+    "addedAt": "2026-12-19T14:08:47.335Z",
+    "orgs": [
+      "Navy",
+      "Amphib Harrisburg"
+    ]
+  },
+  {
+    "id": "u-20261218-civil-engineers-rebuild-dormant-puerto-rican-base",
+    "d": "2026-12-18",
+    "title": "Civil Engineers Rebuild Dormant Puerto Rican Base",
+    "body": "Engineers assigned to the 346th Expeditionary Air Base Squadron are turning the long-dormant Naval Station Roosevelt Roads, Puerto Rico, into the kind of rapid air base that the Air Force's agile combat employment concept depends on.",
+    "why": "",
+    "sectors": [
+      "air"
+    ],
+    "type": "",
+    "companies": [
+      "Civil Engineers"
+    ],
+    "src": {
+      "t": "U.S. Department of War",
+      "u": "https://www.war.gov/News/News-Stories/Article/Article/4682154/civil-engineers-rebuild-dormant-puerto-rican-base/",
+      "q": "primary"
+    },
+    "addedAt": "2026-12-19T14:08:47.335Z",
+    "orgs": [
+      "Civil Engineers",
+      "Air Force"
+    ]
+  },
+  {
+    "id": "u-20261218-swarm-zapping-high-power-microwave-weapon-to-make-",
+    "d": "2026-12-18",
+    "title": "Swarm-Zapping High-Power Microwave Weapon To Make First U.S. Base Deployment",
+    "body": "The maker of a high-power microwave (HPM) system designed to defeat attacking drone swarms says the system could be active on a domestic base and shooting down unauthorized drones by Christmas.",
+    "why": "",
+    "sectors": [
+      "cuas",
+      "air"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "The War Zone",
+      "u": "https://www.twz.com/news-features/swarm-zapping-high-power-microwave-weapon-to-make-first-u-s-base-deployment",
+      "q": "news"
+    },
+    "addedAt": "2026-12-19T14:08:47.335Z",
+    "orgs": []
+  },
+  {
+    "id": "u-20261218-air-force-seeks-to-split-emergency-ops-from-larger",
+    "d": "2026-12-18",
+    "title": "Air Force Seeks To Split Emergency Ops From Larger C2 Network",
+    "body": "The Air Force wants to decouple emergency management capabilities from its existing command-and-control system, which serves as the eyes and ears for at least 70 installations and more than 100 forward operating bases worldwide.",
+    "why": "",
+    "sectors": [
+      "air",
+      "ai"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Air & Space Forces",
+      "u": "https://www.airandspaceforces.com/air-force-seeks-to-split-emergency-ops-from-larger-c2-network/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-19T14:08:47.335Z",
+    "orgs": [
+      "Air Force"
+    ]
+  },
+  {
+    "id": "u-20261218-japan-adds-counterspace-capabilities-to-national-d",
+    "d": "2026-12-18",
+    "title": "Japan adds counterspace capabilities to national defense strategy",
+    "body": "ATLANTA – The Japanese government released a new national defense strategy Dec. 18 that calls for the ability to disrupt enemy use of space while protecting the country's own satellites.",
+    "why": "",
+    "sectors": [
+      "global",
+      "space"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "SpaceNews",
+      "u": "https://spacenews.com/japan-adds-counterspace-capabilities-to-national-defense-strategy/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-19T14:08:47.335Z",
+    "orgs": []
+  },
+  {
+    "id": "u-20261218-space-force-again-delays-competition-for-maneuvera",
+    "d": "2026-12-18",
+    "title": "Space Force again delays competition for maneuverable GEO satellite services",
+    "body": "The latest contracting forecast extends a series of delays for the program targeting the small GEO satellite market.",
+    "why": "",
+    "sectors": [
+      "space"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "SpaceNews",
+      "u": "https://spacenews.com/space-force-again-delays-competition-for-maneuverable-geo-satellite-services/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-19T14:08:47.335Z",
+    "orgs": [
+      "Space Force",
+      "GEO"
+    ]
+  },
+  {
+    "id": "u-20261218-sovereignty-sells-space-diplomacy-holds-the-keys",
+    "d": "2026-12-18",
+    "title": "Sovereignty sells. Space diplomacy holds the keys.",
+    "body": "Sovereign now appears on satellite offers ranging from dedicated capacity on another operator's constellation to fully owned national systems.",
+    "why": "",
+    "sectors": [
+      "space"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "SpaceNews",
+      "u": "https://spacenews.com/sovereignty-sells-space-diplomacy-holds-the-keys/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-19T14:08:47.335Z",
+    "orgs": [
+      "Sovereign"
+    ]
+  },
+  {
+    "id": "u-20261218-army-advances-high-cut-helmet-modernization-to-bet",
+    "d": "2026-12-18",
+    "title": "Army Advances High-Cut Helmet Modernization to Better Protect, Connect Soldiers",
+    "body": "The Army has chosen a high-cut helmet to deliver modern head protection and improved integration with soldier systems at scale.",
+    "why": "",
+    "sectors": [
+      "policy"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "U.S. Department of War",
+      "u": "https://www.war.gov/News/News-Stories/Article/Article/4682097/army-advances-high-cut-helmet-modernization-to-better-protect-connect-soldiers/",
+      "q": "primary"
+    },
+    "addedAt": "2026-12-19T14:08:47.335Z",
+    "orgs": [
+      "Army"
+    ]
+  },
+  {
+    "id": "u-20261218-from-the-departure-of-two-top-army-leaders-to-a-ne",
+    "d": "2026-12-18",
+    "title": "From the departure of two top Army leaders to a new campaign plan: 2026 in review",
+    "body": "The Army had an eventful 2026, marked by leadership shakeups, efforts to modernize Arctic warfare and develop lower-cost munitions, and a strategic shift toward more centralized guidance under acting Chief of Staff Gen. Christopher LaNeve.",
+    "why": "",
+    "sectors": [
+      "strike",
+      "policy"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Breaking Defense",
+      "u": "https://breakingdefense.com/2026/12/from-the-departure-of-two-top-army-leaders-to-a-new-campaign-plan-2026-in-review/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-19T14:08:47.335Z",
+    "orgs": [
+      "Army"
+    ]
+  },
+  {
+    "id": "u-20261218-usni-news-western-pacific-pulse-dec-18-2026",
+    "d": "2026-12-18",
+    "title": "USNI News Western Pacific Pulse: Dec. 18, 2026",
+    "body": "The following is a summary of major ship movements and exercises in the Western Pacific over the last week .",
+    "why": "",
+    "sectors": [
+      "sea"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "USNI News",
+      "u": "https://news.usni.org/2026/12/18/usni-news-western-pacific-pulse-dec-18-2026",
+      "q": "news"
+    },
+    "addedAt": "2026-12-19T14:08:47.335Z",
+    "orgs": [
+      "USNI News Western Pacific"
+    ]
+  },
+  {
+    "id": "u-20261218-esa-investigating-failed-separation-of-bepicolombo",
+    "d": "2026-12-18",
+    "title": "ESA investigating failed separation of BepiColombo sunshield",
+    "body": "A sunshield on a European spacecraft orbiting Mercury failed to separate as planned, potentially impairing the spacecraft's science operations.",
+    "why": "",
+    "sectors": [
+      "global"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "SpaceNews",
+      "u": "https://spacenews.com/esa-investigating-failed-separation-of-bepicolombo-sunshield/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-19T14:08:47.335Z",
+    "orgs": [
+      "ESA"
+    ]
+  },
+  {
+    "id": "u-20261218-esa-raises-additional-funding-for-dual-use-earth-o",
+    "d": "2026-12-18",
+    "title": "ESA raises additional funding for dual-use Earth observation system",
+    "body": "The European Space Agency has raised an additional 177 million euros ($190 million) for a dual-use Earth observation program.",
+    "why": "",
+    "sectors": [
+      "space",
+      "global"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "SpaceNews",
+      "u": "https://spacenews.com/esa-raises-additional-funding-for-dual-use-earth-observation-system/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-19T14:08:47.335Z",
+    "orgs": [
+      "ESA",
+      "European Space Agency"
+    ]
+  },
+  {
+    "id": "u-20261218-army-s-divers-are-putting-underwater-robots-to-wor",
+    "d": "2026-12-18",
+    "title": "Army’s divers are putting underwater robots to work",
+    "body": "JOINT BASE PEARL HARBOR-HICKAM, Hawaii —The Army specializes in land warfare, but it also has hundreds of vessels, and it s responsible for making sure harbors and ports are safe for those vessels to dock. To do that, they send in a team of Army divers.",
+    "why": "",
+    "sectors": [
+      "policy"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defense One",
+      "u": "https://www.defenseone.com/technology/2026/12/armys-divers-are-putting-underwater-robots-work/417910/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-19T14:08:47.335Z",
+    "orgs": [
+      "Army"
+    ]
+  },
+  {
+    "id": "u-20261218-to-build-drones-for-the-front-lines-you-have-to-go",
+    "d": "2026-12-18",
+    "title": "To build drones for the front lines, you have to go to the front lines",
+    "body": "[Sponsored] The Ukrainians were laughing at us and saying, 'You guys are waiting for GPS and it doesn't exist here.",
+    "why": "",
+    "sectors": [
+      "air"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Breaking Defense",
+      "u": "https://breakingdefense.com/2026/12/to-build-drones-for-the-front-lines-you-have-to-go-to-the-front-lines/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-19T14:08:47.335Z",
     "orgs": []
   },
   {
@@ -2204,6 +2887,78 @@
     },
     "addedAt": "2026-12-18T14:00:45.425Z",
     "orgs": []
+  },
+  {
+    "id": "u-20261217-esa-emphasizes-importance-of-space-access-despite-",
+    "d": "2026-12-17",
+    "title": "ESA emphasizes importance of space access despite omission from IMM agenda",
+    "body": "While launch was not on the agenda of a key ESA meeting, officials said improving space access remains a priority for the agency as it prepares for new initiatives.",
+    "why": "",
+    "sectors": [
+      "space"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "SpaceNews",
+      "u": "https://spacenews.com/esa-emphasizes-importance-of-space-access-despite-omission-from-imm-agenda/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-19T14:08:47.335Z",
+    "orgs": [
+      "ESA",
+      "IMM"
+    ]
+  },
+  {
+    "id": "u-20261217-noaa-confident-it-can-avoid-weather-satellite-cove",
+    "d": "2026-12-17",
+    "title": "NOAA ‘confident’ it can avoid weather satellite coverage gap",
+    "body": "WASHINGTON — A top National Oceanic and Atmospheric Administration official sought to allay concerns about a potential gap in the agency's weather satellite coverage during a Dec. 16 congressional hearing.",
+    "why": "",
+    "sectors": [
+      "space"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "SpaceNews",
+      "u": "https://spacenews.com/noaa-confident-it-can-avoid-weather-satellite-coverage-gap/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-19T14:08:47.335Z",
+    "orgs": [
+      "NOAA",
+      "WASHINGTON",
+      "National Oceanic",
+      "Atmospheric Administration"
+    ]
+  },
+  {
+    "id": "u-20261217-germany-tasks-airbus-ohb-with-building-geo-missile",
+    "d": "2026-12-17",
+    "title": "Germany tasks Airbus, OHB with building GEO missile-warning satellites",
+    "body": "ATLANTA – Germany's Armed Forces signed a contract with Airbus Defence and Space to build a pair of heat-sensing early warning satellites that will usher the country into a small circle of nations capable of detecting missiles from orbit.",
+    "why": "",
+    "sectors": [
+      "space",
+      "global",
+      "strike"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "SpaceNews",
+      "u": "https://spacenews.com/germany-tasks-airbus-ohb-with-building-geo-missile-warning-satellites/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-19T14:08:47.335Z",
+    "orgs": [
+      "OHB",
+      "Armed Forces",
+      "Airbus Defence",
+      "Space"
+    ]
   },
   {
     "id": "u-20261216-hegseth-announces-sweeping-expansion-of-pentagon-s",

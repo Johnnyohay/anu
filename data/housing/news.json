@@ -157,6 +157,94 @@
   }
  },
  {
+  "id": "h-20261218-dream-finders-marketplace-highlights-builders-2027",
+  "d": "2026-12-18",
+  "title": "Dream Finders Marketplace highlights builders’ 2027 demand risk",
+  "body": "Management says it can improve turnover, lower carrying costs, and sharpen market level demand visibility",
+  "topics": [
+   "construction"
+  ],
+  "states": [],
+  "src": {
+   "t": "HousingWire",
+   "u": "https://www.housingwire.com/articles/dream-finders-absorption-risk-2027/",
+   "q": "news"
+  }
+ },
+ {
+  "id": "h-20261218-mortgage-production-gains-reveal-a-mixed-picture-f",
+  "d": "2026-12-18",
+  "title": "Mortgage production gains reveal a mixed picture for loan officers in 2026",
+  "body": "RETR analysis of recorded transactions found that 41% of active LOs have already surpassed their 2025 volumes",
+  "topics": [],
+  "states": [],
+  "src": {
+   "t": "HousingWire",
+   "u": "https://www.housingwire.com/articles/2026-loan-officer-production-mixed/",
+   "q": "news"
+  }
+ },
+ {
+  "id": "h-20261218-this-week-in-real-estate-agent-moves-ceo-changes-a",
+  "d": "2026-12-18",
+  "title": "This week in real estate: Agent moves, CEO changes and a Zillow MLS data reset",
+  "body": "Includes Brown Harris Stevens adding 70 agents, a new Zillow NTREIS data license, and multiple 2027 leadership updates",
+  "topics": [],
+  "states": [],
+  "src": {
+   "t": "HousingWire",
+   "u": "https://www.housingwire.com/articles/real-estate-business-roundup/",
+   "q": "news"
+  }
+ },
+ {
+  "id": "h-20261218-trump-to-receive-recommendation-on-whether-to-remo",
+  "d": "2026-12-18",
+  "title": "Trump to receive recommendation on whether to remove Fed’s Lisa Cook",
+  "body": "Kevin Hassett told CNBC that the White House finished its fact finding on the Federal Reserve governor",
+  "topics": [
+   "rates"
+  ],
+  "states": [],
+  "src": {
+   "t": "HousingWire",
+   "u": "https://www.housingwire.com/articles/trump-fed-lisa-cook-removal/",
+   "q": "news"
+  }
+ },
+ {
+  "id": "h-20261218-private-listings-are-not-good-for-the-industry-tha",
+  "d": "2026-12-18",
+  "title": "Private listings are not good for the industry. That’s what California just said",
+  "body": "Private listings are not good for the industry. That’s what California just said",
+  "topics": [
+   "inventory"
+  ],
+  "states": [
+   "CA"
+  ],
+  "src": {
+   "t": "HousingWire",
+   "u": "https://www.housingwire.com/articles/california-private-listings-warning/",
+   "q": "news"
+  }
+ },
+ {
+  "id": "h-20261218-pending-home-sales-still-struggling-to-find-footin",
+  "d": "2026-12-18",
+  "title": "Pending Home Sales Still Struggling to Find Footing",
+  "body": "Pending home sales remained deeply depressed in November, with contract signings inching lower from October and continuing to trail year-ago levels by a wide margin.",
+  "topics": [
+   "sales"
+  ],
+  "states": [],
+  "src": {
+   "t": "Mortgage News Daily",
+   "u": "https://www.mortgagenewsdaily.com/news/12182026-pending-home-sales",
+   "q": "news"
+  }
+ },
+ {
   "id": "h-20261217-va-figured-this-out-years-ago-cash-flow-keeps-fami",
   "d": "2026-12-17",
   "title": "VA figured this out years ago: Cash flow keeps families in their homes",
@@ -7438,105 +7526,6 @@
   "src": {
    "t": "Mortgage News Daily",
    "u": "https://www.mortgagenewsdaily.com/news/10162026-existing-home-sales-nar-inventory-prices-appr",
-   "q": "news"
-  }
- },
- {
-  "id": "h-20261016-only-a-modest-decline-for-mortgage-apps-next-week-",
-  "d": "2026-10-16",
-  "title": "Only a Modest Decline For Mortgage Apps. Next Week Should Improve",
-  "body": "Mortgage applications continued to lose ground as mortgage rates held near their highest levels in nearly three years. The Mortgage Bankers Association (MBA) reported a 2.7% decline in total mortgage application volume for the week ending October 9.",
-  "topics": [
-   "rates"
-  ],
-  "states": [],
-  "src": {
-   "t": "Mortgage News Daily",
-   "u": "https://www.mortgagenewsdaily.com/news/10162026-mortgage-applications-mba",
-   "q": "news"
-  }
- },
- {
-  "id": "h-20261016-how-to-turn-your-equity-into-rentals-with-a-heloc-",
-  "d": "2026-10-16",
-  "title": "How to Turn Your Equity Into Rentals with a HELOC or Cash-Out Refi (Rookie Reply)",
-  "body": "Pulling equity out of your home to buy your next rental can feel like free money, but it isn’t. Whether you use a HELOC or a cash-out refinance, if you [ ]",
-  "topics": [
-   "rates",
-   "rents"
-  ],
-  "states": [],
-  "src": {
-   "t": "BiggerPockets",
-   "u": "https://www.biggerpockets.com/blog/rookie-784",
-   "q": "news"
-  }
- },
- {
-  "id": "h-20261015-homa-raises-5m-to-expand-across-california-add-mor",
-  "d": "2026-10-15",
-  "title": "Homa raises $5M to expand across California, add mortgage lending",
-  "body": "The brokerage, also live in Florida and Texas, offers buyers up to 2% of the purchase price back at closing",
-  "topics": [
-   "sales"
-  ],
-  "states": [
-   "CA",
-   "FL",
-   "TX"
-  ],
-  "src": {
-   "t": "HousingWire",
-   "u": "https://www.housingwire.com/articles/homa-raises-5m-expand-ai-homebuying-platform/",
-   "q": "news"
-  }
- },
- {
-  "id": "h-20261015-mortgage-industry-reacts-to-pulte-s-absence-at-mba",
-  "d": "2026-10-15",
-  "title": "Mortgage industry reacts to Pulte’s absence at MBA Annual",
-  "body": "MBA said 3,700 attendees still gathered in Chicago as FHFA director cited travel tied to housing funds",
-  "topics": [
-   "rates",
-   "prices"
-  ],
-  "states": [
-   "IL"
-  ],
-  "src": {
-   "t": "HousingWire",
-   "u": "https://www.housingwire.com/articles/pulte-mba-annual-reacts/",
-   "q": "news"
-  }
- },
- {
-  "id": "h-20261015-what-midterms-could-mean-for-realtors-and-the-hous",
-  "d": "2026-10-15",
-  "title": "What midterms could mean for Realtors and the housing market",
-  "body": "Data points to close races to determine razor thin Senate and House majorities",
-  "topics": [
-   "policy"
-  ],
-  "states": [],
-  "src": {
-   "t": "HousingWire",
-   "u": "https://www.housingwire.com/articles/what-midterms-could-mean-for-realtors-and-the-housing-market/",
-   "q": "news"
-  }
- },
- {
-  "id": "h-20261015-will-home-equity-investments-take-flight-once-thei",
-  "d": "2026-10-15",
-  "title": "Will home equity investments take flight once their regulatory status is resolved?",
-  "body": "With the MBA forecasting mortgage volume below $2 trillion in 2027, Point is framing HEIs as a viable business alternative",
-  "topics": [
-   "rates",
-   "policy"
-  ],
-  "states": [],
-  "src": {
-   "t": "HousingWire",
-   "u": "https://www.housingwire.com/articles/home-equity-investments-regulation/",
    "q": "news"
   }
  }
