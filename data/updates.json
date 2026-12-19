@@ -281,6 +281,48 @@
     ]
   },
   {
+    "id": "u-20261219-readiness-rates-for-key-air-force-fleets-dropped-1",
+    "d": "2026-12-19",
+    "title": "Readiness Rates for Key Air Force Fleets Dropped 14 Percent in Last Decade: Report",
+    "body": "Mission capable rates for a large portion of the Air Force's aircraft fleets declined considerably over the last decade, government auditors said in a new report, reinforcing concerns over the military's ability to keep critical planes ready.",
+    "why": "",
+    "sectors": [
+      "air"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Air & Space Forces",
+      "u": "https://www.airandspaceforces.com/readiness-rates-key-air-force-fleets-down-14-percent/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-19T17:16:56.916Z",
+    "auto": true,
+    "orgs": [
+      "Air Force"
+    ]
+  },
+  {
+    "id": "u-20261219-leolabs-detects-two-potential-debris-events-in-leo",
+    "d": "2026-12-19",
+    "title": "LeoLabs detects two potential debris events in LEO",
+    "body": "Commercial space situational awareness sensors detected two possible debris events in low Earth orbit this month, one involving a Chinese spacecraft.",
+    "why": "",
+    "sectors": [
+      "space"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "SpaceNews",
+      "u": "https://spacenews.com/leolabs-detects-two-potential-debris-events-in-leo/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-19T17:16:56.916Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
     "id": "u-20261218-fincantieri-marine-group-awarded-4-landing-ship-me",
     "d": "2026-12-18",
     "title": "Fincantieri Marine Group Awarded 4 Landing Ship Mediums in $1.2B Deal",
