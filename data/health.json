@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-20T14:12:14.977Z",
+ "checkedAt": "2026-12-20T18:04:59.349Z",
  "feeds": [
   {
    "name": "Breaking Defense",
@@ -22,7 +22,7 @@
   {
    "name": "The War Zone",
    "url": "https://www.twz.com/feed",
-   "items": 33,
+   "items": 31,
    "recent": 12
   },
   {
