@@ -1,5 +1,20 @@
 [
  {
+  "id": "h-20261219-the-housing-market-in-2026-a-tale-of-two-halves",
+  "d": "2026-12-19",
+  "title": "The housing market in 2026: A tale of two halves",
+  "body": "The key mortgage rate level held up once again in the data in 2026",
+  "topics": [
+   "rates"
+  ],
+  "states": [],
+  "src": {
+   "t": "HousingWire",
+   "u": "https://www.housingwire.com/articles/2026-10-year-yield/",
+   "q": "news"
+  }
+ },
+ {
   "id": "h-20261218-biggest-stories-of-2026-mls-and-realtor-associatio",
   "d": "2026-12-18",
   "title": "Biggest stories of 2026: MLS and Realtor association relationships continue to evolve",
@@ -7511,21 +7526,6 @@
   "src": {
    "t": "HousingWire",
    "u": "https://www.housingwire.com/articles/fannie-mae-cuts-2027-mortgage-forecast/",
-   "q": "news"
-  }
- },
- {
-  "id": "h-20261016-existing-home-sales-treading-same-old-water",
-  "d": "2026-10-16",
-  "title": "Existing Home Sales Treading Same Old Water",
-  "body": "If you're busy, we can make this quick. Existing home sales dropped sharply from over 6m units per year starting in 2022 and had bottomed out around 4m units per year by the end of 2023.",
-  "topics": [
-   "sales"
-  ],
-  "states": [],
-  "src": {
-   "t": "Mortgage News Daily",
-   "u": "https://www.mortgagenewsdaily.com/news/10162026-existing-home-sales-nar-inventory-prices-appr",
    "q": "news"
   }
  }

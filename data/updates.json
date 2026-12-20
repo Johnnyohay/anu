@@ -1,5 +1,124 @@
 [
   {
+    "id": "u-20261220-u-s-army-grows-google-cloud-order-from-47m-to-443m",
+    "d": "2026-12-20",
+    "title": "U.S. Army grows Google cloud order from $47M to $443M",
+    "body": "The U.S. Army has added $395.9 million to a cloud computing order with Google Public Sector, raising the deal's total value almost tenfold to $442.7 million and making Google a much larger part of the service's commercial cloud spending, according to a U.S.",
+    "why": "",
+    "sectors": [
+      "policy"
+    ],
+    "type": "",
+    "companies": [
+      "Google"
+    ],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/u-s-army-grows-google-cloud-order-from-47m-to-443m/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-20T14:12:14.977Z",
+    "auto": true,
+    "orgs": [
+      "U.S. Army",
+      "Google Public Sector"
+    ]
+  },
+  {
+    "id": "u-20261220-russia-confirms-ukrainian-ballistic-missile-attack",
+    "d": "2026-12-20",
+    "title": "Russia confirms Ukrainian ballistic missile attack on Moscow",
+    "body": "Russia has acknowledged that Ukraine attacked Moscow with ballistic missiles, after a Russian Aerospace Forces officer said on state television that the capital was targeted by Soviet-era S-200 air defense missiles converted into ballistic weapons and that…",
+    "why": "",
+    "sectors": [
+      "strike",
+      "missiledef",
+      "adversary",
+      "global"
+    ],
+    "type": "Conflict & allies",
+    "companies": [],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/russia-confirms-ukrainian-ballistic-missile-attack-on-moscow/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-20T14:12:14.977Z",
+    "auto": true,
+    "orgs": [
+      "Russian Aerospace Forces"
+    ]
+  },
+  {
+    "id": "u-20261220-how-the-space-force-at-7-stacks-up-to-usaf-at-the-",
+    "d": "2026-12-20",
+    "title": "How the Space Force at 7 Stacks Up to USAF at the Same Age",
+    "body": "The Space Force turns seven years old on Dec. 20 and is on plan for rapid growth in people and equipment in the coming years—much as the Air Force did at this stage following its establishment as an independent service in 1947.",
+    "why": "",
+    "sectors": [
+      "space",
+      "air"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Air & Space Forces",
+      "u": "https://www.airandspaceforces.com/space-force-at-7-comparison-usaf-at-same-age/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-20T14:12:14.977Z",
+    "auto": true,
+    "orgs": [
+      "Space Force",
+      "USAF",
+      "Air Force"
+    ]
+  },
+  {
+    "id": "u-20261220-mystery-single-engine-fighter-jet-spotted-in-south",
+    "d": "2026-12-20",
+    "title": "Mystery single-engine fighter jet spotted in southwestern China",
+    "body": "A short video that appeared on Chinese social media this weekend appears to show a fighter jet that has never been seen before, and analysts who follow Chinese military aviation are already asking whether it could be the first look at a Chinese jet designed…",
+    "why": "",
+    "sectors": [
+      "air",
+      "adversary"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/mystery-single-engine-fighter-jet-spotted-in-southwestern-china/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-20T14:12:14.977Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261220-russian-tv-shows-new-kholm-radar-tower-built-to-sp",
+    "d": "2026-12-20",
+    "title": "Russian TV shows new Kholm radar tower built to spot drones",
+    "body": "Russian television has shown for the first time a fixed radar system called Kholm, a metal tower about as tall as an 11-story building that, according to the report, is meant to spot small, low-flying targets such as attack drones and cruise missiles.",
+    "why": "",
+    "sectors": [
+      "sensing",
+      "air",
+      "strike",
+      "adversary"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/russian-tv-shows-new-kholm-radar-tower-built-to-spot-drones/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-20T14:12:14.977Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
     "id": "u-20261219-l3harris-breaks-ground-on-1b-rocket-motor-campus-a",
     "d": "2026-12-19",
     "title": "L3Harris breaks ground on $1B rocket motor campus as defense bill stalls",
@@ -319,6 +438,50 @@
       "q": "news"
     },
     "addedAt": "2026-12-19T17:16:56.916Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261219-sentinel-icbm-in-the-crosshairs-of-incoming-house-",
+    "d": "2026-12-19",
+    "title": "Sentinel ICBM In The Crosshairs Of Incoming House Armed Services Committee Chair",
+    "body": "The man set to be the next chairman of the House Armed Services Committee has warned that continued pursuit of the LGM-35A Sentinel intercontinental ballistic missile (ICBM) could lead to budget cuts to other programs. The U.S.",
+    "why": "",
+    "sectors": [
+      "policy",
+      "strike"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "The War Zone",
+      "u": "https://www.twz.com/nuclear/sentinel-icbm-surging-costs-in-the-crosshairs-of-incoming-house-armed-services-committee-chair",
+      "q": "news"
+    },
+    "addedAt": "2026-12-20T14:12:14.977Z",
+    "auto": true,
+    "orgs": [
+      "Sentinel",
+      "House Armed Services Committee"
+    ]
+  },
+  {
+    "id": "u-20261219-a-warning-from-tomorrow",
+    "d": "2026-12-19",
+    "title": "A warning from tomorrow",
+    "body": "Cyber threats to our basic infrastructure have always advanced more quickly than legislation to mitigate them or, better yet, ward them off.",
+    "why": "",
+    "sectors": [
+      "cyber"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defense One",
+      "u": "https://www.defenseone.com/ideas/2026/12/hed-warning-tomorrow/417912/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-20T14:12:14.977Z",
     "auto": true,
     "orgs": []
   },
