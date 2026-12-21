@@ -1,5 +1,82 @@
 [
  {
+  "id": "h-20261221-what-an-agent-s-first-listing-panic-reveals-about-",
+  "d": "2026-12-21",
+  "title": "What an agent’s first listing panic reveals about brokerage culture and training",
+  "body": "A 35% co-service split can function as training and risk control on early listings",
+  "topics": [
+   "inventory"
+  ],
+  "states": [],
+  "src": {
+   "t": "HousingWire",
+   "u": "https://www.housingwire.com/articles/new-agents-onboarding-culture/",
+   "q": "news"
+  }
+ },
+ {
+  "id": "h-20261221-texas-mortgage-source-leaders-on-reverse-mortgage-",
+  "d": "2026-12-21",
+  "title": "Texas Mortgage Source leaders on reverse mortgage education, aging-in-place needs",
+  "body": "Austin-based brokers Mark Hairston and Shara Parker say softening home prices may be leading to lower HECM proceeds",
+  "topics": [
+   "prices"
+  ],
+  "states": [
+   "TX"
+  ],
+  "src": {
+   "t": "HousingWire",
+   "u": "https://www.housingwire.com/articles/texas-reverse-mortgage-education/",
+   "q": "news"
+  }
+ },
+ {
+  "id": "h-20261221-housing-forecast-for-2027-buyers-can-win-on-price-",
+  "d": "2026-12-21",
+  "title": "Housing forecast for 2027: Buyers can win on price in 2027 and still lose on the roof",
+  "body": "A flat national forecast hides the cost that decides whether a first home lasts",
+  "topics": [
+   "sales"
+  ],
+  "states": [],
+  "src": {
+   "t": "HousingWire",
+   "u": "https://www.housingwire.com/articles/housing-forecast-2027-repairs/",
+   "q": "news"
+  }
+ },
+ {
+  "id": "h-20261221-video-december-21-2026-economic-and-housing-market",
+  "d": "2026-12-21",
+  "title": "Video: December 21, 2026, Economic and Housing Market Outlook",
+  "body": "The December 21, 2026 Weekly Housing Outlook video gives you the info you need to know to navigate the housing market as a homebuyer, home seller, renter, or industry professional.",
+  "topics": [
+   "sales"
+  ],
+  "states": [],
+  "src": {
+   "t": "Realtor.com Research",
+   "u": "https://www.realtor.com/research/video-economic-and-housing-market-update-december-21-2026/",
+   "q": "research"
+  }
+ },
+ {
+  "id": "h-20261221-from-tired-renter-to-landlord-with-3-units-by-buil",
+  "d": "2026-12-21",
+  "title": "From Tired Renter to Landlord with 3 Units by Building Rentals (Not Buying)",
+  "body": "What if the best rental property for you isn’t one you buy, but one you build? Today’s guest turned the empty lot next to his first home into a brand-new [ ]",
+  "topics": [
+   "rents"
+  ],
+  "states": [],
+  "src": {
+   "t": "BiggerPockets",
+   "u": "https://www.biggerpockets.com/blog/rookie-812",
+   "q": "news"
+  }
+ },
+ {
   "id": "h-20261219-the-housing-market-in-2026-a-tale-of-two-halves",
   "d": "2026-12-19",
   "title": "The housing market in 2026: A tale of two halves",
@@ -7451,81 +7528,6 @@
   "src": {
    "t": "HousingWire",
    "u": "https://www.housingwire.com/articles/ftc-online-real-estate-practices/",
-   "q": "news"
-  }
- },
- {
-  "id": "h-20261016-mortgage-underwriting-has-a-blind-spot-the-homeown",
-  "d": "2026-10-16",
-  "title": "Mortgage underwriting has a blind spot: The homeowner’s largest risk",
-  "body": "A diversified benchmark approach could reduce balance sheet shocks that precede credit deterioration",
-  "topics": [],
-  "states": [],
-  "src": {
-   "t": "HousingWire",
-   "u": "https://www.housingwire.com/articles/homeowner-concentration-risk/",
-   "q": "news"
-  }
- },
- {
-  "id": "h-20261016-20-of-homes-see-price-cuts-sellers-face-reality-oc",
-  "d": "2026-10-16",
-  "title": "20% of Homes See Price Cuts (Sellers Face Reality) Oct. 2026 Housing Market Update",
-  "body": "Seller desperation just hit a recent peak, creating a major buying opportunity in the housing market. Over 20% of properties saw a price cut in the past four weeks, and [ ]",
-  "topics": [
-   "prices",
-   "sales"
-  ],
-  "states": [],
-  "src": {
-   "t": "BiggerPockets",
-   "u": "https://www.biggerpockets.com/blog/real-estate-1344",
-   "q": "news"
-  }
- },
- {
-  "id": "h-20261016-real-compass-serhant-add-teams-baird-warner-picks-",
-  "d": "2026-10-16",
-  "title": "Real, Compass, SERHANT. add teams; Baird Warner picks COO",
-  "body": "Christies International Real Estate expands in New Jersey",
-  "topics": [],
-  "states": [
-   "NJ"
-  ],
-  "src": {
-   "t": "HousingWire",
-   "u": "https://www.housingwire.com/articles/real-compass-serhant-add-teams-baird-warner-picks-coo/",
-   "q": "news"
-  }
- },
- {
-  "id": "h-20261016-first-horizon-sells-4-5b-mortgage-portfolio-at-dis",
-  "d": "2026-10-16",
-  "title": "First Horizon sells $4.5B mortgage portfolio at discount",
-  "body": "Bank is moving to align its mortgage production more closely with core relationship clients",
-  "topics": [
-   "investing"
-  ],
-  "states": [],
-  "src": {
-   "t": "HousingWire",
-   "u": "https://www.housingwire.com/articles/first-horizon-sells-4-5-billion/",
-   "q": "news"
-  }
- },
- {
-  "id": "h-20261016-fannie-mae-slashes-2027-mortgage-forecast-amid-hig",
-  "d": "2026-10-16",
-  "title": "Fannie Mae slashes 2027 mortgage forecast amid higher rates",
-  "body": "Refinance activity takes the brunt of the revision",
-  "topics": [
-   "rates",
-   "policy"
-  ],
-  "states": [],
-  "src": {
-   "t": "HousingWire",
-   "u": "https://www.housingwire.com/articles/fannie-mae-cuts-2027-mortgage-forecast/",
    "q": "news"
   }
  }

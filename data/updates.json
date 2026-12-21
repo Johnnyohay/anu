@@ -1,5 +1,276 @@
 [
   {
+    "id": "u-20261221-red-hat-braingu-nutanix-secure-spots-on-820m-army-",
+    "d": "2026-12-21",
+    "title": "Red Hat, BrainGu Nutanix Secure Spots on $820M Army Virtualization IDIQ",
+    "body": "The U.S. Army received seven bids for the virtualization contract, which will support enterprise hosting environments through 2031.",
+    "why": "",
+    "sectors": [
+      "policy"
+    ],
+    "type": "Contract",
+    "companies": [
+      "Red Hat"
+    ],
+    "src": {
+      "t": "GovConWire",
+      "u": "https://www.govconwire.com/articles/red-hat-braingu-nutanix-army-virtualization-idiq",
+      "q": "news"
+    },
+    "addedAt": "2026-12-21T14:11:31.583Z",
+    "auto": true,
+    "orgs": [
+      "Red Hat",
+      "U.S. Army"
+    ]
+  },
+  {
+    "id": "u-20261221-f-35-jpo-floats-10-year-mac-idiq-for-future-capabi",
+    "d": "2026-12-21",
+    "title": "F-35 JPO Floats 10-Year MAC IDIQ for Future Capabilities",
+    "body": "The contemplated vehicle would run a five-year base and one five-year option, with task orders competed among holders.",
+    "why": "",
+    "sectors": [
+      "air"
+    ],
+    "type": "Contract",
+    "companies": [],
+    "src": {
+      "t": "GovConWire",
+      "u": "https://www.govconwire.com/articles/f-35-jpo-future-capabilities-mac-idiq-rfi",
+      "q": "news"
+    },
+    "addedAt": "2026-12-21T14:11:31.583Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261221-four-kc-46-tankers-lead-f-16-fighter-jets-toward-t",
+    "d": "2026-12-21",
+    "title": "Four KC-46 tankers lead F-16 fighter jets toward the Middle East",
+    "body": "Up to 12 F-16C fighter jets from the District of Columbia Air National Guard appear to be on their way to the Middle East, flying in two groups behind four U.S.",
+    "why": "",
+    "sectors": [
+      "air"
+    ],
+    "type": "",
+    "companies": [
+      "District of Columbia"
+    ],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/four-kc-46-tankers-lead-f-16-fighter-jets-toward-the-middle-east/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-21T14:11:31.583Z",
+    "auto": true,
+    "orgs": [
+      "District of Columbia",
+      "Air National Guard"
+    ]
+  },
+  {
+    "id": "u-20261221-in-middle-east-a-year-of-strategic-alliances-confl",
+    "d": "2026-12-21",
+    "title": "In Middle East, a year of strategic alliances, conflicts and drones: 2026 in review",
+    "body": "Despite the fighting, the Middle East also saw two strategic alliances formed: the Mecca Pact and the Badr memorandum.",
+    "why": "",
+    "sectors": [
+      "air"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Breaking Defense",
+      "u": "https://breakingdefense.com/2026/12/a-year-of-strategic-alliances-conflicts-and-drones-2026-in-review/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-21T14:11:31.583Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261221-pentagon-embraces-generative-ai-but-results-remain",
+    "d": "2026-12-21",
+    "title": "Pentagon embraces generative AI but results remain unclear, review says",
+    "body": "The Defense Department shared a year-in-review for GenAI.mil, reporting widespread use of secure commercial AI tools across its workforce but offering little evidence that it improved government services.",
+    "why": "",
+    "sectors": [
+      "ai",
+      "policy"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defense News",
+      "u": "https://www.defensenews.com/pentagon/2026/12/21/pentagon-embraces-generative-ai-but-results-remain-unclear/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-21T14:11:31.583Z",
+    "auto": true,
+    "orgs": [
+      "Pentagon",
+      "Defense Department"
+    ]
+  },
+  {
+    "id": "u-20261221-the-1-billion-cost-of-satellites-that-can-t-talk-t",
+    "d": "2026-12-21",
+    "title": "The $1 billion cost of satellites that can’t talk to each other",
+    "body": "The United States Space Force could spend up to $1 billion to establish communications between several of its satellite constellations, according to a recent report.",
+    "why": "",
+    "sectors": [
+      "space"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "SpaceNews",
+      "u": "https://spacenews.com/the-1-billion-cost-of-satellites-that-cant-talk-to-each-other/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-21T14:11:31.583Z",
+    "auto": true,
+    "orgs": [
+      "United States Space Force"
+    ]
+  },
+  {
+    "id": "u-20261221-t-rkiye-tests-f1-ballistic-missile-with-a-hybrid-r",
+    "d": "2026-12-21",
+    "title": "Türkiye tests F1 ballistic missile with a hybrid rocket motor",
+    "body": "Türkiye has unveiled the F1, a new tactical ballistic missile that its defense procurement chief calls the world's first missile system powered by a hybrid rocket motor, a type of engine until now used mostly on research and space rockets, and says the weapon…",
+    "why": "",
+    "sectors": [
+      "strike",
+      "space"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/turkiye-tests-f1-ballistic-missile-with-a-hybrid-rocket-motor/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-21T14:11:31.583Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261221-osint-experts-found-russian-secret-kholm-radar-bef",
+    "d": "2026-12-21",
+    "title": "OSINT experts found Russian secret Kholm radar before reveal",
+    "body": "Russia's new Kholm radar tower, which state television showed to the public for the first time last weekend, had already been found and mapped by open-source analysts about a week before the broadcast, and one of them has now turned the television footage…",
+    "why": "",
+    "sectors": [
+      "sensing",
+      "adversary"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/osint-experts-found-russian-secret-radar-before-reveal/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-21T14:11:31.583Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261221-cargo-ships-deliver-naval-helicopter-and-munitions",
+    "d": "2026-12-21",
+    "title": "Cargo ships deliver naval helicopter and munitions to Israel",
+    "body": "Two cargo ships docked at the same time at the Israeli ports of Ashdod and Haifa and unloaded more than 3,700 tons of munitions and military equipment over the past few days, including a Seahawk naval helicopter and D9 armored bulldozers, the Israel Ministry…",
+    "why": "",
+    "sectors": [
+      "strike",
+      "global",
+      "sea",
+      "ground"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/cargo-ships-deliver-naval-helicopter-and-munitions-to-israel/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-21T14:11:31.583Z",
+    "auto": true,
+    "orgs": [
+      "Israel Ministry"
+    ]
+  },
+  {
+    "id": "u-20261221-denmark-returns-to-saab-s-arthur-radar-after-27-ye",
+    "d": "2026-12-21",
+    "title": "Denmark returns to Saab’s Arthur radar after 27 years",
+    "body": "Denmark has ordered Saab's latest Arthur D artillery locating radars in a deal worth SEK 700 million, or about $66.5 million, bringing the Danish Army back to a system it first bought 27 years ago, the Swedish company said in a release on Monday.",
+    "why": "",
+    "sectors": [
+      "sensing",
+      "strike"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "Defence Blog",
+      "u": "https://defence-blog.com/denmark-returns-to-saabs-arthur-radar-after-27-years/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-21T14:11:31.583Z",
+    "auto": true,
+    "orgs": [
+      "Saab",
+      "Danish Army"
+    ]
+  },
+  {
+    "id": "u-20261221-china-hits-95-launches-with-yellow-sea-mission-hig",
+    "d": "2026-12-21",
+    "title": "China hits 95 launches with Yellow Sea mission, highly retrograde launch and Guowang sats",
+    "body": "HELSINKI — China moved to 95 launch attempts for 2026 with a trio of missions supported by inland and offshore launch infrastructure in recent days.",
+    "why": "",
+    "sectors": [
+      "adversary",
+      "space"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "SpaceNews",
+      "u": "https://spacenews.com/china-hits-95-launches-with-yellow-sea-mission-highly-retrograde-launch-and-guowang-sats/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-21T14:11:31.583Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261221-michael-sion-to-join-leidos-as-chief-strategy-deve",
+    "d": "2026-12-21",
+    "title": "Michael Sion to Join Leidos as Chief Strategy Development Officer in February",
+    "body": "Bain Senior Partner Michael Sion will steer Leidos' NorthStar 2030 strategy and oversee its acquisitions, partnerships and investments.",
+    "why": "",
+    "sectors": [
+      "primes"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "GovConWire",
+      "u": "https://www.govconwire.com/articles/michael-sion-named-leidos-chief-strategy-development-officer",
+      "q": "news"
+    },
+    "addedAt": "2026-12-21T14:11:31.583Z",
+    "auto": true,
+    "orgs": [
+      "Leidos",
+      "NorthStar"
+    ]
+  },
+  {
     "id": "u-20261220-u-s-army-grows-google-cloud-order-from-47m-to-443m",
     "d": "2026-12-20",
     "title": "U.S. Army grows Google cloud order from $47M to $443M",
@@ -115,6 +386,27 @@
       "q": "news"
     },
     "addedAt": "2026-12-20T14:12:14.977Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261220-is-this-our-first-glimpse-of-a-new-single-engine-c",
+    "d": "2026-12-20",
+    "title": "Is This Our First Glimpse Of A New Single-Engine Chinese Fighter? (Updated)",
+    "body": "Significant new aviation developments regularly emerge in China in December, especially around the 26th, which is the birthday of Mao Zedong, the founder of the People's Republic.",
+    "why": "",
+    "sectors": [
+      "air",
+      "adversary"
+    ],
+    "type": "",
+    "companies": [],
+    "src": {
+      "t": "The War Zone",
+      "u": "https://www.twz.com/news-features/is-this-our-first-glimpse-of-a-new-single-engine-chinese-fighter",
+      "q": "news"
+    },
+    "addedAt": "2026-12-21T14:11:31.583Z",
     "auto": true,
     "orgs": []
   },
